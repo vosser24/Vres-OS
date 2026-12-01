@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 independent bootstrap blocker confirmed; unchanged candidate; LIVE HARD HELD
+
+[Newest handoff: VRES-2026-12-01-R40-INDEPENDENT-BOOTSTRAP-BLOCKER-DECISION-HELD.md](VRES-2026-12-01-R40-INDEPENDENT-BOOTSTRAP-BLOCKER-DECISION-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Independent-Bootstrap-Private-Continuation.zip, Library ID `libfile_fde3_f-3d3288f0f928819190287ddc8f855788_b60c081f6ee08191b8aaba5a5ad0b220`, 3735854 bytes SHA256 `63d4a617af17a370384508ccdc2359a864f31a004b1ed68cf510587fa3bfa412`, 192 distinct members, all 191 incoming members exact, CRC and independent Library raw readback PASS. SAME held runner 1512374 bytes SHA256 `c66ac1251aac9cb17146a817a61f103760d3eefe4720b946ab73bacefef2cd03` unchanged, corrected Python structural validator/rebuild rerun PASS; eight embedded pins, 57/550, both barriers and three unconditional UNKNOWNs unchanged. Only new member private non-executable bootstrap review, 8275 bytes SHA256 `2bd6848aa33f182f1b521a978c02984b8669e223a6122fc146fe17ad410843c4`. Source-backed A/C material blocker: independent pre-execution trust NOT_ESTABLISHED; backend catalog/authentication activity precedes first SQL checks; no proof of actual compromise. B/D/E partial, 415 native DESIGNED / zero executed; old capsule stale, PS/C#/PG/native NOT_RUN. NEXT freeze candidate; review retained private evidence for independent cold-state/preincident anchor. If unavailable seek explicit owner decision on separately scoped original-PC data-preserving restore/reconstruction design or retain hold. No automatic restore. No more inventory/fixture phases for own sake. Both incidents OPEN; F1/Fable NOT_GRANTED. No main merge, P2 overwrite, VM, account, R41, repeats, credentials, private publication or local state inference. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 integrated default/extension/terminal review DRAFT HELD; A/C blockers; LIVE HARD HELD
 
 [Newest handoff: VRES-2026-12-01-R40-INTEGRATED-DEFAULT-EXTENSION-TERMINAL-REVIEW-DRAFT-HELD.md](VRES-2026-12-01-R40-INTEGRATED-DEFAULT-EXTENSION-TERMINAL-REVIEW-DRAFT-HELD.md)
