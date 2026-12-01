@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 owner approved local backups; integrated copy runner prepared; execution PENDING
+
+[Newest handoff: VRES-2026-12-01-R40-OWNER-APPROVED-LOCAL-BACKUPS-INTEGRATED-COPY-RUNNER-PREPARED.md](VRES-2026-12-01-R40-OWNER-APPROVED-LOCAL-BACKUPS-INTEGRATED-COPY-RUNNER-PREPARED.md)
+
+Owner lacks separate storage and explicitly approved LOCAL BACKUPS ONLY on existing internal disk/account, accepting same-disk rollback limitation, no data loss or live execution authority. Old USB-only preflight SUPERSEDED_NOT_RUN. NEW private R40-Local-Backup-ONLY-PRIVATE.txt, Library libfile_fde3_f-47532cdcc36c8191908d303445428af4_b60c081f6ee08191b8aaba5a5ad0b220, 30030 bytes SHA256 38bf6d7aee80d6a841e6f6584cc2b048b7d6297af554f547c44717f004bb5007, exact private Library readback PASS. Static review only, native PS parser/actual Windows execution/copies NOT_RUN. One integrated stopped-source local file preservation procedure: known backup paths automatic, new unique private rollback + working subtree, one exact local CREATE LOCAL COPIES confirmation, free space/manifest/file ADS/source stability and destination verification. No PG executable/contact/service start-stop/overwrite/delete/credential interpretation. NEXT owner runs same-byte hash/parser guarded operation and returns R40_ markers. Same-disk copies not independent physical rollback, full restore or logical recovery; directory ADS/hardlink identity and continuous writer/host containment not qualified. Both incidents OPEN; F1/Fable NOT_GRANTED. No same-approval repeat, no platform detour or private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 P1 preservation approved; noncontact preflight prepared; copies PENDING
 
 [Newest handoff: VRES-2026-12-01-R40-P1-PRESERVATION-APPROVED-NONCONTACT-PREFLIGHT-PREPARED-COPIES-PENDING.md](VRES-2026-12-01-R40-P1-PRESERVATION-APPROVED-NONCONTACT-PREFLIGHT-PREPARED-COPIES-PENDING.md)
