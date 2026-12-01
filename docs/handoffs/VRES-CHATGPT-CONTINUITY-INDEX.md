@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 expression outgoing dependency multisets integrated; semantic qualification pending; LIVE HELD
+
+[Newest handoff: VRES-2026-12-01-R40-EXPRESSION-OUTGOING-DEPS-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-EXPRESSION-OUTGOING-DEPS-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Expression-Outgoing-Deps-Private-Continuation.zip, Library ID `libfile_fde3_f-fcfa2d7f7f9c8191bcbe320e4ed8c370_b60c081f6ee08191b8aaba5a5ad0b220`, 3003985 bytes SHA256 `c47f264e6350891d51126aa66d2867ad037aa0c1eea132a3bf555c489835495f`, 167 unique members, all 154 predecessor members byte exact, CRC and independent Library raw readback PASS. SAME held runner 1421484 bytes SHA256 `b1f7eb6b67de67d675109438a14a4af0b7b895cd5bb71d480a9b93e6da478edd`; 469 scoped objects / 875 symbolic expected outgoing edges if optional index present, seven lawful repeated-edge objects, 56 datasets/542 fields unchanged. 31 new native cases DESIGNED / 345 cumulative DESIGNED / zero executed. 28 Python reference Counter cases and independent symbolic inventory/deterministic rebuild/seven pins PASS; both physical barriers intact; all three unconditional dependency/runtime UNKNOWNs retained. Initial ambiguous pair-key draft preserved, NEVER EXECUTE. Native PS/C#/synthetic/PG grammar NOT_RUN; no database/service/Windows contact. NEXT complete remaining SAME A–F, native offline qualification, then separate exact live authorization only after full qualification. Both incidents OPEN; F1/Fable NOT_GRANTED. No new account, VM, R41, repeat probes, main merge, P2 overwrite or private publication. Previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 integrated built-in index-support catalog draft; semantic qualification pending; LIVE HELD
 
 [Newest handoff: VRES-2026-12-01-R40-INDEX-SUPPORT-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-INDEX-SUPPORT-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
