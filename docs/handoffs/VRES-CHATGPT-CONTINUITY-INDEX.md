@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 offline current-data recovery capability blocker; owner decision PENDING; execution HELD
+
+[Newest handoff: VRES-2026-12-01-R40-OFFLINE-DATA-RECOVERY-CAPABILITY-BLOCKER-OWNER-DECISION-PENDING.md](VRES-2026-12-01-R40-OFFLINE-DATA-RECOVERY-CAPABILITY-BLOCKER-OWNER-DECISION-PENDING.md)
+
+Exact uploaded private design 28327 bytes SHA256 3b83f4021c118273f1914a5eee42e3f5a2fdc8725a9bab84c423e1aae3df45d6 fresh PASS. Same frozen private ZIP/candidate and prior source/test evidence retained, not rerun. New bounded review: PDU PG14-18 offline candidate exact upstream 72471b9dd6a85644a21e635e72e947bad60e3111, read.c 3743-3763 predicate lacks actual commit status/lock-only/multixact resolution; static possible wrong inclusion/exclusion, partial decode skipping, Linux/type coverage gaps. PDU_STATIC_VISIBILITY_ACCEPTANCE=FAIL; no executed tests. No qualified exact PG18/E7 full latest-data reader found in bounded review; not universal impossibility. CURRENT_DATA_RECOVERY_METHOD=NOT_ESTABLISHED; no original/copy start, no old dump replacement or loss acceptance. NEXT owner decision: retain hold or separately scoped risk-bearing same-PC data extraction alternative DESIGN/REVIEW ONLY (recommended). Prior design approval consumed, no execution authority. Both incidents OPEN; F1/Fable NOT_GRANTED. No PostgreSQL/service/credentials/restore/Windows/installation/native/main/P2/VM/account/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 original-PC data-preserving recovery design approved; execution HELD
 
 [Newest handoff: VRES-2026-12-01-R40-ORIGINAL-PC-DATA-PRESERVING-RECOVERY-DESIGN-APPROVED-EXECUTION-HELD.md](VRES-2026-12-01-R40-ORIGINAL-PC-DATA-PRESERVING-RECOVERY-DESIGN-APPROVED-EXECUTION-HELD.md)
