@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 offline qualification capsule DRAFT HELD; A–E pending; LIVE HARD HELD
+
+[Newest handoff: VRES-2026-12-01-R40-OFFLINE-QUALIFICATION-CAPSULE-DRAFT-HELD-A-E-PENDING.md](VRES-2026-12-01-R40-OFFLINE-QUALIFICATION-CAPSULE-DRAFT-HELD-A-E-PENDING.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Offline-Qualification-Capsule-Private-Continuation.zip, Library ID `libfile_fde3_f-211ca8c5eef48191abcf649fe9c522e5_b60c081f6ee08191b8aaba5a5ad0b220`, 3452098 bytes SHA256 `3b933b63a9ea9d66df04fbde6b0694133d7d299c0afd4a1b7702a32f9139db6c`, 184 unique members, all 178 incoming members exact, CRC and independent Library raw readback PASS. SAME held runner 1501860 bytes SHA256 `cdece486540177c24ea7ab1a0a46414995e1e89357de9c6f03a37d53c5313ba3` unchanged, both barriers retained. Separate held native qualification capsule 1332854 bytes SHA256 `bde87042fdfd1393865eb32258491224cdc36463c537271280cd358ce2a87353`, unconditional barrier line 8; 66 exact functions, one instrumented dispatcher, two exact C# compilation strings, 390 existing DESIGNED cases/zero native executed. Static byte comparison/deterministic rebuild and 57 projection wrapper/550 field structural checks PASS. Initial rejected builder retained. Native PS/C#/synthetics/PG grammar NOT_RUN; lexical containment not AST/IL proof or security boundary. A–E PENDING; F preparation only. NEXT finish SAME integrated A–E then refresh capsule against final held runner, independently qualify native call closure and seek separate scoped native offline approval (compiler temp files included); live assessment only after full offline qualification and separate approval. Both incidents OPEN; F1/Fable NOT_GRANTED. No main merge, P2 overwrite, account/VM/R41, repeat probes, private publication or Windows state inference. Previous index follows exact.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 integrated bounded type-reference / I/O catalog metadata; semantic qualification pending; LIVE HELD
 
 [Newest handoff: VRES-2026-12-01-R40-TYPE-IO-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-TYPE-IO-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
