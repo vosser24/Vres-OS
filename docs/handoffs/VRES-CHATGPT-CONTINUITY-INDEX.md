@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 integrated bounded type-reference / I/O catalog metadata; semantic qualification pending; LIVE HELD
+
+[Newest handoff: VRES-2026-12-01-R40-TYPE-IO-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-TYPE-IO-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Type-IO-Catalog-Private-Continuation.zip, Library ID `libfile_fde3_f-f4d1ae8f1f448191ac08f6c499f1ad11_b60c081f6ee08191b8aaba5a5ad0b220`, 3258863 bytes SHA256 `59427aa09c97292e4721b1a9734738b8c3f4f4c683c5b31dc96abbedfc305b90`, 178 unique members, all 167 predecessor members byte exact, CRC and independent Library raw readback PASS. SAME held runner 1501860 bytes SHA256 `cdece486540177c24ea7ab1a0a46414995e1e89357de9c6f03a37d53c5313ba3`. 30 source-derived root types / 51 reachable type rows / 124 I/O and related internal routine identities, 20 new detail bindings; prior 104 exact gates retained. 57 datasets/550 typed fields, all 56 previous queries unchanged. 45 Python reference cases PASS; 45 new native cases DESIGNED / 390 cumulative DESIGNED / zero executed. Six pinned source files ref/blob text equality, normalized source transfer FNV64 checks, deterministic rebuild, 8 embedded SHA pins, both physical barriers and all three unconditional dependency/runtime UNKNOWNs retained. Native PS/C#/synthetic/PG grammar NOT_RUN, no database/service/Windows contact. NEXT finish SAME A–F, native offline qualification, then separate exact live authorization only after full qualification. Both incidents OPEN; F1/Fable NOT_GRANTED. No new account, VM, R41, repeat probes, main merge, P2 overwrite or private publication. Previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 expression outgoing dependency multisets integrated; semantic qualification pending; LIVE HELD
 
 [Newest handoff: VRES-2026-12-01-R40-EXPRESSION-OUTGOING-DEPS-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-EXPRESSION-OUTGOING-DEPS-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
