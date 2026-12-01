@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 retained recovery evidence reviewed; independent anchor NOT_ESTABLISHED; owner recovery-design decision PENDING
+
+[Newest handoff: VRES-2026-12-01-R40-RETAINED-RECOVERY-EVIDENCE-OWNER-DESIGN-DECISION-PENDING.md](VRES-2026-12-01-R40-RETAINED-RECOVERY-EVIDENCE-OWNER-DESIGN-DECISION-PENDING.md)
+
+SAME PRIVATE continuation R40-Integrated-Assessment-Independent-Bootstrap-Private-Continuation.zip, Library ID `libfile_fde3_f-3d3288f0f928819190287ddc8f855788_b60c081f6ee08191b8aaba5a5ad0b220`, 3735854 bytes SHA256 `63d4a617af17a370384508ccdc2359a864f31a004b1ed68cf510587fa3bfa412`; fresh upload/Library byte parity, CRC, 192 unique members and all 191 predecessor bytes PASS; frozen runner 1512374 bytes SHA256 `c66ac1251aac9cb17146a817a61f103760d3eefe4720b946ab73bacefef2cd03` unchanged, no new ZIP/code/tests. Pinned original Oct13 incident confirms logical backup POST-E7_048, Nov27 digest/restore rollback rehearsal PASS owner-reported scope only, Nov cold copy postincident manifest/CRC scope limited, full restore NOT_RUN. No trusted preincident041/PITR or independently verifiable current catalog anchor found in retained evidence; not proof of compromise or absence of all backups. Preserve both assets, do not overwrite present data with older dump. NEXT one owner decision: retain in-place hold OR approve original-PC data-preserving restore/reconstruction RECOVERY DESIGN ONLY with independent inputs, current-data preservation, rollback and compatibility/migration evidence. Recommendation design only, PENDING, not execution approval. A/C material blocker, B/D/E partial, F stale/415 designed zero native executed; no new tests/PG/service/native/Windows. Both incidents OPEN; F1/Fable NOT_GRANTED. No main merge/P2 overwrite/credentials/legacy PRISM/new account/VM/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 independent bootstrap blocker confirmed; unchanged candidate; LIVE HARD HELD
 
 [Newest handoff: VRES-2026-12-01-R40-INDEPENDENT-BOOTSTRAP-BLOCKER-DECISION-HELD.md](VRES-2026-12-01-R40-INDEPENDENT-BOOTSTRAP-BLOCKER-DECISION-HELD.md)
