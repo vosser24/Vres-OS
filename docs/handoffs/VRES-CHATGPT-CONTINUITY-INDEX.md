@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 integrated default/extension/terminal review DRAFT HELD; A/C blockers; LIVE HARD HELD
+
+[Newest handoff: VRES-2026-12-01-R40-INTEGRATED-DEFAULT-EXTENSION-TERMINAL-REVIEW-DRAFT-HELD.md](VRES-2026-12-01-R40-INTEGRATED-DEFAULT-EXTENSION-TERMINAL-REVIEW-DRAFT-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Integrated-Review-Private-Continuation.zip, Library ID `libfile_fde3_f-70905a74e39081918d8fe95f96231335_b60c081f6ee08191b8aaba5a5ad0b220`, 3731489 bytes SHA256 `6bcad4a42eeea3e1613bf9a5ffe70062fb8d0ae11f816b35e688238ec81e930e`, 191 unique members, all 184 predecessor members byte exact, CRC and independent Library raw readback PASS. SAME held runner 1512374 bytes SHA256 `c66ac1251aac9cb17146a817a61f103760d3eefe4720b946ab73bacefef2cd03`; eight embedded pins/payloads, 57 projections/550 fields, both barriers, three unconditional UNKNOWNs and deterministic rebuild retained. Original private 797-file tree 8ca6ae09b8830ad9b1ea723ae4265ca1c032c072 reconstructed offline, 8 contract hashes and 41+7 raw migration hashes PASS. Partial B/D/E direct default, membership and terminal evidence draft corrections; A/C bootstrap/grammar/planner safety materially unresolved; remaining A–E PENDING. 415 native DESIGNED / zero executed; old held capsule stale, refresh only after A–E. Native PS/C#/synthetics/PG18 NOT_RUN. NEXT complete SAME integrated A/C and remaining B/D/E, then refresh F and separate exact native offline approval; only after full offline qualification and separate live approval may bounded assessment occur. Both incidents OPEN; F1/Fable NOT_GRANTED. No main merge, P2 overwrite, VM, account, R41, repeat probes, private publication or local state inference. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 offline qualification capsule DRAFT HELD; A–E pending; LIVE HARD HELD
 
 [Newest handoff: VRES-2026-12-01-R40-OFFLINE-QUALIFICATION-CAPSULE-DRAFT-HELD-A-E-PENDING.md](VRES-2026-12-01-R40-OFFLINE-QUALIFICATION-CAPSULE-DRAFT-HELD-A-E-PENDING.md)
