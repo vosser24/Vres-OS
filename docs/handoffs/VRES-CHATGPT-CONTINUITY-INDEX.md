@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 SQL commutator and node layout integrated draft; semantic qualification pending; LIVE HELD
+
+[Newest handoff: VRES-2026-12-01-R40-SQL-COMMUTATOR-NODE-LAYOUT-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-SQL-COMMUTATOR-NODE-LAYOUT-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Sql-Commutator-Node-Layout-Private-Continuation.zip, Library ID `libfile_fde3_f-570be8aa2aac81919d145b3085ea5989_b60c081f6ee08191b8aaba5a5ad0b220`, 2054538 bytes SHA256 `c0b561384a2ba9b78aa1b4845e46276a34a7560e70c2ae18cae1d254c301acf4`, 139 members, all 123 predecessor members exact, CRC and Library readback byte equality PASS. Same integrated held runner 1240503 bytes SHA256 `e021f53266df4b26fa52d1ecf345258feb08e30ad70964bbb876ae998a670cee`; 55 datasets / 534 fields, 2549 source-derived raw stored-body check, 11 positional node layouts and full 8-byte Datum comparison including exact pair CHECK retained; 277 synthetic cases DESIGNED, zero native executed. UNKNOWN_SQL_COMMUTATOR_RUNTIME_AND_DEPENDENCY_CLOSURE retained. Python static/deterministic rebuild/six pins PASS; both execution barriers retained. Native PS/C#/synthetic/PG grammar/body fixture NOT_RUN. Initial incomplete Datum draft preserved, NEVER EXECUTE. Next finish A–F in same candidate, offline native qualification, then separate exact live authorization only after full qualification. Both incidents OPEN, F1/Fable NOT_GRANTED. No R41, VM, account, repeat probes, main merge, P2 overwrite, private publication or local state inference. Previous index follows byte-for-byte unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 scoped catalog metadata integrated; semantic qualification pending; LIVE HELD
 
 [Newest handoff: VRES-2026-12-01-R40-SCOPED-CATALOG-METADATA-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-SCOPED-CATALOG-METADATA-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
