@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 risk-bearing copy extraction alternative design approved; preservation PENDING; execution HELD
+
+[Newest handoff: VRES-2026-12-01-R40-RISK-BEARING-COPY-EXTRACTION-DESIGN-APPROVED-PRESERVATION-PENDING.md](VRES-2026-12-01-R40-RISK-BEARING-COPY-EXTRACTION-DESIGN-APPROVED-PRESERVATION-PENDING.md)
+
+Owner approved DESIGN AND REVIEW ONLY; no execution or loss acceptance. NEW private design R40-Original-PC-Risk-Bearing-Data-Extraction-Alternative-Design-PRIVATE-2026-12-01.txt, Library libfile_fde3_f-482394be0aec8191804c789a76a61e4c_b60c081f6ee08191b8aaba5a5ad0b220, 27324 bytes SHA256 b1bbaa129d52f19e7e276c2585a31414325f839757b967aca05af6f6a808b739; private raw readback exact PASS. Conditional same-PC full stopped-source working copy native extraction; separate detached independent rollback copy, protect originals/both backups, inert typed data, independent clean target later. No qualified host/containment/authentication/data completeness or rollback proof; no copy execution exception. NEXT P1 separate noncontact stopped-source preservation and independent working-copy preparation approval, exact reviewed filesystem-only operation with local exact path/device confirmation. No PostgreSQL executables/contact, no service start/stop, no credential interpretation, no overwrite; abort if not already stopped or independent storage unavailable. Same frozen private ZIP/candidate and prior tests retained NOT_RERUN. Both incidents OPEN; F1/Fable NOT_GRANTED. No DB/restore/Windows/installation/native/main/P2/VM/account/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 offline current-data recovery capability blocker; owner decision PENDING; execution HELD
 
 [Newest handoff: VRES-2026-12-01-R40-OFFLINE-DATA-RECOVERY-CAPABILITY-BLOCKER-OWNER-DECISION-PENDING.md](VRES-2026-12-01-R40-OFFLINE-DATA-RECOVERY-CAPABILITY-BLOCKER-OWNER-DECISION-PENDING.md)
