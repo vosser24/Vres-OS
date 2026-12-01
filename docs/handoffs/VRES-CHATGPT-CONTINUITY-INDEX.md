@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 original-PC data-preserving recovery design approved; execution HELD
+
+[Newest handoff: VRES-2026-12-01-R40-ORIGINAL-PC-DATA-PRESERVING-RECOVERY-DESIGN-APPROVED-EXECUTION-HELD.md](VRES-2026-12-01-R40-ORIGINAL-PC-DATA-PRESERVING-RECOVERY-DESIGN-APPROVED-EXECUTION-HELD.md)
+
+Owner approved DESIGN ONLY. Private design R40-Original-PC-Data-Preserving-Recovery-Design-PRIVATE-2026-12-01.txt, Library ID `libfile_fde3_f-26bbcfa329fc81919a60e80384831f4e_b60c081f6ee08191b8aaba5a5ad0b220`, 28327 bytes SHA256 `3b83f4021c118273f1914a5eee42e3f5a2fdc8725a9bab84c423e1aae3df45d6`, fresh Library readback byte-exact PASS. SAME private bootstrap ZIP 3735854 bytes SHA256 `63d4a617af17a370384508ccdc2359a864f31a004b1ed68cf510587fa3bfa412`, frozen runner unchanged. Fresh source reconstruction 772→782→797 exact trees, 8/8 source, 41+7 original migration, 6/6 held cohort digests and 7/7 historical E7 blob identities PASS (not runtime). Design proposes independent clean local bootstrap and inert latest-data recovery; preserve E7 lineage and forward 049–055 / held 056–061, no ledger rewrite or P2 overwrite. CURRENT_DATA_RECOVERY_METHOD=NOT_ESTABLISHED; bootstrap/compatibility/rollback not qualified. NEXT select and qualify bounded non-executing PG18/E7 complete current-data extraction capability; if unavailable seek separate owner decision, no live retry. No old dump replacement or data loss inferred. Both incidents OPEN; F1/Fable NOT_GRANTED. No PG/service/DB creation/restore/credentials/native/Windows/installation/activation/main merge/alternate account/VM/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 retained recovery evidence reviewed; independent anchor NOT_ESTABLISHED; owner recovery-design decision PENDING
 
 [Newest handoff: VRES-2026-12-01-R40-RETAINED-RECOVERY-EVIDENCE-OWNER-DESIGN-DECISION-PENDING.md](VRES-2026-12-01-R40-RETAINED-RECOVERY-EVIDENCE-OWNER-DESIGN-DECISION-PENDING.md)
