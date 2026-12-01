@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 integrated built-in index-support catalog draft; semantic qualification pending; LIVE HELD
+
+[Newest handoff: VRES-2026-12-01-R40-INDEX-SUPPORT-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-INDEX-SUPPORT-CATALOG-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
+
+Current PRIVATE continuation: R40-Integrated-Assessment-Index-Support-Catalog-Private-Continuation.zip, Library ID `libfile_fde3_f-b425c18b8ff48191b3c54cb64cf434c3_b60c081f6ee08191b8aaba5a5ad0b220`, 2516591 bytes SHA256 `72b7039a89104a75b982b4b15dd3910891099076f0c26db4674eaa52695cd0d9`, 154 members, all 139 predecessor members exact, CRC and Library readback byte equality PASS. Same integrated held runner 1404373 bytes SHA256 `d6e4d1892abf60e73f41c0d099e03a68ee920ed4ae4513500a0aeb5aa813e9be`; 56 datasets / 542 fields, 2 methods / 4 families / 5 classes / 112 strategy entries / 60 support entries / 177 direct routines source-derived; 314 synthetic cases DESIGNED, zero native executed. Both runtime/dependency UNKNOWNs retained; Python static/deterministic rebuild/seven pins PASS; both physical barriers retained. Native PS/C#/synthetic/PG grammar/body fixture NOT_RUN. Rejected missing-handler fixture draft preserved, NEVER EXECUTE. Next finish A–F in same candidate, offline native qualification, then separate exact live authorization only after full qualification. Both incidents OPEN, F1/Fable NOT_GRANTED. No R41, VM, account, repeat probes, main merge, P2 overwrite, private publication or local state inference. Complete immutable predecessor history retained; previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 SQL commutator and node layout integrated draft; semantic qualification pending; LIVE HELD
 
 [Newest handoff: VRES-2026-12-01-R40-SQL-COMMUTATOR-NODE-LAYOUT-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md](VRES-2026-12-01-R40-SQL-COMMUTATOR-NODE-LAYOUT-DRAFT-SEMANTIC-QUALIFICATION-PENDING-LIVE-HELD.md)
