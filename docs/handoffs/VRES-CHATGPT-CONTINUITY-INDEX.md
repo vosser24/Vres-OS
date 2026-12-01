@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-01 — R40 P1 preservation approved; noncontact preflight prepared; copies PENDING
+
+[Newest handoff: VRES-2026-12-01-R40-P1-PRESERVATION-APPROVED-NONCONTACT-PREFLIGHT-PREPARED-COPIES-PENDING.md](VRES-2026-12-01-R40-P1-PRESERVATION-APPROVED-NONCONTACT-PREFLIGHT-PREPARED-COPIES-PENDING.md)
+
+Owner P1 approval GRANTED for already-stopped source preservation and independent copy preparation only. New PRIVATE R40-P1-Stopped-Source-Storage-Preflight-PRIVATE.txt, Library libfile_fde3_f-04fd31b835748191b777a1e0521cf712_b60c081f6ee08191b8aaba5a5ad0b220, 18917 bytes SHA256 c84c7b5d42e4221749759fcbfc3d20271bfc81ba8eb56c15f8a1ab557549eef3; strict UTF8/Library exact readback PASS. Static review only, actual Windows parser/run NOT_RUN. No copy runner, service start/stop, PG executable/contact, credential decoding, directory creation or data copy. NEXT owner runs exact hash/parser-guarded metadata preflight once on original PC, returns only R40_ markers; same P1 approval retained. Actual source/independent media/complete scope/destinations and final local confirmation pending. No same-disk substitution/automatic retry. Both incident holds OPEN; F1/Fable NOT_GRANTED. No native/installation/main/P2/VM/account/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 risk-bearing copy extraction alternative design approved; preservation PENDING; execution HELD
 
 [Newest handoff: VRES-2026-12-01-R40-RISK-BEARING-COPY-EXTRACTION-DESIGN-APPROVED-PRESERVATION-PENDING.md](VRES-2026-12-01-R40-RISK-BEARING-COPY-EXTRACTION-DESIGN-APPROVED-PRESERVATION-PENDING.md)
