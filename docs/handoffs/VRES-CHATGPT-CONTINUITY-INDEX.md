@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4E/M4F retained E7 evidence PASS scope limited; staged-route decision pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4E-M4F-RETAINED-E7-EVIDENCE-PASS-STAGED-DECISION-PENDING.md](VRES-2026-12-02-R40-M4E-M4F-RETAINED-E7-EVIDENCE-PASS-STAGED-DECISION-PENDING.md)
+
+Fresh canonical docs/main/protected feature refs/trees/parents/install/issues and incoming index/handoff full path/blob equality PASS. Owner approved limited nonconfidential offline evidence review, no new PostgreSQL authorization. M4E selected receipt/artifact binding and ordered E7 TOC pair PASS scope limited; all 10 retained DBs UTF8=6 (9 connectable/1 nonconnectable), retained setting rows zero. M4F selected schema binding PASS scope limited: R01/R02 checks/task nullable, R05 sequence/default/ownership, R06 index, R07-R09 triggers exact literal matches; R10-R14 five complete public routine body SHA256 and header matches; R04 18/18 ordered prefix, full constraints pending; R03 policy unread, R15 ACL withheld, current identity/full parity UNKNOWN. Both selectors' exact approved lengths/hashes freshly verified in container; native parser/execution PASS owner-reported; no private publication. NEXT integrated actual metadata/evidence contract and residual R04, recommend separately decided staged metadata-only route (decision PENDING, not execution approval), no further isolated mechanical tests. Both incidents OPEN, F1/Fable NOT_GRANTED, exact collection/restore/production HELD. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 upstream pre-SQL ordering verified; encoding route identified; actual evidence HELD
 
 [Newest handoff: VRES-2026-12-02-R40-M4-PRE-SQL-UPSTREAM-VERIFIED-ACTUAL-EVIDENCE-HELD.md](VRES-2026-12-02-R40-M4-PRE-SQL-UPSTREAM-VERIFIED-ACTUAL-EVIDENCE-HELD.md)
