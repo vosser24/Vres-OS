@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M0 approved; integrated M1-M3 candidate prepared; local release pending
+
+[Newest handoff: VRES-2026-12-02-R40-M0-APPROVED-INTEGRATED-M1-M3-CANDIDATE-LOCAL-RELEASE-PENDING.md](VRES-2026-12-02-R40-M0-APPROVED-INTEGRATED-M1-M3-CANDIDATE-LOCAL-RELEASE-PENDING.md)
+
+Owner explicitly APPROVED M0 standard bounded same-PC/account/OS/vendor trusted-host copy-only recovery, residual risk accepted not loss; execution conditional on exact local review/one release. No M0 reapproval. NEW PRIVATE R40-M1-M3-Standard-Copy-Recovery-PRIVATE-CANDIDATE.txt Library libfile_fde3_f-c047056bd008819195823afc8ebc25e5_b60c081f6ee08191b8aaba5a5ad0b220 91157 bytes 868 lines SHA256 2644f46dc67ed12f537fcf2ed49bb95a417baecc1a86eabe4aa88137b8c84fe2 exact private readback/UTF8/15 narrow source checks PASS; native parser/compiler/runtime NOT_RUN. Five retained inputs fresh hash PASS; six reference digests recomputed PASS. Integrated receipt/manifest/NTFS/SCM-query/vendor/config/sizing/one copy startup/explicit native SCRAM/metadata+ledger/serial complete custom archives/globals no-role-passwords/TOCs/verified fast-stop candidate. Local review/confirmation and actual gates PENDING; no automatic retry. NEXT exact hash/parser guarded ordinary PS5.1 x64 local integrated admission and one local phrase if gates/review pass (or review actual sanitized result). P1 and Fable review complete no repeat. Both incidents OPEN; F1/Fable NOT_GRANTED; copy exception conditional on exact local release only, production held. No original contact, native, main/P2, private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 standard M1-M3 copy recovery review runbook prepared; exact release HELD
 
 [Newest handoff: VRES-2026-12-02-R40-STANDARD-COPY-M1-M3-REVIEW-RUNBOOK-HELD-OWNER-RELEASE-PENDING.md](VRES-2026-12-02-R40-STANDARD-COPY-M1-M3-REVIEW-RUNBOOK-HELD-OWNER-RELEASE-PENDING.md)
