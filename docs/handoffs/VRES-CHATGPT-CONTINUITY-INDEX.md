@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 same-AppContainer environment correction approved; exact runner prepared, local result PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-SAME-APPCONTAINER-ENVIRONMENT-CORRECTION-APPROVED-PREPARED-PENDING.md](VRES-2026-12-02-R40-SAME-APPCONTAINER-ENVIRONMENT-CORRECTION-APPROVED-PREPARED-PENDING.md)
+
+Owner approved one corrected benign attempt, existing successfully created AppContainer profile only. NEW PRIVATE R40-Same-AppContainer-Environment-Corrected-Qualification-PRIVATE.txt Library libfile_fde3_f-09c841548a3481919e3ad5c562092882_b60c081f6ee08191b8aaba5a5ad0b220 42381 bytes SHA256 b111830fd4913a2cbcdb35071f1f823b950cb3806f54b70cbdc76da4b7804132 original hash, 20 anchored replacements, 22 static checks, lexical checks, UTF8 and private raw readback exact PASS. Correct caller LOCALAPPDATA and explicit 7-variable child environment, supported existing-profile SID/folder binding plus prior log and ACL metadata, fixed new scratch collision guard, no profile creation/deletion fallback. Original fixture/job/access/transport and success gates preserved, explicit launch error and final job accounting added. Native parser/compiler/launch/access/transport NOT_RUN. NEXT ordinary same-account x64 PS5.1 -NoProfile NOT elevated, hash/parser guarded script once, local RUN R40 SAME APPCONTAINER CORRECTED QUALIFICATION ONLY; return R40_ markers. Preserve all earlier evidence; no retry or new profile. If inadequate HOLD and reconsider recovery route. Even benign PASS not production admission. No real data/runtime staging. P1 complete, both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No PG/service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 AppContainer profile created; launch Win32 203 HELD; same-profile environment correction decision PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-APPCONTAINER-PROFILE-CREATED-LAUNCH-203-HELD-ENVIRONMENT-CORRECTION-DECISION.md](VRES-2026-12-02-R40-APPCONTAINER-PROFILE-CREATED-LAUNCH-203-HELD-ENVIRONMENT-CORRECTION-DECISION.md)
