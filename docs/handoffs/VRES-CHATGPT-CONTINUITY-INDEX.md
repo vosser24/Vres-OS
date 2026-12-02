@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M1-M3 nine database exports complete; M4 review pending
+
+[Newest handoff: VRES-2026-12-02-R40-M1-M3-NINE-DATABASE-EXPORT-COMPLETE-M4-REVIEW-PENDING.md](VRES-2026-12-02-R40-M1-M3-NINE-DATABASE-EXPORT-COMPLETE-M4-REVIEW-PENDING.md)
+
+Actual owner-reported standard copy recovery complete scope-limited: first LOCAL_SCOPE PHYSICAL_NETWORK_LINK_PRESENT refusal before release/start retained; distinct pre-release re-entry phrase not recorded, successful exact local release under M0 entered/consumed. Candidate exact hash fresh PASS. SCM query-only, receipt/manifest/working/hardlink/config gates PASS_SCOPE_LIMITED, vendor 22 runtime/647 share/12 OS candidates, checksum enabled 5465 files/17846 blocks/0 bad, one copy start, native SCRAM, exact E7_048 ledger PASS, 9/9 metadata/custom archives/TOCs, globals no-role-passwords True, fast stop and verified copy/client shutdown PASS_SCOPE_LIMITED, final private receipt CREATED. M1_M3=EXPORT_COMPLETE_SCOPE_LIMITED_OWNER_WARNING_REVIEW_REQUIRED. Do not repeat M1-M3; preserve used working copy and all private exports/receipts/backup evidence. NEXT explicit local warning review, separately authorized M4 exact receipt/hash/definition review, scratch reconstruction and full logical parity; no blind restore, source-value parity baseline required, no automatic new copy start. Both incidents OPEN; M0 approved, one-copy exception consumed, F1/Fable NOT_GRANTED, M4 and production not authorized. No original contact, native, main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M0 approved; integrated M1-M3 candidate prepared; local release pending
 
 [Newest handoff: VRES-2026-12-02-R40-M0-APPROVED-INTEGRATED-M1-M3-CANDIDATE-LOCAL-RELEASE-PENDING.md](VRES-2026-12-02-R40-M0-APPROVED-INTEGRATED-M1-M3-CANDIDATE-LOCAL-RELEASE-PENDING.md)
