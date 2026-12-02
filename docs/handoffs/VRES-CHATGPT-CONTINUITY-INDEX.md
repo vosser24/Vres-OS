@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 P1 local rollback and working copies VERIFIED; extraction admission PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-LOCAL-ROLLBACK-AND-WORKING-COPIES-VERIFIED-EXTRACTION-ADMISSION-PENDING.md](VRES-2026-12-02-R40-LOCAL-ROLLBACK-AND-WORKING-COPIES-VERIFIED-EXTRACTION-ADMISSION-PENDING.md)
+
+Owner-reported optimized R2 completed successfully: hash/parser/compiler/smoke PASS, nine numeric Robocopy exit 1 results, all 8 scopes content PASS, 603696 files/73426 dirs/12715443179 logical bytes/two named streams; cluster-copy manifest parity PASS, rollback and working PASS_SCOPE_LIMITED, VERIFIED=True, LOCAL_COPIES_VERIFIED_SCOPE_LIMITED. Exact R2 48083 bytes SHA256 0f0871e76230c3eca1cccb8ead704bcce6a79b66a3a43c605c72e85543d2f36a fresh local bytes/readback parity PASS. Private owner transcript 34723 bytes hash caf7e16b32a65e4cadf01dc4c9b67a225221e7df60c453e37c6a5686d51a15b7; no paths/data published. Preserve successful root, originals, both backups, failed attempts, receipt/manifests locally. Same disk only, full restore/logical recovery/continuous writer exclusion/host containment not established; root ACL scope only. NEXT integrated copy-only extraction admission review using actual successful copy and retained design, not another backup, no execution without distinct specific incident authority and adequate safeguards. Both incidents OPEN; F1/Fable NOT_GRANTED. No PG/service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 optimized R1 fixture held at blank exit code; targeted R2 prepared
 
 [Newest handoff: VRES-2026-12-02-R40-OPTIMIZED-FIXTURE-EXITCODE-HELD-R2-PREPARED.md](VRES-2026-12-02-R40-OPTIMIZED-FIXTURE-EXITCODE-HELD-R2-PREPARED.md)
