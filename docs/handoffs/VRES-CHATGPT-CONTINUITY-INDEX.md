@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 standard M1-M3 copy recovery review runbook prepared; exact release HELD
+
+[Newest handoff: VRES-2026-12-02-R40-STANDARD-COPY-M1-M3-REVIEW-RUNBOOK-HELD-OWNER-RELEASE-PENDING.md](VRES-2026-12-02-R40-STANDARD-COPY-M1-M3-REVIEW-RUNBOOK-HELD-OWNER-RELEASE-PENDING.md)
+
+Owner continuation includes proposed M0 authorization conditioned on exact review/local confirmation; not inferred as executed or unequivocal operational consent. NEW PRIVATE review runbook R40-M1-M3-Standard-Copy-Recovery-PRIVATE-HELD.txt Library libfile_fde3_f-0178da9bece081919f8073e9bad8fb3f_b60c081f6ee08191b8aaba5a5ad0b220, 36279 bytes SHA256 00b7a4f4db271680927e99a72830627e07ea567fedfd8e3b13a16696a58f22db exact readback PASS. Four retained inputs fresh hash PASS; six ledger reference set digests recomputed PASS, E7_048 canonical digest 7b81fea36ac356ec43edfd2b67ea8a6e0e0b4e196f514218646de504c0b8a95e. Integrated standard PG copy path/manifest/hardlink/runtime/config/identity/SCRAM/inventory/custom archives/globals no-role-passwords/TOC/fast-stop contract reviewed; proposed limits not approved; exact local bindings and final safe operator sequence NOT_READY. NEXT explicit M0 decision then exact local procedure/release and M1-M3 once; no repeated P1 or qualifiers. Both incidents OPEN; F1/Fable and copy exception NOT_GRANTED. No local or PG execution, production/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 Fable advisory reconciled; standard recovery M0 decision PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-FABLE-ADVISORY-RECONCILED-STANDARD-RECOVERY-DECISION-PENDING.md](VRES-2026-12-02-R40-FABLE-ADVISORY-RECONCILED-STANDARD-RECOVERY-DECISION-PENDING.md)
