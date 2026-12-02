@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 nine archive offline extraction complete; full definition review pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4-NINE-ARCHIVE-OFFLINE-EXTRACTION-COMPLETE-DEFINITION-REVIEW-PENDING.md](VRES-2026-12-02-R40-M4-NINE-ARCHIVE-OFFLINE-EXTRACTION-COMPLETE-DEFINITION-REVIEW-PENDING.md)
+
+Owner approved warning review; first wrapper PREFLIGHT conversion HELD preserved, corrected log hash/receipt/lifecycle PASS, 10 LOG/1 unclassified/0 flagged, old client stderr not captured; owner expressly accepted limitations for offline M4. R1 45 hashes PASS then DATABASE_METADATA_IDENTITY HELD before extraction; R2 explicitly approved once, native 22 OID cases PASS, ten string rows/three legacy rejects, exact 45 hashes/receipt/9 archive bindings/E7 retained digest PASS; 8 utility members/9 OS candidates/2 extension cohorts/10 share members, one missing direct install script (chain review pending). Nine offline archive list/schema pairs complete, zero nonblank decoded stdout/stderr, 3952 ordered TOC entries exact, 638 data-entry cues, final private receipt CREATED. M4_OFFLINE_EXTRACTION=COMPLETE_SCOPE_LIMITED_OWNER_REPORTED; full definition review PENDING; R2 one-shot consumed. Exact R1/R2 source hashes and private Library byte readback PASS. NEXT read private READ-FIRST guide, resolve extension chain and actual definitions, plan restore ordering and genuine source-value baseline; separately approved scratch reconstruction/parity, no source-copy restart assumed. Both incidents OPEN; F1/Fable NOT_GRANTED, scratch/production held. No repeat exports/extraction, native, main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M1-M3 nine database exports complete; M4 review pending
 
 [Newest handoff: VRES-2026-12-02-R40-M1-M3-NINE-DATABASE-EXPORT-COMPLETE-M4-REVIEW-PENDING.md](VRES-2026-12-02-R40-M1-M3-NINE-DATABASE-EXPORT-COMPLETE-M4-REVIEW-PENDING.md)
