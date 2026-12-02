@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 copy-only extraction admission HELD; containment qualification PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-COPY-ONLY-EXTRACTION-ADMISSION-CONTAINMENT-BLOCKER-QUALIFICATION-PENDING.md](VRES-2026-12-02-R40-COPY-ONLY-EXTRACTION-ADMISSION-CONTAINMENT-BLOCKER-QUALIFICATION-PENDING.md)
+
+P1 successful local backups retained, no repeat. Fresh exact private R2/two designs/prior reconciliation hashes PASS; partial contract JSON/56 lower-bound source mappings PASS, not exact SQL manifest. NEW private non-executable R40-Integrated-Copy-Only-Extraction-Admission-PRIVATE-2026-12-02.txt Library libfile_fde3_f-31c2a51018c881918634d51752e69eb6_b60c081f6ee08191b8aaba5a5ad0b220 21403 bytes SHA256 13b1a0bacf6c8d7c3989198657f5a44f176769cc481666091daea65ae68d2106 raw readback exact PASS. Concrete blocker: R2 private root grants ordinary current user FullControl, filtered token not containment; protected backup/profile/credential access denial NOT_ESTABLISHED. Prior original SCRAM and vendor pins reused; copy authentication/runtime closure/config/query manifest/launcher/stop not qualified. Proposed one copy-only bounded cohort not runnable or authorized. NEXT separate limited owner approval for integrated non-PG containment and extraction admission qualification (existing account/PC, benign scratch fixture and fixed source-derived manifest, exact working/receipt/vendor binding, no protected-path/policy changes or credential access). If inadequate safeguards HOLD; no uncontained copy startup, no repeat backup or design. Both incidents OPEN; F1/Fable NOT_GRANTED; COPY_ONLY_EXECUTION_EXCEPTION=NOT_GRANTED. No PG even SELECT, service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 P1 local rollback and working copies VERIFIED; extraction admission PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-LOCAL-ROLLBACK-AND-WORKING-COPIES-VERIFIED-EXTRACTION-ADMISSION-PENDING.md](VRES-2026-12-02-R40-LOCAL-ROLLBACK-AND-WORKING-COPIES-VERIFIED-EXTRACTION-ADMISSION-PENDING.md)
