@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4S1 missing transport reconstructed; integrated offline admission HELD
+
+[Newest handoff: VRES-2026-12-02-R40-M4S1-TRANSPORT-REBUILT-OFFLINE-ADMISSION-HELD.md](VRES-2026-12-02-R40-M4S1-TRANSPORT-REBUILT-OFFLINE-ADMISSION-HELD.md)
+
+Owner supplied exact original staged ZIP but lacks historical transport ZIP; do not request it again. NEW SINGLE private R40-M4S1-Continuation-REBUILT-R2-PRIVATE-HELD.zip 181082 bytes SHA256 c435f6d33a7ae746c6997213bb00f4eb1c09cf218d27fdd86ec13d4ffbe8a33f; 14 members including original ZIP unchanged, 9 fully commented 563 exact capture statements, rebuilt C# 75/632 descriptor match, 150 NEW Python reference fixtures PASS (native NOT_RUN), integrated offline admission candidate 116104 bytes SHA256 44e9d82f3c180bd1458cfa22a067b929604e76549a7934679acc6e5ab34cd9ac. ZIP/member readback PASS. No private publication or Library upload. NEXT exact scoped offline admission approval incl existing compiler temp activity, current used-copy identity/metadata/SCM/control/protected pins/runtime/capacity; actual Windows NOT_RUN. Native prompt/cancellation/session runner NOT_SEALED; bootstrap not established. No PG contact, startup, metadata/production execution; both holds OPEN. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4S0 PASS scope limited; native transport prepared HELD; admission unresolved
 
 [Newest handoff: VRES-2026-12-02-R40-M4S0-PASS-NATIVE-TRANSPORT-PREPARED-ADMISSION-HELD.md](VRES-2026-12-02-R40-M4S0-PASS-NATIVE-TRANSPORT-PREPARED-ADMISSION-HELD.md)
