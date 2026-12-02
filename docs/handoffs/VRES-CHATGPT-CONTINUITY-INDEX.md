@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4B mechanical review complete; exact extension path identified; full definition review pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4B-MECHANICAL-REVIEW-COMPLETE-EXTENSION-PATH-IDENTIFIED.md](VRES-2026-12-02-R40-M4B-MECHANICAL-REVIEW-COMPLETE-EXTENSION-PATH-IDENTIFIED.md)
+
+Owner actual guarded M4B length/hash/UTF8/parser PASS, 75 review artifacts/20 source definition inputs/10 extension share files matched, 36 decoded outputs zero nonblank, both DLL hashes matched. pg_trgm source/default 1.6 in 7 DBs, direct missing, candidate 1.3 base -> 1.4 -> 1.5 -> 1.6 all filenames present, 7 omitted-version cues; plpgsql source/default 1.0 in 9 DBs, direct present, no one-line creation cues consistent with default initialization. Filename path identified scope limited, actual scripts/member definitions not yet reviewed. M4B mechanical COMPLETE_SCOPE_LIMITED_OWNER_REPORTED, no PG/utility/file writes. Fresh exact private helper/R2/M1-M3 hashes PASS; both incidents OPEN, F1/Fable NOT_GRANTED, scratch/production held. NEXT actual ten-area definition/restore-plan review using private guide and trusted reference material; genuine source baseline separate approval if required, no repeat helper/extraction/qualifiers, no blind restore or private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4B private local definition review helper prepared; actual result pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4B-LOCAL-DEFINITION-REVIEW-PREPARED-RESULT-PENDING.md](VRES-2026-12-02-R40-M4B-LOCAL-DEFINITION-REVIEW-PREPARED-RESULT-PENDING.md)
