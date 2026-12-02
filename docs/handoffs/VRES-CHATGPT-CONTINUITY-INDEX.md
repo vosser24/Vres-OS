@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 disposable workspace approved; pre-staging HELD, AppContainer decision PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-WORKSPACE-APPROVED-PRESTAGING-HELD-APPCONTAINER-BOUNDARY-DECISION-PENDING.md](VRES-2026-12-02-R40-WORKSPACE-APPROVED-PRESTAGING-HELD-APPCONTAINER-BOUNDARY-DECISION-PENDING.md)
+
+Owner approved disposable execution workspace and non-PG qualification only, conditional staging after adequate safeguards. Bounded public design review: new directory ACL/restricted token/job/desktop alone insufficient for full required protection. Native Windows AppContainer/LPAC stronger candidate, documented per-app profile creation adds user-specific folders/registry outside current no-profile-change consent; profileless variant not qualified, localhost TCP route not assumed compatible. Windows PG18 Unix-domain socket candidate only, exact EDB/runtime/local IPC unqualified. No workspace/fixture/PG/data staging/profile/policy/ACL changes or new runner; PRESTAGING_HELD. NEXT distinct owner decision: one new per-app AppContainer profile under existing account and benign non-PG qualification ONLY, no network capability/exemption, no new account/VM/Sandbox/installation/deletion; no real data staging until sufficient boundary reviewed. If declined or insufficient, HOLD or separately approved local specialist review. No repeat backups/diagnostics. Both incidents OPEN; F1/Fable and copy exception NOT_GRANTED. No service/credentials/restore/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 ACL shape confirmed; disposable execution workspace decision PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-ACL-SHAPE-CONFIRMED-DISPOSABLE-EXECUTION-WORKSPACE-DECISION-PENDING.md](VRES-2026-12-02-R40-ACL-SHAPE-CONFIRMED-DISPOSABLE-EXECUTION-WORKSPACE-DECISION-PENDING.md)
