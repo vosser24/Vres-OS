@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 containment qualification approved; decisive ACL gate prepared, local result PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-QUALIFICATION-APPROVED-ACL-GATE-PREPARED-PENDING.md](VRES-2026-12-02-R40-CONTAINMENT-QUALIFICATION-APPROVED-ACL-GATE-PREPARED-PENDING.md)
+
+Owner approved non-PG COPY-ONLY CONTAINMENT AND EXTRACTION ADMISSION QUALIFICATION ONLY. P1 complete, no repeat. NEW PRIVATE bundle R40-Copy-Only-Containment-and-Extraction-Qualification-PRIVATE.zip Library libfile_fde3_f-6615e2a7585481919354e465e086ef08_b60c081f6ee08191b8aaba5a5ad0b220 56089 bytes SHA256 5ffce08b60ebf3ba7ba3ce60e9452a60418bfae14f0189acd08aee514e613648, private raw readback exact PASS. Members: ACL gate TXT 24549 bytes 20533e9cf9afd981f97eced3e9ef1bae3b5a45195cd6b7f6fded93c960eafe0b; inert projection JSON 369402 bytes 8c486d42ee28514be30de90a9ae715f24f798b3d87c48ae29c42df2f5e31f597. Fresh E7 41 raw source blob matches, 8 tail/db connector pins, 56 tables/720 columns/50 expected sequences/1 optional vector, 107 projection SHA checks PASS scope limited; 15 Python framing fixtures PASS only. Actual schema/typed semantic decoder/PG grammar NOT_QUALIFIED. R2 owner implicit ACL-control concern; decisive metadata and benign scratch AccessCheck gate prepared, Windows parser/compile/token fixtures NOT_RUN. No restricted child/job/desktop/IPC yet, full working bytes/hardlinks not qualified. NEXT exact two member hash/parser-guarded local run in existing elevated PS5.1 x64, -ProjectionPath JSON, confirm RUN R40 CONTAINMENT QUALIFICATION ONLY, return R40_ markers only; one attempt always HELD, no retry. If blocker confirmed review concrete owner choices, no ordinary copy start. Both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No PG/service/credentials/protected changes/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 copy-only extraction admission HELD; containment qualification PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-COPY-ONLY-EXTRACTION-ADMISSION-CONTAINMENT-BLOCKER-QUALIFICATION-PENDING.md](VRES-2026-12-02-R40-COPY-ONLY-EXTRACTION-ADMISSION-CONTAINMENT-BLOCKER-QUALIFICATION-PENDING.md)
