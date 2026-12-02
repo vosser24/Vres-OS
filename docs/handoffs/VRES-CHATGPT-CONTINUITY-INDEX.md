@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 concrete source-evidence contract R1 HELD; pre-SQL gate and actual allowlist unresolved
+
+[Newest handoff: VRES-2026-12-02-R40-M4-SOURCE-EVIDENCE-CONTRACT-R1-HELD.md](VRES-2026-12-02-R40-M4-SOURCE-EVIDENCE-CONTRACT-R1-HELD.md)
+
+Fresh canonical docs/main/protected feature refs/trees/parents/install/issues and independent prior index/handoff full equality PASS. Exact uploaded design and retained M1-M3 source hashes PASS. Actual targeted source review identifies missing explicit LOGIN event-trigger gate before first SQL; prior zero role/DB settings scope-limited, current state UNKNOWN; no proof trigger existed or ran. E7 042-048 full public text review/tree binding PASS scope limited, actual definitions UNKNOWN. NEW PRIVATE R40-M4-Source-Evidence-Contract-R1-PRIVATE-HELD.txt 23334 bytes SHA256 b21c4dc2132397fdaa03c739fc77038b91e09073c02a8de2c42f6cd8a56e08b1 strict UTF8/16 narrow static projection shape/private raw readback PASS. 16 fixed structural catalog projection fragments, 15 expected public E7 object reference rows, one exact held public-source table data contract. SQL parser/execution NOT_RUN, full finite allowlist/codecs/current receipts/budget not established; EXACT_COLLECTION_RUNBOOK=NOT_PREPARED. NEXT actual nonconfidential semantic evidence with consent and pre-login gate, resolve exact finite read coverage or retain specific privacy/review blockers; no generic mechanical programme, no new startup approval requested. Both incidents OPEN, F1/Fable NOT_GRANTED, scratch/production held. No product changes/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 remaining M4 integrated evidence and restore design prepared; exact runbook HELD
 
 [Newest handoff: VRES-2026-12-02-R40-M4-INTEGRATED-EVIDENCE-RESTORE-DESIGN-HELD.md](VRES-2026-12-02-R40-M4-INTEGRATED-EVIDENCE-RESTORE-DESIGN-HELD.md)
