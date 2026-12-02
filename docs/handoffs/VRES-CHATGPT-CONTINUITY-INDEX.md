@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 actual upstream extension definition review complete; local reference binding pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4-EXTENSION-REFERENCE-SEMANTIC-REVIEW-LOCAL-BINDING-PENDING.md](VRES-2026-12-02-R40-M4-EXTENSION-REFERENCE-SEMANTIC-REVIEW-LOCAL-BINDING-PENDING.md)
+
+Fresh canonical docs/main/protected feature HEAD/tree/parents, installation and issues PASS, exact prior index/handoff blobs PASS. Fresh exact private M4B helper hash PASS; E7 tree listing 48 migrations confirmed. Actual all ten public PostgreSQL REL_18_7 control/SQL definitions reviewed at immutable f5c41f6681c910b3f69951bf6fb97c6d74605d25, SHA256 exact LF/pure CRLF digest table recorded. pg_trgm fresh 1.3->1.4->1.5->1.6 reference contents coherent, historical 1.2->1.3 direct catalog update not used; plpgsql 1.0 handler/language/ownership definitions reviewed. NEXT one fixed ten-file local read-only vendor digest binding to reviewed reference, no repeated M4B or extraction, then actual source members and remaining nine DB semantic review. Local vendor equivalence NOT_RUN, actual source members/full definition review PENDING, privacy/reference access blocker retained; scratch/production held, both incidents OPEN, F1/Fable NOT_GRANTED. No new PG, specialist, local changes or private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4B mechanical review complete; exact extension path identified; full definition review pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4B-MECHANICAL-REVIEW-COMPLETE-EXTENSION-PATH-IDENTIFIED.md](VRES-2026-12-02-R40-M4B-MECHANICAL-REVIEW-COMPLETE-EXTENSION-PATH-IDENTIFIED.md)
