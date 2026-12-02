@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4S0 PASS scope limited; native transport prepared HELD; admission unresolved
+
+[Newest handoff: VRES-2026-12-02-R40-M4S0-PASS-NATIVE-TRANSPORT-PREPARED-ADMISSION-HELD.md](VRES-2026-12-02-R40-M4S0-PASS-NATIVE-TRANSPORT-PREPARED-ADMISSION-HELD.md)
+
+Fresh canonical docs/main/protected feature refs/trees/parents/install/issues and incoming index/handoff full equality PASS. M4S0 actual owner result: native parser/approved bytes PASS, 9/9 retained archive roster, capacity threshold PASS current drive only, R04 18/18 complete declarations, 11/11 CHECK, 4/4 keys, 5/5 FKs, zero extra inline/other target ALTERs; NOT NULL catalog rows/current dependencies not observed, R15 withheld. No PG contact. NEW private R40-M4S1-Native-Transport-PRIVATE-HELD.zip 100790 bytes SHA256 8c7dc2b6e152e68469a25a37662e7214dc25fdebb2f6c71646e7ffc9ec1bb6d6; 12 members, 9 fully commented capture fragments/563 exact fixed COPY matches, C# validator source 75/75 projection/632 field static matches, 150 new Python reference fixtures PASS, native compilation/runtime NOT_RUN. New upstream psql client_encoding auto precedence and native prompt fallback/unchecked echo-mode result reviewed; explicit child PGCLIENTENCODING=UTF8 and positive console/cancellation admission required. No prior incident assertion. NEXT integrated current host admission/bootstrap decision and native runner/renderer/validator/stop completion; no more repeated offline definition checks, no incomplete execution release. Both holds OPEN; metadata/production execution NOT_AUTHORIZED. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 staged design APPROVED; fixed bounded metadata contract prepared HELD
 
 [Newest handoff: VRES-2026-12-02-R40-M4-STAGED-DESIGN-APPROVED-FIXED-METADATA-CONTRACT-HELD.md](VRES-2026-12-02-R40-M4-STAGED-DESIGN-APPROVED-FIXED-METADATA-CONTRACT-HELD.md)
