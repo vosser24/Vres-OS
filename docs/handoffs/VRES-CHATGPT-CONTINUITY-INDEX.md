@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 prior local preflight PASS scope limited; confirmation cancelled; optimized copy prepared
+
+[Newest handoff: VRES-2026-12-02-R40-LOCAL-PREFLIGHT-PASS-OWNER-CANCELLED-OPTIMIZED-COPY-PREPARED.md](VRES-2026-12-02-R40-LOCAL-PREFLIGHT-PASS-OWNER-CANCELLED-OPTIMIZED-COPY-PREPARED.md)
+
+Owner-reported old local runner hash/parser, stopped control, historical pins and full preflight PASS scope limited; 603696 files, 73426 dirs, 12715443179 bytes, 58165183467 reserve estimate, 152473415680 free. OWNER_CONFIRMATION/OWNER_CANCELLED, NEW_DESTINATION_CREATED=False, VERIFIED=False, HELD_NO_RETRY; no copies. Old script superseded, no repeat six-hour prehash. Owner requested optimization, existing LOCAL BACKUPS ONLY approval unchanged. NEW private R40-Local-Backup-OPTIMIZED-PRIVATE.txt, Library libfile_fde3_f-c275a6318028819199391859dc1e6f87_b60c081f6ee08191b8aaba5a5ad0b220, 46833 bytes SHA256 353e9bc38b8ea967e3647e0bf89547d1578ce00bc2a64d524ea49a6de846f50a; exact Library readback PASS. Early confirmation, metadata only, Robocopy MT8, compiled helper local smoke, paired SHA256 verification and PG copy manifest parity, progress. Static only; native parser/compile/smoke/copy NOT_RUN. Root ACL scope only, no full prehash or full restoration/host/physical rollback proof. NEXT owner runs exact new hash/parser guarded script once, early CREATE LOCAL COPIES, return R40_ markers. Both incidents OPEN; F1/Fable NOT_GRANTED. No PG/service/credentials/restore/installation/native/main/P2/VM/account/R41/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-01 — R40 owner approved local backups; integrated copy runner prepared; execution PENDING
 
 [Newest handoff: VRES-2026-12-01-R40-OWNER-APPROVED-LOCAL-BACKUPS-INTEGRATED-COPY-RUNNER-PREPARED.md](VRES-2026-12-01-R40-OWNER-APPROVED-LOCAL-BACKUPS-INTEGRATED-COPY-RUNNER-PREPARED.md)
