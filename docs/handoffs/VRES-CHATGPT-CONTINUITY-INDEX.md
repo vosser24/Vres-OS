@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 AppContainer benign qualification approved; exact runner prepared, local result PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-APPCONTAINER-BENIGN-QUALIFICATION-APPROVED-PREPARED-PENDING.md](VRES-2026-12-02-R40-APPCONTAINER-BENIGN-QUALIFICATION-APPROVED-PREPARED-PENDING.md)
+
+Owner approved exactly one new app-specific native AppContainer profile/storage and private scratch, benign non-PG qualification only, no real data/runtime staging, no network capabilities/exemption or existing ACL/policy changes. NEW PRIVATE R40-Native-AppContainer-Benign-Qualification-PRIVATE.txt Library libfile_fde3_f-77bddce4774c8191bbdb4cb1f84333b9_b60c081f6ee08191b8aaba5a5ad0b220 35846 bytes SHA256 6aa70d64f25f6d8126aac9184f5fa2fc297b27f17e520f0c2a95b644e267672b strict UTF8/16 narrow static checks/private raw readback exact PASS. One regular zero-capability AppContainer profile, own benign compiled child with creation-time JOB_LIST, suspended token check, private desktop, scoped file/process/event fixtures, loopback denial and AF_UNIX local nonce exchange, bounded stop. All native parser/compile/profile/job/access/socket tests NOT_RUN. NEXT ordinary same-account x64 PS5.1 -NoProfile NOT elevated, hash/parser guarded script once, local RUN R40 APPCONTAINER BENIGN QUALIFICATION ONLY, return R40_ markers. Retain profile/scratch, no retry. Even benign PASS not production admission; real protected access/registry/egress/PG compatibility unqualified, no real data staging. P1 complete, no repeat. Both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No PG/service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 disposable workspace approved; pre-staging HELD, AppContainer decision PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-WORKSPACE-APPROVED-PRESTAGING-HELD-APPCONTAINER-BOUNDARY-DECISION-PENDING.md](VRES-2026-12-02-R40-WORKSPACE-APPROVED-PRESTAGING-HELD-APPCONTAINER-BOUNDARY-DECISION-PENDING.md)
