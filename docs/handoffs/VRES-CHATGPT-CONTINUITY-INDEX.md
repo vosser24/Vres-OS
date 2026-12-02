@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 upstream pre-SQL ordering verified; encoding route identified; actual evidence HELD
+
+[Newest handoff: VRES-2026-12-02-R40-M4-PRE-SQL-UPSTREAM-VERIFIED-ACTUAL-EVIDENCE-HELD.md](VRES-2026-12-02-R40-M4-PRE-SQL-UPSTREAM-VERIFIED-ACTUAL-EVIDENCE-HELD.md)
+
+Fresh canonical docs/main/protected feature refs/trees/parents/install/issues and full incoming index/handoff path/blob equality PASS. Exact uploaded R1 and retained private design/M1-M3/R2 hashes PASS. Actual immutable REL_18_7 f5c41f6681c910b3f69951bf6fb97c6d74605d25 source retrieved (prior raw web access blocker resolved); startup client GUC precedence over ordinary role/DB settings and LOGIN event-trigger early return verified scope limited, actual current settings/privilege/runtime admission UNKNOWN. NEW pre-SQL encoding conversion lookup/fmgr native load route identified; retained inventory encoding numbers needed, UTF8=6, matching UTF8 avoids specific route, no claim prior conversion occurred. D-E7-047 int8/text/timestamptz expected send/receive identities and implementation reviewed scope limited, actual catalog/codec binding UNKNOWN. No new private artifact, SQL/native tests or product changes. NEXT explicit narrowly bounded consent to actual nonconfidential retained structural evidence (encoding/setting summary, E7 R01-R15 public-equivalent actual definitions), not startup; no confidential dump or blind owner certification. Both incidents OPEN, F1/Fable NOT_GRANTED, exact runbook/source/scratch/production HELD. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 concrete source-evidence contract R1 HELD; pre-SQL gate and actual allowlist unresolved
 
 [Newest handoff: VRES-2026-12-02-R40-M4-SOURCE-EVIDENCE-CONTRACT-R1-HELD.md](VRES-2026-12-02-R40-M4-SOURCE-EVIDENCE-CONTRACT-R1-HELD.md)
