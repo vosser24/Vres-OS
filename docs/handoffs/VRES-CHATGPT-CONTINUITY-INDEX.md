@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 first containment ACL gate held at Win32 1346; primary-token correction prepared
+
+[Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-TOKEN-1346-HELD-PRIMARY-TOKEN-CORRECTION-PREPARED.md](VRES-2026-12-02-R40-CONTAINMENT-TOKEN-1346-HELD-PRIMARY-TOKEN-CORRECTION-PREPARED.md)
+
+Owner actual first run hash/UTF8/parser, receipt/manifest/stopped control and vendor archive preflight PASS scope limited. TOKEN/DUPLICATE_LIMITED_TOKEN line 156 HELD; benign compiler reached constructor. In-memory error diagnostic 1346 ERROR_BAD_IMPERSONATION_LEVEL; no retry. ACL fixtures and protected metadata NOT_RUN, not containment result. NEW PRIVATE R40-Copy-Only-Containment-Qualification-R2-PRIVATE.txt Library libfile_fde3_f-6644592b4a1c81918589482eef5f1b66_b60c081f6ee08191b8aaba5a5ad0b220 28829 bytes SHA256 f5a78605421a5e4759fd9cd619f1fd7a9ecaa4658f45c3aae0e1a70a4f4d3077 private raw readback exact PASS. Targeted actual same-account ordinary primary token correction, owner-selected fresh nonadmin console PID+creation time, exact system image/user/session/limited token/medium integrity; no linked token route or elevation. Same inert JSON 369402 bytes SHA256 8c486d42ee28514be30de90a9ae715f24f798b3d87c48ae29c42df2f5e31f597. Static targeted checks PASS, native R2 parser/compiler/fixture/runtime NOT_RUN. NEXT one owner-confirmed corrected non-PG local operation, exact verified script and JSON, ordinary source window open then elevated supervisor, local RUN R40 CORRECTED CONTAINMENT QUALIFICATION ONLY, return R40_ only. Preserve first scratch and all evidence, no automatic retry or repeat backup. Existing limited approval retained. Both holds OPEN; copy exception and F1/Fable NOT_GRANTED. No PostgreSQL/credentials/protected changes/service/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 containment qualification approved; decisive ACL gate prepared, local result PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-QUALIFICATION-APPROVED-ACL-GATE-PREPARED-PENDING.md](VRES-2026-12-02-R40-CONTAINMENT-QUALIFICATION-APPROVED-ACL-GATE-PREPARED-PENDING.md)
