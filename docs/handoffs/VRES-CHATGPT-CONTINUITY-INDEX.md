@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 AppContainer profile created; launch Win32 203 HELD; same-profile environment correction decision PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-APPCONTAINER-PROFILE-CREATED-LAUNCH-203-HELD-ENVIRONMENT-CORRECTION-DECISION.md](VRES-2026-12-02-R40-APPCONTAINER-PROFILE-CREATED-LAUNCH-203-HELD-ENVIRONMENT-CORRECTION-DECISION.md)
+
+Owner actual native hash/UTF8/parser/compiler/preflight PASS, one new workspace and AppContainer profile PASS_RETAINED, 7/7 ordinary synthetic guard rights OPEN, job/desktop prepared; one child create attempt LAUNCH/CREATE_APPCONTAINER_PROCESS Win32 203, supervisor exit 1, HELD_NO_RETRY. No isolated child tests or transport exchange. Preserve exact profile/workspace/logs privately, no new profile or rerun original. Exact 35846-byte source SHA256 6aa70d64f25f6d8126aac9184f5fa2fc297b27f17e520f0c2a95b644e267672b fresh PASS. Both minimal supervisor/child blocks omit LOCALAPPDATA; Microsoft profile paths and third-party 203 reproduction support targeted correction, exact local cause not confirmed. NEXT distinct one-shot same-existing-profile benign correction approval pending; bind existing SID/folder, safe caller and app-specific child environment allowlists, new benign scratch only, retain old evidence, same job/access/local transport gates. No profile creation/deletion, full environment inheritance, credential/policy/ACL changes or real data staging. No corrected runner yet, no retry. If inadequate HOLD and concrete alternatives, not arbitrary experiments. P1 complete, both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No PG/service/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 AppContainer benign qualification approved; exact runner prepared, local result PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-APPCONTAINER-BENIGN-QUALIFICATION-APPROVED-PREPARED-PENDING.md](VRES-2026-12-02-R40-APPCONTAINER-BENIGN-QUALIFICATION-APPROVED-PREPARED-PENDING.md)
