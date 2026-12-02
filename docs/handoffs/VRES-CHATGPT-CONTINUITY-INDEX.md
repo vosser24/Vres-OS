@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 corrected child launched; environment gate HELD; job accounting unresolved; recovery route decision PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-SAME-APPCONTAINER-CHILD-ENVIRONMENT-HELD-JOB-ACCOUNTING-UNRESOLVED.md](VRES-2026-12-02-R40-SAME-APPCONTAINER-CHILD-ENVIRONMENT-HELD-JOB-ACCOUNTING-UNRESOLVED.md)
+
+Owner actual corrected hash/length/UTF8/native parser/compiler, existing profile binding, seven ordinary baseline rights, job/desktop prep, explicit environment prep PASS scope limited. Child CreateProcess succeeded suspended; zero-capability low-IL token and creation-time job PASS, resumed once, child token PASS. CHILD_ENVIRONMENT / CHILD_ENVIRONMENT_PATH_BINDING, exit 16, supervisor exit 1, HELD_NO_RETRY. Exact failed variable UNKNOWN (compound LOCALAPPDATA/TEMP/TMP). Final job snapshot TOTAL=2 ACTIVE=1 before handle closure, abnormal; second-process identity and post-closure terminal state NOT_ESTABLISHED, not proof of running residual. Child desktop/files/IPC/TCP/AF_UNIX NOT_RUN. Corrected authorization CONSUMED, both scratch roots and single profile retained. Exact 42381-byte TXT fresh assistant hash/UTF8 PASS. No retry/new runner/profile/deletion, no broad process kill. NEXT recovery route decision: recommend separately authorized same-PC specialist-assisted review, terminal-state reconciliation and integrated data-preserving recovery feasibility; no contact/data transfer or further local operation authorized. P1 complete, no repeat. Both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No PG/service/credentials/restore/staging/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 same-AppContainer environment correction approved; exact runner prepared, local result PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-SAME-APPCONTAINER-ENVIRONMENT-CORRECTION-APPROVED-PREPARED-PENDING.md](VRES-2026-12-02-R40-SAME-APPCONTAINER-ENVIRONMENT-CORRECTION-APPROVED-PREPARED-PENDING.md)
