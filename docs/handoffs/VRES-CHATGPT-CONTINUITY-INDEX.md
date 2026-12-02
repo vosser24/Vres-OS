@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 Fable advisory reconciled; standard recovery M0 decision PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-FABLE-ADVISORY-RECONCILED-STANDARD-RECOVERY-DECISION-PENDING.md](VRES-2026-12-02-R40-FABLE-ADVISORY-RECONCILED-STANDARD-RECOVERY-DECISION-PENDING.md)
+
+Owner selected Claude AI Fable instead of human specialist and returned full advisory. Reconciled: standard PostgreSQL copy dump/reconstruction preferred, custom containment/typed-extraction programme closed, explicit proportionate trusted-host assumption/residual risk and copy-only M1-M3 exception PENDING. Fresh Git migration counts main 41/feature 48/E7 48, all common 41 blobs identical, all seven feature 042-048 differ from E7; db.py unknown-migration guards and feature source interlocks verified. #185 OPEN, unsigned advisory not formal positive authority; governance decision separate. Correct Fable runbook: no blind restore, globals without role verifiers, explicit endpoints/config/path/authentication, full data/sequence/LO/unknown-object reconciliation, no zero-risk assertion. NEXT owner decision on bounded standard copy-only M1-M3 with exact reviewed runbook and local confirmation, M4 scratch restore, M5 compatible original release rehearsal, M6 original update, M7 native after separate approvals. P1 and terminal snapshot complete scope limited; no repeated backup/qualifiers/diagnostics. Both incidents OPEN; F1/Fable and copy exception NOT_GRANTED; PG/credentials/service/staging/restore/install/native/main/P2/private publication held. No private advisory published. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 current terminal snapshot complete scope limited; specialist-assisted integrated review approved; engagement decision pending
 
 [Newest handoff: VRES-2026-12-02-R40-TERMINAL-SNAPSHOT-COMPLETE-SPECIALIST-RECOVERY-REVIEW.md](VRES-2026-12-02-R40-TERMINAL-SNAPSHOT-COMPLETE-SPECIALIST-RECOVERY-REVIEW.md)
