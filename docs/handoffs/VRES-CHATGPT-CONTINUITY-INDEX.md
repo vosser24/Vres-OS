@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 optimized R1 fixture held at blank exit code; targeted R2 prepared
+
+[Newest handoff: VRES-2026-12-02-R40-OPTIMIZED-FIXTURE-EXITCODE-HELD-R2-PREPARED.md](VRES-2026-12-02-R40-OPTIMIZED-FIXTURE-EXITCODE-HELD-R2-PREPARED.md)
+
+Owner-reported R1 hash/parser/quick preflight and compiler PASS, early CREATE LOCAL COPIES accepted, 155617775616 free; synthetic fixture ROBOCOPY_EXIT blank, FAST_HELPER_SMOKE/COPY_EXIT_NOT_CLEAN, new private root created, VERIFIED=False, HELD_NO_RETRY. No large scan or production copy reached. Preserve failed root/log; actual fixture native status unknown. Known PowerShell Start-Process PassThru handle issue likely cause, #20400/#5421. NEW private R40-Local-Backup-OPTIMIZED-R2-PRIVATE.txt, Library libfile_fde3_f-47cce719c97c8191a1d96f69dbe9b74f_b60c081f6ee08191b8aaba5a5ad0b220, 48083 bytes SHA256 0f0871e76230c3eca1cccb8ead704bcce6a79b66a3a43c605c72e85543d2f36a; exact Library readback PASS. Direct Process.Start, held handle, actual Int32 exit guard; unchanged C# and copy scope, same smoke/early confirmation/heartbeat, no prehash. R2 native tests NOT_RUN. NEXT exact R2 hash/parser wrapper in fresh elevated PS5.1, CREATE LOCAL COPIES, send R40_ markers; same P1 approval only. No automatic retry/USB/new platform. Both incidents OPEN; F1/Fable NOT_GRANTED; no PG/service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 prior local preflight PASS scope limited; confirmation cancelled; optimized copy prepared
 
 [Newest handoff: VRES-2026-12-02-R40-LOCAL-PREFLIGHT-PASS-OWNER-CANCELLED-OPTIMIZED-COPY-PREPARED.md](VRES-2026-12-02-R40-LOCAL-PREFLIGHT-PASS-OWNER-CANCELLED-OPTIMIZED-COPY-PREPARED.md)
