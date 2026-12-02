@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 remaining M4 integrated evidence and restore design prepared; exact runbook HELD
+
+[Newest handoff: VRES-2026-12-02-R40-M4-INTEGRATED-EVIDENCE-RESTORE-DESIGN-HELD.md](VRES-2026-12-02-R40-M4-INTEGRATED-EVIDENCE-RESTORE-DESIGN-HELD.md)
+
+Fresh canonical docs/main/protected feature refs/trees/parents/install/issues verified; exact prior index/handoff blob comparisons PASS. Actual retained M1-M3/R2 source sections confirm copy-only endpoint/auth and missing source members/values. NEW PRIVATE integrated evidence/restore design 23225 bytes SHA256 c2b1d8d7f2ade22100e246bcc3e3cb568cf3bbf945aa3a4bc1076be4e34f8a84 strict UTF8 and private Library byte readback PASS. Design only: actual object-level semantic evidence, finite safe read contracts, one separately approved used-copy collection if feasible, distinct scratch replay and full typed parity; new snapshot is not automatically original/first-export state. Unknown executable/I/O/secret scope or missing reference HOLD, no blind owner certification or further specialist. EXACT_COLLECTION_RUNBOOK=NOT_PREPARED, M4_SOURCE_BASELINE=NOT_RUN, source-copy/scratch approval NOT_GRANTED, both incidents OPEN, F1/Fable NOT_GRANTED. NEXT actual trusted-reference/coverage and exact integrated private collection runbook under offline authority, no repetition of M0/P1/M1-M3/R2/M4B/reference binding. No PG/native/product changes or private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 installed extension reference binding PASS 10/10; actual source definitions pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4-VENDOR-REFERENCE-BINDING-COMPLETE-SOURCE-DEFINITIONS-PENDING.md](VRES-2026-12-02-R40-M4-VENDOR-REFERENCE-BINDING-COMPLETE-SOURCE-DEFINITIONS-PENDING.md)
