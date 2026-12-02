@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 ACL shape confirmed; disposable execution workspace decision PENDING
+
+[Newest handoff: VRES-2026-12-02-R40-ACL-SHAPE-CONFIRMED-DISPOSABLE-EXECUTION-WORKSPACE-DECISION-PENDING.md](VRES-2026-12-02-R40-ACL-SHAPE-CONFIRMED-DISPOSABLE-EXECUTION-WORKSPACE-DECISION-PENDING.md)
+
+First ACL-shape TXT hash/parser PASS but InvalidCastException HELD, exact cast/line unknown; retain failure. Simplified two-directory read-only review actual owner report: WorkingData and RollbackRoot each PRIVATE_IDENTITIES_ONLY=True, RESTRICTING_ALLOW_RULES=0; ACL_RULE_REVIEW=COMPLETE_SCOPE_LIMITED; PostgreSQL contact/protected modification NOT_RUN. Expected structural ACL obstacle corroborated, not effective-access or per-file proof. Prior token identity PASS and sentinel mismatch/1346 retained. No more ACL diagnostics or qualifier retries. P1 complete, no repeat. NEXT distinct owner decision on new disposable execution workspace: new scoped ACLs/benign fixtures only; qualify access/process boundary first, conditionally stage single verified working-data copy and retained trusted runtime only after adequate safeguards. Existing recovery trees unchanged; no new account/VM/disk, no policy/profile changes, no deletion/credentials/PG execution. Approval PENDING; no workspace created or runner prepared. If insufficient boundary HOLD and concrete choices, no ordinary copy start. Both incidents OPEN; F1/Fable and copy exception NOT_GRANTED. No service/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 containment R2 token PASS, synthetic allow mismatch HELD; existing ACL shape review
 
 [Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-R2-TOKEN-PASS-FIXTURE-HELD-ACL-SHAPE-REVIEW.md](VRES-2026-12-02-R40-CONTAINMENT-R2-TOKEN-PASS-FIXTURE-HELD-ACL-SHAPE-REVIEW.md)
