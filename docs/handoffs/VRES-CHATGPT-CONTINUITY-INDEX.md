@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4B private local definition review helper prepared; actual result pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4B-LOCAL-DEFINITION-REVIEW-PREPARED-RESULT-PENDING.md](VRES-2026-12-02-R40-M4B-LOCAL-DEFINITION-REVIEW-PREPARED-RESULT-PENDING.md)
+
+Fresh Git refs/trees/parents, installation, index and previous handoff exact independent blobs PASS. R2/M1-M3 exact private sources fresh SHA256 PASS; R2 extraction complete owner-reported, no repeat. NEW PRIVATE R40-M4B-Local-Definition-Review-PRIVATE.txt 13873 bytes SHA256 491a671e7372dc67a433c24ebca286076d8f6267445c58a2df5baa1c79ac872c strict UTF8/narrow static/private byte readback PASS, native parser/runtime NOT_RUN. Read-only receipt-bound definition/extension file and DLL hashes, exact vendor filenames/version cohorts and limited CREATE EXTENSION cues; no PG utility/file write/credential/service operation. NEXT exact guarded local helper once under existing offline review, return sanitized R40_M4B_ markers (or review actual result), resolve extension chain and actual ten-area definition/restore-plan review; actual source values not captured in M1-M3 metadata, distinct source-copy startup approval if necessary. Scratch/production held, both incidents OPEN, F1/Fable NOT_GRANTED. No new specialist, no repeat completed steps, no main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 nine archive offline extraction complete; full definition review pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4-NINE-ARCHIVE-OFFLINE-EXTRACTION-COMPLETE-DEFINITION-REVIEW-PENDING.md](VRES-2026-12-02-R40-M4-NINE-ARCHIVE-OFFLINE-EXTRACTION-COMPLETE-DEFINITION-REVIEW-PENDING.md)
