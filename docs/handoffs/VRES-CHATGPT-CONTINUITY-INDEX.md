@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 staged design APPROVED; fixed bounded metadata contract prepared HELD
+
+[Newest handoff: VRES-2026-12-02-R40-M4-STAGED-DESIGN-APPROVED-FIXED-METADATA-CONTRACT-HELD.md](VRES-2026-12-02-R40-M4-STAGED-DESIGN-APPROVED-FIXED-METADATA-CONTRACT-HELD.md)
+
+Owner approved staged recovery design only, no PG/credentials/application data or execution. Fresh canonical refs/trees/parents/install/issues and incoming index/handoff full equality PASS. Private exact package R40-M4-Staged-Metadata-Runbook-PRIVATE-HELD.zip 51105 bytes SHA256 831d2093203738ab35f6247aed3ac0e02318e77f1df698df7fd6ce963a1f7013; seven members, exact ZIP/member readback PASS. NEW S0 residual 18-column/20 CHECK/key/FK clause comparison plus retained nine-DB archive roster and capacity threshold, 20361 bytes SHA256 28bf852191e7f949911eb6ee03dd22659f2736f0e53c0b4c7e6ec12d3057194b; actual native parser/execution NOT_RUN, offline authorized. PG18 contype n correction: 20 is not total catalog constraint count. S1 immutable header fields/OIDs/scope, 61 structural +14 ACL fixed projections, 547 raw field/type checks, 16 send bindings/24 builtin symbols, 563 expected files, bounded wire 6779171850 bytes and proposed free-space threshold 31475233802. Python synthetic binary 23/token 9 PASS, not native. Actual current source/bootstrap/runtime and exact native runner/session SQL not sealed; SQL/parser/capture NOT_RUN. NEXT S0 once sanitized result then actual integrated release preparation; no new PG approval yet, no repetitive tests or dynamic queries. Both incidents OPEN, F1/Fable NOT_GRANTED, production/scratch HELD. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4E/M4F retained E7 evidence PASS scope limited; staged-route decision pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4E-M4F-RETAINED-E7-EVIDENCE-PASS-STAGED-DECISION-PENDING.md](VRES-2026-12-02-R40-M4E-M4F-RETAINED-E7-EVIDENCE-PASS-STAGED-DECISION-PENDING.md)
