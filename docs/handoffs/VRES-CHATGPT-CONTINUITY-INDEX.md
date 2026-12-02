@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 current terminal snapshot complete scope limited; specialist-assisted integrated review approved; engagement decision pending
+
+[Newest handoff: VRES-2026-12-02-R40-TERMINAL-SNAPSHOT-COMPLETE-SPECIALIST-RECOVERY-REVIEW.md](VRES-2026-12-02-R40-TERMINAL-SNAPSHOT-COMPLETE-SPECIALIST-RECOVERY-REVIEW.md)
+
+Owner approved same-PC integrated recovery review and narrow read-only terminal metadata only, no contact/transfer/remote access or local changes. Actual owner-reported Qualification basename count=0, all path-match/unknown counts=0; CURRENT_TERMINAL_OBSERVATION=PASS_SCOPE_LIMITED; no launch/termination/PG. Historical job membership and post-closure terminal state NOT_ESTABLISHED; zero-count snapshot not full host proof. Fresh actual private original/corrected byte lengths/hash/strict UTF8 PASS and relevant source review; no third runner, no repeat diagnostics/backup. Both one-shot approvals consumed; preserve all evidence. Close custom experimental route; NEXT owner decision on local specialist engagement, integrated written recovery method within same PC/account/admin constraints, no external contact/fee/disclosure/remote access authorized. Actual containment, copy auth/runtime/transport/extraction/typed reconciliation remain unqualified; no copy execution exception. P1 complete scope limited; both incidents OPEN; F1/Fable NOT_GRANTED. No PG/service/credentials/staging/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 corrected child launched; environment gate HELD; job accounting unresolved; recovery route decision PENDING
 
 [Newest handoff: VRES-2026-12-02-R40-SAME-APPCONTAINER-CHILD-ENVIRONMENT-HELD-JOB-ACCOUNTING-UNRESOLVED.md](VRES-2026-12-02-R40-SAME-APPCONTAINER-CHILD-ENVIRONMENT-HELD-JOB-ACCOUNTING-UNRESOLVED.md)
