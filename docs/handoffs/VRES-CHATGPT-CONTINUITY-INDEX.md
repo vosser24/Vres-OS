@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 M4 installed extension reference binding PASS 10/10; actual source definitions pending
+
+[Newest handoff: VRES-2026-12-02-R40-M4-VENDOR-REFERENCE-BINDING-COMPLETE-SOURCE-DEFINITIONS-PENDING.md](VRES-2026-12-02-R40-M4-VENDOR-REFERENCE-BINDING-COMPLETE-SOURCE-DEFINITIONS-PENDING.md)
+
+Owner actual ten fixed extension file SHA256 markers and END received; deterministic comparison to immutable PG18.7 reference table 10/10 exact LF, zero mismatches/CRLF, all names unique; local result scope limited owner-reported. EXTENSION_SCRIPT_TEXT_REVIEW=REVIEWED_ACCEPTABLE_SCOPE_LIMITED. Actual source member definitions, remaining nine DB semantic review and true source-value baseline still PENDING; no DLL trust or DB equivalence claim. E7 reference 001 actual conditional pg_trgm creation and GIN index reviewed; bulk 48-file scan exceeded tool budget, full review not established. NEXT integrated remaining-M4 evidence and restore-plan design, missing catalog/member/value baseline requires separately approved exact used-copy-only collection if no adequate retained evidence; preserve privacy, unknowns, no blind replay or repeat M4B/reference binding. Both incidents OPEN, F1/Fable NOT_GRANTED; scratch/production held. Fresh Git refs/trees/parents/install/issues and exact prior blobs PASS, no product changes or private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4 actual upstream extension definition review complete; local reference binding pending
 
 [Newest handoff: VRES-2026-12-02-R40-M4-EXTENSION-REFERENCE-SEMANTIC-REVIEW-LOCAL-BINDING-PENDING.md](VRES-2026-12-02-R40-M4-EXTENSION-REFERENCE-SEMANTIC-REVIEW-LOCAL-BINDING-PENDING.md)
