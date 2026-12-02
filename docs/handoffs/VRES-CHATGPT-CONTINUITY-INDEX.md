@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-02 — R40 containment R2 token PASS, synthetic allow mismatch HELD; existing ACL shape review
+
+[Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-R2-TOKEN-PASS-FIXTURE-HELD-ACL-SHAPE-REVIEW.md](VRES-2026-12-02-R40-CONTAINMENT-R2-TOKEN-PASS-FIXTURE-HELD-ACL-SHAPE-REVIEW.md)
+
+Owner actual R2 hashes/UTF8/parser, preflight PASS scope limited, benign C# compile and restricted primary-token identity PASS; SYNTHETIC_SENTINELS/FIXTURE_ALLOW_MISMATCH line 10, Win32 error NOT_RETAINED, HELD_NO_RETRY. Compound AccessCheck/open assertion did not distinguish failing API/right. No effective real protected checks. Exact successful backup source restricts root/scope identities to owner/SYSTEM/admins; no planned S-1-5-12 allow at working root, structural access obstacle, current actual DACL/effective denial unverified. No third full qualifier retry. NEW PRIVATE R40-Existing-ACL-Shape-Review-PRIVATE.txt Library libfile_fde3_f-936b7dac1a14819194855651f4a03c70_b60c081f6ee08191b8aaba5a5ad0b220 4191 bytes SHA256 eb091016c9c405034c2a1b3830d42cf983735e31dae04f16f44dfa8172bac960 strict UTF8 and private raw readback exact PASS. Seven fixed root/retained sentinel security descriptors only; no token, compilation, content read, writes, inventory, backup or PG. NEXT hash/parser-guarded metadata-only review once, return R40_ markers; native parser/run NOT_RUN. If expected obstacle confirmed, consider separately authorized disposable execution workspace and adequate protected denial, no existing ACL changes, no automatic retry. If inadequate, HOLD and concrete choices. P1 complete, both holds OPEN; F1/Fable and copy exception NOT_GRANTED. No service/credentials/restore/installation/native/main/P2/private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 first containment ACL gate held at Win32 1346; primary-token correction prepared
 
 [Newest handoff: VRES-2026-12-02-R40-CONTAINMENT-TOKEN-1346-HELD-PRIMARY-TOKEN-CORRECTION-PREPARED.md](VRES-2026-12-02-R40-CONTAINMENT-TOKEN-1346-HELD-PRIMARY-TOKEN-CORRECTION-PREPARED.md)
