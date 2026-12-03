@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 M4S1b exact host R3 HELD; planning-only bootstrap trust accepted
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1B-EXACT-HOST-R3-PLANNING-TRUST-ACCEPTED-TERMINAL-HELD.md](VRES-2026-12-03-R40-M4S1B-EXACT-HOST-R3-PLANNING-TRUST-ACCEPTED-TERMINAL-HELD.md)
+
+Owner accepted bounded conventional residual bootstrap trust FOR PLANNING ONLY; independent trusted bootstrap NOT_ESTABLISHED, metadata execution NOT_AUTHORIZED. Both exact previous ZIPs and M1-M3 source recovered, all nested verbatim in single new private R40-M4S1b-Exact-Host-Composition-R3-PRIVATE-HELD.zip 314471 bytes SHA256 afd70aa83068733f6fe850f77fdb24976d95f29b048acf9a0745eb3a4fd39a46, 16 members. Concrete binder and synchronous terminal/one fast-stop source composed HELD disabled; 20 static source screens PASS scope limited, not native. Terminal failure route and native qualification NOT_SEALED; no operational runner. NEXT use this single exact ZIP, complete terminal route and one integrated qualification under separate scope, no repeat S0/R04/offline admission or trust/design approval. Both incidents OPEN, F1/Fable NOT_GRANTED, no PG/credentials/production. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 M4S1b native integration R2 source HELD; exact binder and terminal route pending
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1B-NATIVE-INTEGRATION-R2-HELD-EXACT-BINDER-PENDING.md](VRES-2026-12-03-R40-M4S1B-NATIVE-INTEGRATION-R2-HELD-EXACT-BINDER-PENDING.md)
