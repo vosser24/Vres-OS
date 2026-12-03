@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 D01 exact offline 75 PASS; R9 dedicated-console witness HELD
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1-D01-OFFLINE-75-PASS-R9-DEDICATED-CONSOLE-WITNESS-HELD.md](VRES-2026-12-03-R40-M4S1-D01-OFFLINE-75-PASS-R9-DEDICATED-CONSOLE-WITNESS-HELD.md)
+
+Owner-reported R8 D01 offline exact SQL/transcript/C01 and 75/75 wire PASS scope limited, 30978 records, 3731385 bytes, 29 empty; original operational rejection HELD, historical host/ACL/file ID binding NOT_ESTABLISHED. R5–R8 consumed; no repeat Q4/admission/D01 offline reviews. Owner approved integrated DESIGN/PREPARATION ONLY. R9 single self-contained private ZIP 1276898 bytes SHA256 fd478f3322b4a91a2e7d795368d8748da4c8ba72d0f8e4cc155ffdeb8c8eae0e, exact R8 nested. Dedicated singleton client console + password-free pg_ctl CREATE_NO_WINDOW; strict modes/foreign member/owned handle gates, unchanged 3s baseline-only budget. New D01 witness + remaining eight in ONE start, 563 new files, all 75 row multisets compared, no mixed starts. Shared drift stops; E7-only drift capture-only final HOLD, needs explicit new consent. 57 static checks, 270 Python wire reference and 48 policy reference cases PASS; native/parser/Windows behavior NOT_RUN. Both incidents OPEN; R9 execution NOT_GRANTED. Read full handoff, verify exact ZIP and source. No private publication. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 R5–R8 consumed; D01 exit zero, offline evidence next
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1-R5-R8-CONSUMED-D01-EXIT-ZERO-OFFLINE-EVIDENCE-NEXT.md](VRES-2026-12-03-R40-M4S1-R5-R8-CONSUMED-D01-EXIT-ZERO-OFFLINE-EVIDENCE-NEXT.md)
