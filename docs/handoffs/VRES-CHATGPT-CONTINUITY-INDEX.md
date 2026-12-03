@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 M4S1b native integration R2 source HELD; exact binder and terminal route pending
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1B-NATIVE-INTEGRATION-R2-HELD-EXACT-BINDER-PENDING.md](VRES-2026-12-03-R40-M4S1B-NATIVE-INTEGRATION-R2-HELD-EXACT-BINDER-PENDING.md)
+
+M4S1a actual native offline admission 150/150 PASS scope limited, one attempt consumed, no rerun. Actual current upload only renderer/drain ZIP; exact existing replacement ZIP 181082 bytes c435f6d33a7ae746c6997213bb00f4eb1c09cf218d27fdd86ec13d4ffbe8a33f not present or found in accessible search; NOT the old unavailable native transport. New PRIVATE source-only R2 integration ZIP 31107 bytes SHA256 9719af2223e58b1fb31aac218d58393714a82f81aa2959cf912383ac82b6e8e5: corrected config routing, fixed projection/G01 text unchanged, child-only UTF8 environment, owned group transport/drains and serial C01-first source prepared HELD, 8 Python route analogues PASS NOT native. Exact host binder, synchronous owned-client reconciliation and one fast stop NOT SEALED; no operational release or qualification. NEXT attach existing replacement and new R2 ZIP, complete exact S0/receipt/admission/validator binder and terminal path; bounded conventional residual bootstrap trust decision for planning only. Both incidents OPEN; F1/Fable NOT_GRANTED, PG/metadata/production NOT_AUTHORIZED. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 M4S1 offline admission PASS scope limited; renderer/drain components prepared HELD
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1-OFFLINE-ADMISSION-PASS-RENDERER-DRAIN-HELD.md](VRES-2026-12-03-R40-M4S1-OFFLINE-ADMISSION-PASS-RENDERER-DRAIN-HELD.md)
