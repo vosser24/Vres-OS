@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 M4S1 offline admission PASS scope limited; renderer/drain components prepared HELD
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1-OFFLINE-ADMISSION-PASS-RENDERER-DRAIN-HELD.md](VRES-2026-12-03-R40-M4S1-OFFLINE-ADMISSION-PASS-RENDERER-DRAIN-HELD.md)
+
+Owner exact one-shot offline admission R2 approved and executed: all wrapper length/hash/strict UTF8/native parser PASS; actual rebuilt native C# 150/150 fixture PASS; used root/control/tree and protected pins PASS scope limited, runtime 22/OS 12/share 647, terminal candidate returned, PG contact and metadata NOT_RUN, prompt NOT_QUALIFIED. Admission authorization CONSUMED; do not rerun. Original replacement ZIP unchanged, missing historical ZIP not requested again. NEW private held renderer/drain components ZIP 19859 bytes SHA256 8cc43920217f82e7747ccd4c8376993e961abd425d74ce03f046c23433f313b0; exact 75 projection/563 COPY/5 C01 field static matches, 13 new Python roster analogue cases PASS, new native compilation NOT_RUN. No operational runner released. NEXT complete receipt-bound roster, actual native child env PGCLIENTENCODING=UTF8, prompt/owned cancellation/exit and fast stop, bounded conventional bootstrap trust decision; no metadata start approval until exact integrated review. Both incidents OPEN, F1/Fable NOT_GRANTED, production/scratch HELD. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-02 — R40 M4S1 missing transport reconstructed; integrated offline admission HELD
 
 [Newest handoff: VRES-2026-12-02-R40-M4S1-TRANSPORT-REBUILT-OFFLINE-ADMISSION-HELD.md](VRES-2026-12-02-R40-M4S1-TRANSPORT-REBUILT-OFFLINE-ADMISSION-HELD.md)
