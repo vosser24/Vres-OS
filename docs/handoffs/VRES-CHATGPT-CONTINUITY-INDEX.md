@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 R5–R8 consumed; D01 exit zero, offline evidence next
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1-R5-R8-CONSUMED-D01-EXIT-ZERO-OFFLINE-EVIDENCE-NEXT.md](VRES-2026-12-03-R40-M4S1-R5-R8-CONSUMED-D01-EXIT-ZERO-OFFLINE-EVIDENCE-NEXT.md)
+
+Owner-reported R5 native startup and normal stop success but premature EOF hold; R6 deferred EOF success, console drift BREAK; R7 exact stock prompt mode/restoration success, baseline-only membership rejected; R8 baseline-only recovery 1421ms, later extra console member (11 vs 10) rejected; D01 exit0 stdout367 stderr0, no BREAK, restored console and clean server terminal, metadata accepted FALSE, 0 accepted sessions/files/bytes. All R5–R8 attempts and contingency-offer permissions consumed. Actual R8 retained output/transcript not validated; serial collector rejects held outcome before transcript/C01/file checks. NEXT focused offline D01 evidence inventory/validation, no new startup, no blind tolerance increase, no R9 prepared. Single R8 self-contained private ZIP 1151599 bytes SHA256 a6c12c145fa3174a43dc496fe1bc45f714e2d5f1b67bef25356652a7e091d1a8; nested all predecessors, verified CRC/register/UTF8 and actual source inspected. Both incidents OPEN, F1/Fable NOT_GRANTED, future PG/credential execution not authorized. Preserve all predecessors and original data. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 Q4 14/14 cumulative benign PASS; R5 receipt-bound metadata candidate HELD
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1-Q4-COMPLETE-R5-RECEIPT-BOUND-METADATA-CANDIDATE-HELD.md](VRES-2026-12-03-R40-M4S1-Q4-COMPLETE-R5-RECEIPT-BOUND-METADATA-CANDIDATE-HELD.md)
