@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 Q4 14/14 cumulative benign PASS; R5 receipt-bound metadata candidate HELD
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1-Q4-COMPLETE-R5-RECEIPT-BOUND-METADATA-CANDIDATE-HELD.md](VRES-2026-12-03-R40-M4S1-Q4-COMPLETE-R5-RECEIPT-BOUND-METADATA-CANDIDATE-HELD.md)
+
+Actual Q4R4 corrected production compile PASS_NOT_LOADED, targeted 6/6 PASS including five held + one regression; cumulative 14 distinct benign PASS across revisions, receipt 56CB038BA8DF1DCC46A26688F9A933383F201891D12E3C74608E41284C0B18FB, owner-reported. Prior failed Q4/R1/R2A/R3 and superseded R2 retained. Single new private R40-M4S1-R5-Receipt-Bound-Metadata-Candidate-PRIVATE-HELD.zip 846494 bytes SHA256 ef7dd9826f4ac83fd310f737aa20a433ddc82583c02326816fe3c9557da821aa, eight members, exact prior package nested. 37 static checks PASS; unchanged qualified C# reused by receipt/DLL hash, no recompile; native changed operational parser/load/runtime NOT_RUN. Optional one manually confirmed additional fast stop proposed NOT_AUTHORIZED, no automatic retry or force. Genuine unresolved terminal remains observation-only. NEXT separate explicit incident-specific one used-copy metadata execution scope incl private role/ACL and execution residual trust, exact local wrapper, not repeat Q4/admission/design. Both incidents OPEN, F1/Fable NOT_GRANTED, no PG/credentials/production under current scope. Prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 M4S1b exact host R3 HELD; planning-only bootstrap trust accepted
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1B-EXACT-HOST-R3-PLANNING-TRUST-ACCEPTED-TERMINAL-HELD.md](VRES-2026-12-03-R40-M4S1B-EXACT-HOST-R3-PLANNING-TRUST-ACCEPTED-TERMINAL-HELD.md)
