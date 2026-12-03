@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-03 — R40 R12 metadata complete, integrated data recovery next
+
+[Newest handoff: VRES-2026-12-03-R40-M4S1-R12-563-PASS-DATA-RECOVERY-NEXT.md](VRES-2026-12-03-R40-M4S1-R12-563-PASS-DATA-RECOVERY-NEXT.md)
+
+Owner-reported R12 M4S1 METADATA_COMPLETE_SCOPE_LIMITED: 9/9 sessions, 563/563 files, 29447887 bytes, C01 true, 75/75 exact R8 byte matches, zero differences, all clients exit0 and terminal, no BREAK, server absence/clean terminal true, evidence held false. Preserve R5–R11 original rejections, R8 offline evidence, R11 D01 accepted/D02 retained held. R5–R12 execution approvals consumed. No R13 or repeated metadata/qualification. Reuse nine existing full custom-format archives (including large objects) and password-free globals; rebind accepted R12 evidence and archive receipts locally and derive one integrated full-value-baseline-as-needed/scratch restore/parity plan. Full-value collection and scratch replay NOT_AUTHORIZED/NOT_RUN. Both incidents OPEN; Fable positive authority NOT_GRANTED. No new DB contact, installation or activation. Read full handoff; old index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 D01 exact offline 75 PASS; R9 dedicated-console witness HELD
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1-D01-OFFLINE-75-PASS-R9-DEDICATED-CONSOLE-WITNESS-HELD.md](VRES-2026-12-03-R40-M4S1-D01-OFFLINE-75-PASS-R9-DEDICATED-CONSOLE-WITNESS-HELD.md)
