@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 original daily journey PASS; native synthetic capsule companion HELD
+
+[Newest handoff: VRES-2026-12-04-R40-M5-DAILY-JOURNEY-PASS-NATIVE-CAPSULE-HELD.md](VRES-2026-12-04-R40-M5-DAILY-JOURNEY-PASS-NATIVE-CAPSULE-HELD.md)
+
+Owner actual Windows post061 EXIT 0: root 266 files/57 reused/pip check PASS receipt 1fd2cd9b285fa266dd83bee32191fd621c6cb6e3fee81a3321fe24491676597a; original FastMCP 1.30.0, exact durable 061/completion/SCRAM, session/task/material checkpoint/resume/Chairman/workday/durable readback/clean stop PASS_SCOPE_LIMITED, receipt aacde6d56777ea0838bbc6d1734cb8cc8af4e995e3ae207ae9b9607fe00ce968. Catalog NOT_ESTABLISHED UNKNOWN/NOT_CAPTURED; no repeat migration/recovery/journey. Installed wheel unchanged 8c9d8e2739323f40f1e6d29b4e51bec7ca20e15439aa95592c4169149f113e82. New private companion source 89f2001a94baa55a8f3f377e6b03f36e3527d019 tree bf73f9018ab190548b7bbe83b3f1cfff7eb29b4a parent 882deac79765e095a78aebdc014a4dc7a6deec64, four files added, no wheel/install changes; 13/13 offline PASS. ZIP R40-M5-Scoped-Native-Claude-PRIVATE-HELD-20261204.zip SHA256 65caf786219a006a099da78f24ab38f178dfceb4926364ede53a8f12a77e5cff; runner SHA256 7bd8f8d87cc63dc252f2a9335243b25ea6c6b5cb8192b924ee92f9a2bf00eaaa. Native/provider/offline record NOT_RUN. Distinct consent, existing official native binary >=2.1.286, dedicated test-only API key, bare explicit synthetic capsule while DB stopped, then OFFLINE same-task original retrospective checkpoint; no ordinary host or independent authority. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 post-061 original scoped daily journey ready; native Windows acceptance pending
 
 [Newest handoff: VRES-2026-12-04-R40-M5-POST061-SCOPED-DAILY-JOURNEY-READY-NATIVE-PENDING.md](VRES-2026-12-04-R40-M5-POST061-SCOPED-DAILY-JOURNEY-READY-NATIVE-PENDING.md)
