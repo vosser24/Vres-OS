@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 whole-proof source cohort; finish updater and admission
+
+[Newest handoff: VRES-2026-12-04-R40-M5-WHOLE-PROOF-SOURCE-COHORT-UPDATER-PENDING.md](VRES-2026-12-04-R40-M5-WHOLE-PROOF-SOURCE-COHORT-UPDATER-PENDING.md)
+
+Private source 3102da732126d6679331afe056a3633d2e6b8184 tree 47274d46b3e3b5495307cce4a6ba763bf9ba562b parent 19cc36de2370e3addef025fd100481db850845bc. Latest exact private ZIP R40-M5-Whole-Proof-Cohort-PRIVATE-HELD-20261204.zip 3556317 bytes SHA256 a6103a4a8af5ad206bf821535372802a2b4d8f48d28c90afe82cd8a4cbadffc6. 77/77 offline PASS. Whole-proof transaction candidate, action expiry/withdrawal, 32-signature final ACL roster, six source stages assembled from eleven components. SOURCE_CANDIDATE_NOT_ADMITTED. Independent evidence/connection admission, final completion and original updater dispatch PENDING; native SQL/ACL/updater NOT_RUN. M1/M2/standalone bridge COMPLETE_SCOPE_LIMITED; no repeat. Both incidents OPEN; Fable positive authority NOT_GRANTED. No private source publication, main merge or P2 overwrite. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 operator actions; finish trust and executable cohort
 
 [Newest handoff: VRES-2026-12-04-R40-M5-OPERATOR-ACTIONS-COHORT-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-OPERATOR-ACTIONS-COHORT-ADMISSION-PENDING.md)
