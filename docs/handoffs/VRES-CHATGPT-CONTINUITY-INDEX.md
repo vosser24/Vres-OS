@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 bridge PASS; finish runtime convergence and original updater
+
+[Newest handoff: VRES-2026-12-04-R40-M5-BRIDGE-PASS-RUNTIME-CONVERGENCE-NEXT.md](VRES-2026-12-04-R40-M5-BRIDGE-PASS-RUNTIME-CONVERGENCE-NEXT.md)
+
+Owner-reported R2 D01 actual PG18 049–055 rollback rehearsal COMPLETE=True: stopped recovery point 6226 files, 37 dirs, 256125149 bytes; 48→55 ledger, 56/56 old table projections, 50/50 sequences, four nullable columns, rollback to E7_048, clean stop. R1 metadata check rejection retained; R2 622-byte private stderr NOT_REVIEWED. Start approval consumed. M1/M2 complete; no repeat standalone bridge. Private source latest d37f48168c181552606370183e25bb80c73d284e, tree 3dc81b4a3a8df063a37d6d522e61b7c10f9c92c2; 52/52 offline PASS, eight held review components; native final cohort and operational admission NOT_RUN. Finish 059/060/061 transitions, PG18 catalog and original updater integration, one separately approved integrated D01 migration. No production cutover, main merge or P2 overwrite. Both incidents OPEN; Fable positive authority NOT_GRANTED. Read full handoff and private package, prior index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M2 logical recovery parity complete, M5 original updater next
 
 [Newest handoff: VRES-2026-12-04-R40-M2-LOGICAL-RECOVERY-PARITY-COMPLETE-M5-NEXT.md](VRES-2026-12-04-R40-M2-LOGICAL-RECOVERY-PARITY-COMPLETE-M5-NEXT.md)
