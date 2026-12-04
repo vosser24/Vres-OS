@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 PG18 and receipt integration; finish terminal/trust
+
+[Newest handoff: VRES-2026-12-04-R40-M5-PG18-RECEIPT-INTEGRATION-TERMINAL-TRUST-PENDING.md](VRES-2026-12-04-R40-M5-PG18-RECEIPT-INTEGRATION-TERMINAL-TRUST-PENDING.md)
+
+Private source 8202a4293832edba1d1dd92939d6f317dadc94c4 tree b0054fd84d6e5a560d9a7038be72e68930da7b55 parent 5bdb0e926933cc92be0d98249249fe89aea59b68. Exact latest private ZIP R40-M5-PG18-Receipt-Integration-PRIVATE-HELD-20261204.zip 3101226 bytes SHA256 dcbde80f39164c8f831f86b2f433b0a2118ab3cf057f33db51246d7218410d65. 67/67 offline PASS. PG18.7 comparator, nine-component/six-stage review assembly, original receipt boundary source integrated. M1/M2/standalone bridge COMPLETE_SCOPE_LIMITED, no repeat. Terminal cancel/reopen/PASS reset, evidence-bound trust issuance/grant/revoke/cross-task/061 and executable cohort/operational admission PENDING. Native SQL/ACL/updater NOT_RUN. Both incidents OPEN; Fable positive authority NOT_GRANTED. No private source publication, main merge or P2 overwrite. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 observation convergence; finish terminal/trust and original updater
 
 [Newest handoff: VRES-2026-12-04-R40-M5-OBSERVATION-CONVERGENCE-PENDING-TERMINAL-TRUST.md](VRES-2026-12-04-R40-M5-OBSERVATION-CONVERGENCE-PENDING-TERMINAL-TRUST.md)
