@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 native 049–060 PASS_PENDING_COMMIT; final 061 diagnostic next
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-060-PENDING-COMMIT-061-DIAGNOSTIC-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-060-PENDING-COMMIT-061-DIAGNOSTIC-NEXT.md)
+
+Owner-reported native059 root update PASS (265 files, 57 dependencies reused, pip check) receipt c829b628f5e29a5fef4ee49358c5c942f02c3871fad8fdc8b803c5c22f3204d4. Existing clone/SCRAM/exact 048 PASS; stages 049–060 all pending-commit PASS; 061 SyntaxError, clean stop. Receipt 51ceb9495e457827e6933b8d02f5d6fb8d7c0dc705a1b9b9a8618e2f4c28d893 reconstructed hash MATCH. No durable 061. Private source f007bbe14c86fd4ac580c1cf6b39b18d4d8f2476 unchanged; exact prior package reverified. Read actual 061 error, correct only genuine defect; no password reset/reclone/reinstall dependencies/repeat recovery. Read full predecessor for all tests/approvals. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 native 059 alias corrected; existing SCRAM clone continuation next
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-059-CORRECTED-EXISTING-CLONE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-059-CORRECTED-EXISTING-CLONE-NEXT.md)
