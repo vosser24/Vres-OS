@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 original Windows dispatch wired; held wheel built and verified; admission pending
+
+[Newest handoff: VRES-2026-12-04-R40-M5-WINDOWS-DISPATCH-WHEEL-VERIFIED-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-WINDOWS-DISPATCH-WHEEL-VERIFIED-ADMISSION-PENDING.md)
+
+Private source 41b99534a36ec4a32630fe27dbeeb65b2a149928 tree 68e5ac65643d538e3a2d6bde6754354223a9021a parent 83dfc4bdb44ce3e33b510a0714a2a5e01a1a0688. Latest exact private ZIP R40-M5-Windows-Dispatch-and-Wheel-PRIVATE-HELD-20261204.zip 5048700 bytes SHA256 7dd6b1e721c777c910e4f3f2380fa49922efdd3ae3c72a28e553ba754c044fe6. 89/89 offline PASS, 5/5 static PASS, actual root wheel 264/264 source files and RECORD PASS, 2/2 tamper refusals. Original update/install prepared dispatch wired behind unchanged holds. SOURCE_DISPATCH_WIRED_NOT_ADMITTED. Genuine independent evidence/reference/executing connection, isolated scratch root, original release staging and Windows dependency closure PENDING/NOT_RUN. M1/M2/standalone bridge COMPLETE_SCOPE_LIMITED; no repeat. Both incidents OPEN; Fable positive authority NOT_GRANTED. No private source publication, main merge or P2 overwrite. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 original updater source wired; operational admission pending
 
 [Newest handoff: VRES-2026-12-04-R40-M5-ORIGINAL-UPDATER-SOURCE-WIRED-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-ORIGINAL-UPDATER-SOURCE-WIRED-ADMISSION-PENDING.md)
