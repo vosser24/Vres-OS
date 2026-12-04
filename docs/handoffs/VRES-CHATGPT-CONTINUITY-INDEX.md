@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M2 logical recovery parity complete, M5 original updater next
+
+[Newest handoff: VRES-2026-12-04-R40-M2-LOGICAL-RECOVERY-PARITY-COMPLETE-M5-NEXT.md](VRES-2026-12-04-R40-M2-LOGICAL-RECOVERY-PARITY-COMPLETE-M5-NEXT.md)
+
+Owner-reported R5 all nine archives restored exit0; R6 338/338 table full-value, 300/300 sequence, 9/9 schema and password-free globals comparisons PASS; both clusters stopped. Original R6 Complete=False and DatabaseStateMatched=False preserved. Offline diagnostic isolated D02 ACL only (125/126 exact fields); pinned order-independent comparison actual PASS, 2/2 ACL entries, zero source-only/scratch-only, ordering only. M2 logical recovery parity COMPLETE_SCOPE_LIMITED_OFFLINE_ACL_RECONCILED. R2 globals content matched but original utility/console rejection remains. M2 authorizations consumed. No further source restart, restore, metadata or parity rerun. Both incidents OPEN; Fable positive authority NOT_GRANTED. Advance to M5 exact original updater and E7_048 -> atomic 049–055 -> held 056–061 rehearsal, separately authorize any new DB execution. No production cutover, main merge, P2 overwrite or ordinary native Claude/hooks. Read full handoff; old index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-03 — R40 R12 metadata complete, integrated data recovery next
 
 [Newest handoff: VRES-2026-12-03-R40-M4S1-R12-563-PASS-DATA-RECOVERY-NEXT.md](VRES-2026-12-03-R40-M4S1-R12-563-PASS-DATA-RECOVERY-NEXT.md)
