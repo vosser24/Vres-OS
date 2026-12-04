@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 native Windows dependency closure PASS_SCOPE_LIMITED (owner-reported)
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-WHEEL-CLOSURE-PASS-SCRATCH-ADMISSION-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-WHEEL-CLOSURE-PASS-SCRATCH-ADMISSION-NEXT.md)
+
+58 wheels, 57 public PyPI file identities, 58 offline dry-run report entries. Lock SHA256 bee0d0fd2d48727108fa049db1eaf9038bfd5c4e2caae6d3fae06bd4be7944d8; receipt bae33d061f868a645f830c9fbbff0fb2a72e68edcb60cde58a3c9e5f688e0cc6; full extras, exact historical Python. Prior failed DNS attempt log SHA256 54A145C306992D359558B1AB46B9128E531DABC949A14F956AB23F8712C1C940 retained. No reacquisition. Actual artifact rebind pending at integrated acceptance; installation/DB/Claude NOT_RUN, authority NOT_ESTABLISHED. Private source unchanged 41b99534a36ec4a32630fe27dbeeb65b2a149928 tree 68e5ac65643d538e3a2d6bde6754354223a9021a. Original updater scratch admission and independent-of-target PG18.7 reference next, separate exact owner authorization required. M1/M2/standalone bridge complete scope-limited, no repeat. Both incidents OPEN, Fable NOT_GRANTED, P2 and main protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 native Windows wheel acquisition helper ready; owner execution pending
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-WHEEL-ACQUISITION-READY-OWNER-EXECUTION-PENDING.md](VRES-2026-12-04-R40-M5-NATIVE-WHEEL-ACQUISITION-READY-OWNER-EXECUTION-PENDING.md)
