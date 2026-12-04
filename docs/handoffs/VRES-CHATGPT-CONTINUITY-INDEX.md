@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 original updater source wired; operational admission pending
+
+[Newest handoff: VRES-2026-12-04-R40-M5-ORIGINAL-UPDATER-SOURCE-WIRED-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-ORIGINAL-UPDATER-SOURCE-WIRED-ADMISSION-PENDING.md)
+
+Private source 83dfc4bdb44ce3e33b510a0714a2a5e01a1a0688 tree 9b6dd7a8a16fd0fb399c383c6884634fad860857 parent 3102da732126d6679331afe056a3633d2e6b8184. Latest exact private ZIP R40-M5-Original-Updater-Integration-PRIVATE-HELD-20261204.zip 3702041 bytes SHA256 9ef60588bd62b6e0118b91f849089a72f7c588f1977c5f485a1383bc9ece1934. 83/83 offline PASS. Exact six packaged stages, original Python same-lock/same-connection two-group coordinator, final ACL roster, receipt and PG18 comparator wired. SOURCE_WIRED_NOT_ADMITTED. Genuine independent evidence/reference/executing connection, Windows updater dispatch, wheel and native acceptance PENDING/NOT_RUN. M1/M2/standalone bridge COMPLETE_SCOPE_LIMITED; no repeat. Both incidents OPEN; Fable positive authority NOT_GRANTED. No private source publication, main merge or P2 overwrite. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 whole-proof source cohort; finish updater and admission
 
 [Newest handoff: VRES-2026-12-04-R40-M5-WHOLE-PROOF-SOURCE-COHORT-UPDATER-PENDING.md](VRES-2026-12-04-R40-M5-WHOLE-PROOF-SOURCE-COHORT-UPDATER-PENDING.md)
