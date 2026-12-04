@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 native 061 CASE condition corrected; existing SCRAM clone continuation next
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-061-CASE-CORRECTED-EXISTING-CLONE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-061-CASE-CORRECTED-EXISTING-CLONE-NEXT.md)
+
+Owner-reported native059 root update PASS receipt c829b628f5e29a5fef4ee49358c5c942f02c3871fad8fdc8b803c5c22f3204d4, retained SCRAM/exact 048 PASS, 049–060 pending commit PASS, then native 061 execute-action SyntaxError and clean stop receipt 51ceb9495e457827e6933b8d02f5d6fb8d7c0dc705a1b9b9a8618e2f4c28d893. No durable 061. Both unparenthesized CASE conditions repaired, three body guards and final ACL identity aligned, historical source/049–060 unchanged. New private source 1bab1a564c48f9a982f6b8ba3ed54e47920e84ff tree ac060da25e2b1cc3082ab499a9820795e53ee724 parent f007bbe14c86fd4ac580c1cf6b39b18d4d8f2476. 98/98 source and 14/14 runner offline PASS. ZIP R40-M5-Native061-Correction-PRIVATE-20261204.zip SHA256 b5e5c7cf3c0fec9c64bc7af545d48f99b1c9cd6137fc7467c214fff57b54c399; runner SHA256 de8d9217268163589fdf12f49ac7acd0d5fd2c3e8075f51accee048b1ddec90f. Owner command delivered; native corrected run NOT_RUN. Existing clone/57 dependencies/test-only DPAPI retained, no password reset/reclone. Require actual 048, durable 061 and Repository; no repeat recovery. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 native 049–060 PASS_PENDING_COMMIT; final 061 diagnostic next
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-060-PENDING-COMMIT-061-DIAGNOSTIC-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-060-PENDING-COMMIT-061-DIAGNOSTIC-NEXT.md)
