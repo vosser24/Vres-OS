@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 observation convergence; finish terminal/trust and original updater
+
+[Newest handoff: VRES-2026-12-04-R40-M5-OBSERVATION-CONVERGENCE-PENDING-TERMINAL-TRUST.md](VRES-2026-12-04-R40-M5-OBSERVATION-CONVERGENCE-PENDING-TERMINAL-TRUST.md)
+
+M1/M2 and standalone D01 bridge remain COMPLETE_SCOPE_LIMITED; no repeat. Exact latest PRIVATE local source 5bdb0e926933cc92be0d98249249fe89aea59b68 tree 0841f82f3b01a3c706260e948215ef312d741726 parent d37f48168c181552606370183e25bb80c73d284e; 57/57 offline PASS (5 new + 52 regressions). Exact-turn observation producer/consumer and final original writer ACL source integrated, nine review components; native SQL/ACL/updater NOT_RUN. Private ZIP R40-M5-Observation-Convergence-PRIVATE-HELD-20261204.zip, 3059993 bytes, SHA256 93802cad0eece07394c382dd15144f9801595d43e7a4cc34a8c8994cea39b4da. Finish terminal cancel/reopen/PASS reset, trust proof and transitions, 061, PG18 catalog and original updater admission; full executable 61-row cohort NOT_ESTABLISHED. One integrated D01 acceptance only with new authorization. Both incidents OPEN; Fable positive authority NOT_GRANTED; no main merge/P2 overwrite/private publication. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 bridge PASS; finish runtime convergence and original updater
 
 [Newest handoff: VRES-2026-12-04-R40-M5-BRIDGE-PASS-RUNTIME-CONVERGENCE-NEXT.md](VRES-2026-12-04-R40-M5-BRIDGE-PASS-RUNTIME-CONVERGENCE-NEXT.md)
