@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 native Windows wheel acquisition helper ready; owner execution pending
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-WHEEL-ACQUISITION-READY-OWNER-EXECUTION-PENDING.md](VRES-2026-12-04-R40-M5-NATIVE-WHEEL-ACQUISITION-READY-OWNER-EXECUTION-PENDING.md)
+
+Private source unchanged 41b99534a36ec4a32630fe27dbeeb65b2a149928 tree 68e5ac65643d538e3a2d6bde6754354223a9021a parent 83dfc4bdb44ce3e33b510a0714a2a5e01a1a0688. Original latest source ZIP 5048700 bytes SHA256 7dd6b1e721c777c910e4f3f2380fa49922efdd3ae3c72a28e553ba754c044fe6 reverified. NEW private companion R40-M5-Windows-Wheel-Acquisition-PRIVATE-HELD-20261204.zip 12460 bytes SHA256 9ae59159d784d0f268b0b7ea61a1dfe6ccd5ae556d308030b62d606b29b994c2; script 13832 bytes SHA256 09e355dd4d3be0411f6bf259aefafb6bf5e4f1772df665fc35f3c4301d8f72af; 7/7 actual Linux offline acquisition tests PASS, public PyPI read DNS failed; native Windows dependency closure NOT_RUN. One executable owner-approved public dependency acquisition, actual binary wheel identity/lock/dry-run, no install/DB/Claude, no repeat. Genuine independent evidence/reference/executing connection, scratch original staging and integrated 61-row acceptance pending. Both incidents OPEN; Fable positive authority NOT_GRANTED; P2/main/private source protected. Previous index exact suffix retained.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 original Windows dispatch wired; held wheel built and verified; admission pending
 
 [Newest handoff: VRES-2026-12-04-R40-M5-WINDOWS-DISPATCH-WHEEL-VERIFIED-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-WINDOWS-DISPATCH-WHEEL-VERIFIED-ADMISSION-PENDING.md)
