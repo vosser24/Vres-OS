@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 durable 061 and original Repository PASS; scoped host activation next
+
+[Newest handoff: VRES-2026-12-04-R40-M5-DURABLE-061-REPOSITORY-PASS-SCOPED-HOST-NEXT.md](VRES-2026-12-04-R40-M5-DURABLE-061-REPOSITORY-PASS-SCOPED-HOST-NEXT.md)
+
+Owner native061 exit 0: exact 048/retained SCRAM PASS; 049–061 all pending-commit PASS; 56 old table projections/50 sequences preserved (authority timestamp excluded); durable 61 ledger/test receipt readback/original ACL application, original Repository synthetic project/task create/read + writer login, test config and clean stop PASS_SCOPE_LIMITED. Root receipt f8bd08b6da35d83c1149676af774a7fc4bf43723ea1e527cdcd47c5c80257090, operation receipt 08408f6cbcfb92773fa0c81c2bf73a8246a072eac0bd8b00283b3532d8d72c95. Optional catalog UndefinedFunction NOT_ESTABLISHED. Concrete PG18 smallint signature correction private source 749630d88d874580dfe3a0a9f20177fb945cac6b tree e81ac656809ae69aa851fa574f55c6a2bbd20843 parent 1bab1a564c48f9a982f6b8ba3ed54e47920e84ff; 11/11 targeted offline PASS, 265 files and only one changed package file; all migration SQL bytes unchanged. New PRIVATE HELD ZIP R40-M5-Post061-Catalog-Correction-PRIVATE-HELD-20261204.zip SHA256 f7037dbcd43b574102d72d94eb6bcce4c9d7f14f7d5d60a280731ab527f3c6a9. New wheel/native catalog/host NOT_RUN. No replay of 048-to-061, no standalone catalog restart; prepare scoped original Chairman/FastMCP/daily-use activation on existing clone, exact 61/test receipt rebind, synthetic project only, original host interlocks intact; distinct host/provider approval as needed. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 native 061 CASE condition corrected; existing SCRAM clone continuation next
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-061-CASE-CORRECTED-EXISTING-CLONE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-061-CASE-CORRECTED-EXISTING-CLONE-NEXT.md)
