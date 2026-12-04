@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 disposable test update ready; native working-clone migration next
+
+[Newest handoff: VRES-2026-12-04-R40-M5-DISPOSABLE-TEST-UPDATE-READY-NATIVE-RUN-NEXT.md](VRES-2026-12-04-R40-M5-DISPOSABLE-TEST-UPDATE-READY-NATIVE-RUN-NEXT.md)
+
+Owner expressly treats application installation as disposable; prior Windows test payload 58 distributions/264 Vres files/49 original distribution files PASS owner-reported, receipt 9f8e2ab58521882f4e44eb1fc680c906677bdad0b4e181da6ad3fe44d31f2947. APPROVE R40 DISPOSABLE TEST OPERATION accepted, bounded same-PC conventional test trust, originals/backups preserved, ordinary native host held. New private source 098ac135b62a1d3a439f21160a6df7dfc5332834 tree 3773b424774099ccd688686edc9499bf8110763a parent 41b99534a36ec4a32630fe27dbeeb65b2a149928. 95/95 offline tests PASS, wheel exact build/CRC/RECORD/source/dependencies and SQL unchanged PASS. Package R40-M5-Disposable-Update-PRIVATE-20261204.zip SHA256 0589c4c0f46c56b5c7cf0dfed4020593af9e1b61b56d408a5748d05e0f92ab05, apply script SHA256 49dd53d954844d4c767eeba8b0192f3ad7653a3f5d517c3b669c61c30bb4aa85. Actual root-only update and native original distribution update.ps1 -DisposableTest working-clone 048→061 durable commit/Repository/config/clean stop NOT_RUN, user command delivered. Reuse 57 dependencies, no repeat recovery. Test-only route is not protected coordinator or independent authority. Both incidents OPEN; Fable NOT_GRANTED, P2/main/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 native Windows dependency closure PASS_SCOPE_LIMITED (owner-reported)
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-WHEEL-CLOSURE-PASS-SCRATCH-ADMISSION-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-WHEEL-CLOSURE-PASS-SCRATCH-ADMISSION-NEXT.md)
