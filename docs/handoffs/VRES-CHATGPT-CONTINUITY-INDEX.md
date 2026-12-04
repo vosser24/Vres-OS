@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 native 056 missing declarations corrected; retain SCRAM credentials and existing clone
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-056-CORRECTED-SCRAM-REUSE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-056-CORRECTED-SCRAM-REUSE-NEXT.md)
+
+Owner-reported native root update PASS (265 files/57 dependencies/49 distribution files), receipt 4bdd53135169c1b68546de9dc39323c00014d728ff975168e8973543d2ff5f67. Clone 6217/start/clean stop PASS; initial auth failure, R1 utility-label rejection retained. Auth R2 clone-only SCRAM reset/D01/roles PASS, 049–055 pending commit then native SyntaxError, clean stop, receipt 747bf70f148814827d545433febc9350ff6f72795585b2fd3a2eebf4dd8eefd6. Missing n integer in observation and references repaired in unapplied final 056, exact guard/pin updated, historical/held/057–061 bytes unchanged. New private source 45e3e31882d00db445c6e4d515e4f312afad04c3 tree eaa90dcff1aadff55bff546b68de2cef5be2e7ad parent 098ac135b62a1d3a439f21160a6df7dfc5332834; 96/96 source and 9/9 helper offline PASS. ZIP R40-M5-Native056-Correction-PRIVATE-20261204.zip SHA256 e24f292a0e06286ec3c5393da251e11b508bb7e37a505c0223892cd0b0e527a6; runner SHA256 7fbc54505e5ee01467a8261b24c517bb132a61fc60f7b2845a0e35d100a1bc18. Owner command delivered; native corrected run NOT_RUN. Reuse 57 dependencies, existing clone and local test-only DPAPI credentials, no reset/trust/reclone. Require actual 048 entry before one durable 061 operation, no assumption of commit. No repeat recovery, approval already given; both incidents OPEN, Fable NOT_GRANTED, P2/main/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 disposable test update ready; native working-clone migration next
 
 [Newest handoff: VRES-2026-12-04-R40-M5-DISPOSABLE-TEST-UPDATE-READY-NATIVE-RUN-NEXT.md](VRES-2026-12-04-R40-M5-DISPOSABLE-TEST-UPDATE-READY-NATIVE-RUN-NEXT.md)
