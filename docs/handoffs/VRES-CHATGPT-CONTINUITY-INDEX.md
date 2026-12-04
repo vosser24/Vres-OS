@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 M5 operator actions; finish trust and executable cohort
+
+[Newest handoff: VRES-2026-12-04-R40-M5-OPERATOR-ACTIONS-COHORT-ADMISSION-PENDING.md](VRES-2026-12-04-R40-M5-OPERATOR-ACTIONS-COHORT-ADMISSION-PENDING.md)
+
+Private source 19cc36de2370e3addef025fd100481db850845bc tree 5213eebf61f89db2d4314e156416164e0b77313d parent 8202a4293832edba1d1dd92939d6f317dadc94c4. Exact latest private ZIP R40-M5-Operator-Actions-PRIVATE-HELD-20261204.zip 3199697 bytes SHA256 6b3b2538cf6a3c26b6a4e49f333059d7f28f38ea9c5cfa8099cd1058acae8a36. 72/72 offline PASS. New held transaction source for cancel/reopen/PASS reset/source grant/revoke and cross-task propagation, same-connection PG18 acquisition adapter. M1/M2/standalone bridge COMPLETE_SCOPE_LIMITED; no repeat. Whole trust proof issuance, independent operator/connection admission, final ACL/061, executable cohort, original updater integration PENDING. Native SQL/ACL/updater NOT_RUN. Both incidents OPEN; Fable positive authority NOT_GRANTED. No private source publication, main merge or P2 overwrite. Prior index preserved below unchanged.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 PG18 and receipt integration; finish terminal/trust
 
 [Newest handoff: VRES-2026-12-04-R40-M5-PG18-RECEIPT-INTEGRATION-TERMINAL-TRUST-PENDING.md](VRES-2026-12-04-R40-M5-PG18-RECEIPT-INTEGRATION-TERMINAL-TRUST-PENDING.md)
