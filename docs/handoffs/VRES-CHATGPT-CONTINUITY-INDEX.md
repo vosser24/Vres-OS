@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 post-061 original scoped daily journey ready; native Windows acceptance pending
+
+[Newest handoff: VRES-2026-12-04-R40-M5-POST061-SCOPED-DAILY-JOURNEY-READY-NATIVE-PENDING.md](VRES-2026-12-04-R40-M5-POST061-SCOPED-DAILY-JOURNEY-READY-NATIVE-PENDING.md)
+
+Owner provided exact Native061 predecessor ZIP/runner, 18 member digests/full bundle restore PASS. Missing later 749630d8 ZIP not claimed recovered; documented catalog smallint correction reconstructed into new private source 882deac79765e095a78aebdc014a4dc7a6deec64 tree e142270f111a1a7e203b2a37e68b5aaba36cfb19 parent 1bab1a564c48f9a982f6b8ba3ed54e47920e84ff. Original fixed in-process FastMCP/Repository synthetic Chairman daily journey implemented; ordinary holds unchanged. 25/25 offline PASS; wheel CRC/RECORD/source/dependencies and all SQL unchanged PASS, 266 files, four changes. Private ZIP R40-M5-Post061-Scoped-Daily-Journey-PRIVATE-HELD-20261204.zip SHA256 db6da47fc6c0e64ca56368d13b08e88a78f2c9edb38b7cf81a0a3d008d47dac6; standalone runner SHA256 b7d001d2781d3872bb93c37c2fc517c6a5b95f18b9deb401f5b049a0dc22bf87. Actual Windows/root update/FastMCP/daily journey/catalog/native Claude NOT_RUN. One local scoped approval and OFFLINE, existing 061/retained SCRAM/57 dependencies, no replay/recovery. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 M5 durable 061 and original Repository PASS; scoped host activation next
 
 [Newest handoff: VRES-2026-12-04-R40-M5-DURABLE-061-REPOSITORY-PASS-SCOPED-HOST-NEXT.md](VRES-2026-12-04-R40-M5-DURABLE-061-REPOSITORY-PASS-SCOPED-HOST-NEXT.md)
