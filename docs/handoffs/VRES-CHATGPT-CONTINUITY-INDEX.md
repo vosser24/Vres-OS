@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-04 — R40 native 059 alias corrected; existing SCRAM clone continuation next
+
+[Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-059-CORRECTED-EXISTING-CLONE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-059-CORRECTED-EXISTING-CLONE-NEXT.md)
+
+Owner-reported native 056 root update PASS receipt 59dc8647c9f6336d1c72748c6816270bab3809ca75e0b952f50494afa3c695cd, retained SCRAM/exact 048 PASS, 049–058 pending commit PASS, then native 059 reserved collation alias SyntaxError and clean stop receipt 97e93c4b1d2feb184bc04eab41fa7d28d68f3f30c4326d93cff248bd13e63502. No committed 061. Both alias declarations/references repaired, predicates and historical source retained, other final stages unchanged. New private source f007bbe14c86fd4ac580c1cf6b39b18d4d8f2476 tree c06b38b0eba4ddf2e09965714a0d78136cc0b924 parent 45e3e31882d00db445c6e4d515e4f312afad04c3. 97/97 source and 12/12 runner offline PASS. ZIP R40-M5-Native059-Correction-PRIVATE-20261204.zip SHA256 ff2d7fe2589c81b430221ea25634b70b5eee361dd12d66eb4aa82f298486ef39; runner SHA256 fe2e7a867e6361efcd5c8ea27876e9c7dd131f48aa8bf7187e6290865ba5c483. Owner command delivered; native corrected run NOT_RUN. Existing clone/57 dependencies/test-only DPAPI retained, no password reset/reclone. Require actual 048, durable 061 and Repository; no repeat recovery. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 native 056 missing declarations corrected; retain SCRAM credentials and existing clone
 
 [Newest handoff: VRES-2026-12-04-R40-M5-NATIVE-056-CORRECTED-SCRAM-REUSE-NEXT.md](VRES-2026-12-04-R40-M5-NATIVE-056-CORRECTED-SCRAM-REUSE-NEXT.md)
