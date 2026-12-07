@@ -1,3 +1,9 @@
+# READ FIRST — 2026-12-07 — R40 M5 original broker local transport and terminal frontend PARTIAL / HELD
+
+Latest verified checkpoint candidate: [VRES-2026-12-07-R40-M5-ORIGINAL-BROKER-LOCAL-TRANSPORT-TERMINAL-PARTIAL-HELD.md](VRES-2026-12-07-R40-M5-ORIGINAL-BROKER-LOCAL-TRANSPORT-TERMINAL-PARTIAL-HELD.md). Verify canonical ref/tree and this handoff before resuming. Original source-only increment: private HEAD 150fb797f270572c3fb9032947ec0298ed3b4668, tree 8483ad21878d77caf89e12ba526216fa7427ea32, parent 2528873fef8312a4236364e03249d8f57c6bc130. Download/attach R40-M5-Original-Broker-Local-Transport-Terminal-PRIVATE-HELD-20261207.zip, 3272009 bytes, SHA256 7f53ac2b7faa6ee510b781ec365e24ab5b36ff06e5627bc07857921a84569221. Actual source implements retained local service/listener/image/connection custody and original native terminal frontend; independent enrollment/isolation/subscription/native event+MCP/owner receipt/mutation exclusion/finalization remain PENDING. 6/6 AST+compile, 5/5 original DB guard identities, 21/21 protected path identities, bundle restoration and ZIP CRC/hash PASS; runtime/Windows/PostgreSQL/native/install/wheel/rebind NOT_RUN. All absolute holds unchanged; no private source publication. No replay. Continue original broker bootstrap/enrollment and genuine integrated source next. Preserve prior entire index below.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original broker maintenance and final-state source increment; operational admission HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-BROKER-MAINTENANCE-FINAL-STATE-PARTIAL-HELD.md)
