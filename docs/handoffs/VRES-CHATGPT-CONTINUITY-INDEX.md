@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original release dependency rebind PASS; operational admission HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-RELEASE-DEPENDENCY-REBIND-PASS-OPERATIONAL-ADMISSION-HELD.md)
+
+Owner actual Windows rebind EXIT 0, 57/57 dependencies reused, 58/58 historical and new native offline report roster, 57/57 public identities/origins, both historical receipt links PASS, unchanged root dependency contract, full extras. New sibling R40-M5-Original-Release-Rebind-32817f9c1be845838eb4d7b601a9f2b2. New lock 071017948e11c4310924b3b28220485a7e580048f917679fb3f97282fb432a52, report f93ca29806c7ef14f22025f6ccf3eecd2a68c8cc9e2e80afa8c52aa32072b546, receipt 7d162c744ad92071601734fc3cd2641d33a80da08edbc406687e811e4da75cd3, held packet d57c3485014ec083043894a622c3ef241356b12772e85d5d254930828ed24de7. Original candidate found by owner, prior missing ZIP error was before runner launch. Private source unchanged 6d649e87fe3c4d9dbbfebaa68269e4aed92dde51; candidate remains NONDEPLOYABLE_ORIGINAL_RELEASE_HELD. No repeat of build/acquisition/rebind/reconciliation/migration/native or interactive task. Next one consolidated target-specific original operational admission decision, actual independent inputs not established, #185 OPEN (89 owner-only comments); both incident holds OPEN and F1/Fable NOT_GRANTED. No DB/native/update/install/activation. Previous complete index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original release dependency rebind ready; Windows offline dry-run pending
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-RELEASE-DEPENDENCY-REBIND-READY-WINDOWS-PENDING.md)
