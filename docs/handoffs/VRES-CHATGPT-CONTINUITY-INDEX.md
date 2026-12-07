@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 separated interactive actual task operation ready; Windows execution pending
+
+[Newest handoff: VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-SEPARATED-OPERATION-READY.md](VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-SEPARATED-OPERATION-READY.md)
+
+Exact prior private ZIP and bundle restored; new private commit 518b941225e6db871161a8377efe2f820561a421, tree 324574791ee2d5edb30036df933e0c44c26b192e, parent bf5dcdcad0c6859cb0e5d62d8b4c1218125774c8. Four new companion files only; 19/19 targeted fenced offline tests PASS, original Chairman renderer exact fixture, complete bundle restoration PASS. New ZIP R40-M5-Interactive-Task-PRIVATE-20261207.zip 3207812 bytes SHA256 c9657ef589b1d3ff7adc3ae6005a43abebb832d8dd82808f21ce4488346a57bf; runner SHA256 5539fb7bad33881660f4acd29b26c7b8a521eca59fac82f975163ec1c8f65868. One separated integrated operation: actual offline Repository read/Chairman briefing and clean stop; existing isolated Claude subscription read/owner-selected staged action while clone stopped; offline approved original Repository material checkpoint, actual native session binding, durable readback/clean stop. Windows/new DB/provider NOT_RUN; no replay of prior successes. Distinct local consent and two offline phases only, no migration/install/ordinary host/production/live concurrency. Both incident holds OPEN; Fable NOT_GRANTED, main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 native subscription durable continuity PASS; integrated live scope next
 
 [Newest handoff: VRES-2026-12-07-R40-M5-NATIVE-SUBSCRIPTION-DURABLE-CONTINUITY-PASS-LIVE-SCOPE-NEXT.md](VRES-2026-12-07-R40-M5-NATIVE-SUBSCRIPTION-DURABLE-CONTINUITY-PASS-LIVE-SCOPE-NEXT.md)
