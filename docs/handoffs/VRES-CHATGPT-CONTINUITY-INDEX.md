@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 native subscription durable continuity PASS; integrated live scope next
+
+[Newest handoff: VRES-2026-12-07-R40-M5-NATIVE-SUBSCRIPTION-DURABLE-CONTINUITY-PASS-LIVE-SCOPE-NEXT.md](VRES-2026-12-07-R40-M5-NATIVE-SUBSCRIPTION-DURABLE-CONTINUITY-PASS-LIVE-SCOPE-NEXT.md)
+
+Owner actual recorder EXIT 0, prior abandoned API attempt archived intact (receipt d608ba789095d1136ad318b8a7387a20583aaf52fd261215b4cfb3c0180fd363, KeyboardInterrupt, DB NOT_RUN); exact R2 transcript/call rebind PASS, explicit offline clone approval, existing 061 clone 55441 start, actual native session UUID/same task retrospective original Repository checkpoint/durable readback and clean stop PASS_SCOPE_LIMITED; matching receipt 42eff1b9765a5f7d53a5bbfb044db39f60e79a9ef7363703f9934d3c87e1521d. No provider replay, migration, ordinary host or production. Private source unchanged bf5dcdcad0c6859cb0e5d62d8b4c1218125774c8; recorder ZIP SHA256 dd0012fb60b8eea04c944bdaf67a63bcf1d7732f6fd1c0de915fe9ff94dda4dc, 10 digests/CRC reverified. Do not repeat transport/retrospective tests. Next prepare one practical interactive scoped task read/advance/checkpoint journey through original code, preserving both holds; live concurrency not authorized/implemented, no recovered data egress. Main/P2/private source protected, Fable NOT_GRANTED. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 native subscription MCP PASS; offline continuity recorder ready
 
 [Newest handoff: VRES-2026-12-07-R40-M5-SUBSCRIPTION-NATIVE-PASS-OFFLINE-CONTINUITY-READY.md](VRES-2026-12-07-R40-M5-SUBSCRIPTION-NATIVE-PASS-OFFLINE-CONTINUITY-READY.md)
