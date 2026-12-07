@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 integrated interactive task durable PASS; daily-operation admission next
+
+[Newest handoff: VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-DURABLE-PASS-DAILY-ADMISSION-NEXT.md](VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-DURABLE-PASS-DAILY-ADMISSION-NEXT.md)
+
+Owner actual Windows integrated operation EXIT 0: exact outer pins, offline original Repository/Chairman snapshot and clean stop, actual isolated Claude subscription briefing and owner-selected plan_next_daily_step proposal while clone stopped, local APPLY approval, offline same-task actual native session/material checkpoint, durable readback and clean stop PASS_SCOPE_LIMITED; SEPARATED_NOT_LIVE. Snapshot receipt ede2c4dec5aa4b4ee770c10784789967ff8731c40ddafc5570a4fb4f9428670a, apply/final receipt fa5e9135f64cfbf255d724b2800b04c74419e8935034816a67da5e67f23936bf. Exact prior private source 518b941225e6db871161a8377efe2f820561a421 and ZIP c9657ef589b1d3ff7adc3ae6005a43abebb832d8dd82808f21ce4488346a57bf restored/reverified; no new source or installation changes, prior 19 tests retained not rerun. Four total synthetic sessions/checkpoints required by accepted runner, validation pending. Historical review issue not cleared. Do not replay. Next prepare one practical daily-operation release/admission candidate from original source, reconcile actual production blockers and propose one integrated owner decision; no live concurrency or original database/ordinary native operation under existing holds. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 separated interactive actual task operation ready; Windows execution pending
 
 [Newest handoff: VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-SEPARATED-OPERATION-READY.md](VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-SEPARATED-OPERATION-READY.md)
