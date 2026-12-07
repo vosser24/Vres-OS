@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original daily-release bindings — offline 37 PASS, operations HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-DAILY-RELEASE-BINDINGS-OFFLINE-PASS-OPERATIONS-HELD.md)
+
+Exact private implementation HEAD 3413198ec351c63cef8ec0a136f5203b1bc8419c, tree 8e4bca856468b4ed089600b6795a53f666548b79, parent 6af2217e9f4d18543d61f19e87ca250504fd46c6. 9 files, 525 insertions/5 deletions; 37 offline PASS, AST 8 PASS; full suite, actual Windows/DB/Claude/install NOT_RUN. Attach new private ZIP R40-M5-Daily-Release-Integration-PRIVATE-20261207.zip (3211192 bytes, SHA256 f496061ad926ff92410360b95240dcfe849ac7c41e9bbb7e92b995e0f8bb1ee4). Private source NOT pushed. Actual positive authority providers, full release artifact binding, operational admission and incidents remain HELD. Next one owner decision: APPROVE R40 RETAINED EVIDENCE RECONCILIATION ONLY (not granted). No repeated acceptance or new catalog campaign. Both P0 incidents OPEN, F1/Fable NOT_GRANTED, #185 OPEN. Preserve prior evidence and protected worktrees. No DB/native/install/real profile/legacy/credentials/P2 overwrite/main merge. Previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 original daily release/admission candidate prepared; integrated implementation next
 
 [Newest handoff: VRES-2026-12-07-R40-M5-DAILY-RELEASE-ADMISSION-CANDIDATE-PREPARED.md](VRES-2026-12-07-R40-M5-DAILY-RELEASE-ADMISSION-CANDIDATE-PREPARED.md)
