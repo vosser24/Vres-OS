@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original single-user broker custody source increment; operational admission HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-SINGLE-USER-BROKER-CUSTODY-PARTIAL-HELD.md)
+
+Owner approved single-user protected broker architecture and integrated source implementation ONLY; trusted uncompromised Windows owner-session assumption design only. New PRIVATE HEAD 144f5ceff6bb742ee18259f3654032771ff449ff TREE e147925303e4c6166fa3d885d5634e789abed6f4 parent 210240c45e4280c2edb27c11264afdf734f4e094; 10 files/723 insertions/29 deletions, 9/9 AST+compile, 14/14 protected object identities, fresh full bundle restore PASS. ZIP R40-M5-Original-Single-User-Broker-Custody-PRIVATE-HELD-20261207.zip 3248077 bytes SHA256 29bb85ab1048b8018e7ce0ac73ad7b61fb16da740155f152f9556fb19f491cc2. Actual held native Internet-client token/job, same-owner fixed worker token/job, executing socket/transaction observation and console input/display code added. Partial only: real broker bootstrap, enrolled target/transport, effective ACL/IPC/WFP/auth, native event/turn/owner receipt, whole-operation exclusion/finalization boundary remain absent. Critical original trusted worker direct-Claude maintenance phase route explicitly refused pending actual contained mediation. No new build, rebind, pytest, PowerShell parser, Windows/DB/native operation, private publication or incident clearance. Prior accepted dependency/migration/daily evidence retained NOT_RERUN. #185 OPEN 89 owner-only comments, both incidents OPEN, F1/Fable NOT_GRANTED. Next actual integrated source closure, not another readiness campaign. Previous complete index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original independent evidence provider source increment; operational admission HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-INDEPENDENT-EVIDENCE-PROVIDER-PARTIAL-OPERATIONAL-HELD.md)
