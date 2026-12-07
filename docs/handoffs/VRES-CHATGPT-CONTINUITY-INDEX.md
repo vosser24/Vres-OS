@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 subscription R1 incomplete; R2 retained-login MCP correction ready
+
+[Newest handoff: VRES-2026-12-07-R40-M5-SUBSCRIPTION-R1-INCOMPLETE-R2-RETAINED-LOGIN-READY.md](VRES-2026-12-07-R40-M5-SUBSCRIPTION-R1-INCOMPLETE-R2-RETAINED-LOGIN-READY.md)
+
+Owner approved existing Claude subscription, no API account/billing. R1 actual interactive reply missing tool, /mcp disabled by R1, TRANSCRIPT_READBACK FileNotFoundError exit 1 receipt 21ce73b215235ae8abbae970e811d3780c3a3c310ef384580bc0e3db45b75e35; native subscription session observed, MCP proof failed, no DB/install/migration. Exact failure receipt shape hash matched. R2 reuses existing isolated login, actual local stdio initialize/list, restore /mcp, no initial prompt until connected, exact session-ID transcript discovery, private diagnostics. New private source 09b8c10b22c8d1d0cd708c0c1cf964229e146d73 tree a17019ccb2557abb0c0e9a3f98847053a717de71 parent 99f55327bb74887087fccb8b9b0dff5d93d73e3d; 7/7 offline tests PASS, initial regex typo corrected. R2 ZIP SHA256 fecd59d591595dafd8de01abc71f1115b330597f36bd9aa83897c0a20c37a317; standalone SHA256 1ecae9d98b3eedb3af5a75b7d16d9b08bea2d49da375be91a8d395a3818f3acb. Actual R2 Windows NOT_RUN; owner command supplied. No login replay, new wheel, recovery, migration, DB contact or ordinary host. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-04 — R40 original daily journey PASS; native synthetic capsule companion HELD
 
 [Newest handoff: VRES-2026-12-04-R40-M5-DAILY-JOURNEY-PASS-NATIVE-CAPSULE-HELD.md](VRES-2026-12-04-R40-M5-DAILY-JOURNEY-PASS-NATIVE-CAPSULE-HELD.md)
