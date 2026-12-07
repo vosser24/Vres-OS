@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original release dependency rebind ready; Windows offline dry-run pending
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-RELEASE-DEPENDENCY-REBIND-READY-WINDOWS-PENDING.md)
+
+Private source unchanged 6d649e87fe3c4d9dbbfebaa68269e4aed92dde51 tree 0f1ca00cbb361b316d9215bdb0a4a550d16cf7ba parent 3413198ec351c63cef8ec0a136f5203b1bc8419c. Candidate root wheel unchanged, exact historical/current pyproject blob equal. New standalone private companion R40-M5-Release-Dependency-Rebind-PRIVATE-HELD-20261207.zip 16452 bytes SHA256 f4d871aabfad4437b76ecdf63e51c97835585d6ed0c9dbea04d795ce7efbeb0f; runner 25622 bytes SHA256 790b822ab338cf67aa588b799ca0234e076a0f950601af0c47b13487801e30b9. Final 9/9 Linux offline fixture tests PASS including real inert hash-locked dry-run with network denial. Actual Windows wheelhouse/lock/receipt rebind and one offline dry-run NOT_RUN. Owner approval received; exact local operation command prepared, prior acquisitions preserved. No new downloads/install/DB/native/updater. Actual historical writer schema compatibility unverified, no guessed wheel roster. Production admission NOT_ESTABLISHED; both incidents OPEN, F1/Fable NOT_GRANTED, #185 OPEN. Preserve all prior evidence; previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original release candidate built; 39 offline PASS; admission HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-RELEASE-CANDIDATE-WHEEL-39-PASS-ADMISSION-HELD.md)
