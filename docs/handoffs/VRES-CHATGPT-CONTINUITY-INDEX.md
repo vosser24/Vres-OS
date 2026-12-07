@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original broker maintenance and final-state source increment; operational admission HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-BROKER-MAINTENANCE-FINAL-STATE-PARTIAL-HELD.md)
+
+Missing prior ZIP RESOLVED by exact owner attachment. New PRIVATE HEAD 2528873fef8312a4236364e03249d8f57c6bc130 TREE 7571e25cb3088aa44e176dc0ee0ed76ae355dac3 parent 144f5ceff6bb742ee18259f3654032771ff449ff; 15 files/+442/-67, 13/13 changed Python AST+compile, 17/17 protected Git identities and three original installer blocks exact, fresh bundle restore PASS. ZIP R40-M5-Original-Broker-Maintenance-Final-State-PRIVATE-HELD-20261207.zip 3258129 bytes SHA256 1efaac0422e57dc07003360de0e375284803cb0db663ee8720506fcc723c905c. Original four direct Claude maintenance calls replaced by fixed private broker purpose/index mediation, actual local final file verification integrated pre/post cleanup. Both remain admission HELD; real bootstrap/enrollment/target/ACL/IPC/WFP/subscription/Chairman event/owner receipt/MCP/whole-operation exclusion and original boundary provider PENDING. No new build, rebind, pytest, PowerShell parser, Windows/DB/native operation, private publication or incident clearance. Prior completed dependency/migration/daily evidence retained NOT_RERUN. #185 OPEN 89 owner-only comments, both incidents OPEN, F1/Fable NOT_GRANTED. Next actual integrated original broker providers, no readiness replay. Previous complete index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original single-user broker custody source increment; operational admission HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-SINGLE-USER-BROKER-CUSTODY-PARTIAL-HELD.md)
