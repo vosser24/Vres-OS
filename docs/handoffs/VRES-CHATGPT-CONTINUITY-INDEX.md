@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original independent evidence provider source increment; operational admission HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-INDEPENDENT-EVIDENCE-PROVIDER-PARTIAL-OPERATIONAL-HELD.md)
+
+Owner approved integrated provider implementation only. Exact new PRIVATE HEAD 210240c45e4280c2edb27c11264afdf734f4e094 tree c5b2e4bc4353265e5cc10345a507474c5c99284c parent 6d649e87fe3c4d9dbbfebaa68269e4aed92dde51; four files/438 insertions, 3/3 AST+compile, 18 protected path identities unchanged, fresh full bundle restore PASS. Private ZIP R40-M5-Original-Admission-Evidence-Provider-PRIVATE-HELD-20261207.zip 3226492 bytes SHA256 0ab5b7b91caa0c8119dcad6dff124da71dfdf2d95dc66adc1432a93d5f1c8cd4. Actual source implements independent evidence intake and prospective existing #185 review attribution; reviewer enrollment None, no acquisition or authority. Actual protected target/transport/connection, finalization worker/connection, native owner/turn/host producer and subscription-compatible custody architecture NOT_IMPLEMENTED. Original holds unchanged. No new wheel, resolver, rebind, pytest, DB/native/Windows operation. Retain prior original candidate and accepted dependency closure unchanged. Next genuine protected admission/custody architecture decision and minimal implementation, no more generic readiness campaign. #185 OPEN, 89 owner-only comments; both incidents OPEN, F1/Fable NOT_GRANTED. Previous complete index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original release dependency rebind PASS; operational admission HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-RELEASE-DEPENDENCY-REBIND-PASS-OPERATIONAL-ADMISSION-HELD.md)
