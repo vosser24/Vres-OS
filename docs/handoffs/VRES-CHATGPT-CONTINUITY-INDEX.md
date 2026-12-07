@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 original release candidate built; 39 offline PASS; admission HELD
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-ORIGINAL-RELEASE-CANDIDATE-WHEEL-39-PASS-ADMISSION-HELD.md)
+
+Exact new PRIVATE HEAD 6d649e87fe3c4d9dbbfebaa68269e4aed92dde51 tree 0f1ca00cbb361b316d9215bdb0a4a550d16cf7ba parent 3413198ec351c63cef8ec0a136f5203b1bc8419c. Six files, 467 insertions/7 deletions; 314 Git-derived manifest + 5 control files, actual root wheel 266 exact package files SHA256 6cc923982d07dd16c5e444a5234871226db7c512f82175f3dbbf0b90d88f2e05, candidate commitment c0247c9ff53318445ba8580ea0bc65f62522999dacc2978fe6770801149d1855. 39 offline PASS, 5 AST PASS, clean complete bundle restore PASS. Attach new R40-M5-Original-Release-Candidate-PRIVATE-HELD-20261207.zip 6612900 bytes SHA256 1cee4618c2c78476650a542d84b25ddbc234361195a699cdd175e70d436e8854. Private source NOT pushed. Actual dependency closure and positive authority NOT_ESTABLISHED. Retained reconciliation 8/8 + 4/4 complete, do not repeat. Next proposed APPROVE R40 ORIGINAL RELEASE DEPENDENCY REBIND AND ADMISSION PACKET PREPARATION ONLY (not granted): reuse exact 57 retained dependencies with new root wheel, original lock/identity/closure preparation, combined admission. No new downloads, Windows install, DB, native or provider operation. Both incidents OPEN, F1/Fable NOT_GRANTED, #185 OPEN. Preserve originals, V-01..V-42 and all prior evidence. Previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 retained receipt reconciliation PASS; original release candidate next
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-RETAINED-RECEIPTS-8-OF-8-PASS-RELEASE-CANDIDATE-NEXT.md)
