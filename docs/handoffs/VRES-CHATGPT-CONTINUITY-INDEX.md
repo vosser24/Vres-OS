@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 native subscription MCP PASS; offline continuity recorder ready
+
+[Newest handoff: VRES-2026-12-07-R40-M5-SUBSCRIPTION-NATIVE-PASS-OFFLINE-CONTINUITY-READY.md](VRES-2026-12-07-R40-M5-SUBSCRIPTION-NATIVE-PASS-OFFLINE-CONTINUITY-READY.md)
+
+Owner actual R2 PASS: transcript matches 1, MCP call PRESENT, actual synthetic MCP invocation/challenge readback/clean exit, exit 0, receipt e016763ec87623b2f630db0a3ddfac2d73da148c479f9a990b1a90393e792fab. Subscription no API account/key. Earlier R2 PRIOR_SETTINGS_CHANGED rejection preserved; private baseline restoration supplied, unchanged R2 succeeded. No more Claude transport tests. New private recorder source bf5dcdcad0c6859cb0e5d62d8b4c1218125774c8 tree bbbb0b8b5162ed17f444d8b0a32fcfdd89ed551f parent 09b8c10b22c8d1d0cd708c0c1cf964229e146d73, eight targeted offline tests PASS. ZIP SHA256 dd0012fb60b8eea04c944bdaf67a63bcf1d7732f6fd1c0de915fe9ff94dda4dc; standalone SHA256 ee8b3b2b83670dd772aa624fc25f0797da7222736c11201790e45b7585497c26. Rebind actual R2 proof and use original offline Repository checkpoint on same synthetic task, existing 061 clone 55441 ONLY with distinct local approval/OFFLINE. No provider replay, migration, install, ordinary host or originals. Windows recorder NOT_RUN; command supplied. Both incidents OPEN; Fable NOT_GRANTED; main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 subscription R1 incomplete; R2 retained-login MCP correction ready
 
 [Newest handoff: VRES-2026-12-07-R40-M5-SUBSCRIPTION-R1-INCOMPLETE-R2-RETAINED-LOGIN-READY.md](VRES-2026-12-07-R40-M5-SUBSCRIPTION-R1-INCOMPLETE-R2-RETAINED-LOGIN-READY.md)
