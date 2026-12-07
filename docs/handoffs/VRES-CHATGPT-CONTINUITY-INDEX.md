@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 R40 M5 retained receipt reconciliation PASS; original release candidate next
+
+[Latest continuity handoff](VRES-2026-12-07-R40-M5-RETAINED-RECEIPTS-8-OF-8-PASS-RELEASE-CANDIDATE-NEXT.md)
+
+Owner actual Windows retained reconciliation EXIT 0; 8/8 exact receipt bytes, 4/4 cross-receipt bindings PASS_SCOPE_LIMITED. Native061 full writer schemas unavailable; no DB/provider/install/evidence writes, no raw output. Correct daily operation SHA256 aacde6d56777ea0838bbc6d1734cb8cc8af4e995e3ae207ae9b9607fe00ce968 supersedes truncated transcription in prior note. No repeat. Exact private ZIP 3211192 bytes SHA256 f496061ad926ff92410360b95240dcfe849ac7c41e9bbb7e92b995e0f8bb1ee4, clean restore HEAD 3413198ec351c63cef8ec0a136f5203b1bc8419c tree 8e4bca856468b4ed089600b6795a53f666548b79 parent 6af2217e9f4d18543d61f19e87ca250504fd46c6, unchanged. Prior 37 offline PASS retained NOT_RERUN. Production admission NOT_ESTABLISHED. Next proposed APPROVE R40 INTEGRATED ORIGINAL RELEASE CANDIDATE PREPARATION ONLY (not granted): original offline artifact/manifest/wheel/cohort and admission/recovery integration, no more receipt scan, no operational authority. Both incidents OPEN, F1/Fable NOT_GRANTED, #185 OPEN. Preserve originals, protected worktrees, private source, V-01..V-42 and all prior evidence. Previous index follows unchanged.
+
+---
+
 # READ FIRST — 2026-12-07 R40 M5 original daily-release bindings — offline 37 PASS, operations HELD
 
 [Latest continuity handoff](VRES-2026-12-07-R40-M5-DAILY-RELEASE-BINDINGS-OFFLINE-PASS-OPERATIONS-HELD.md)
