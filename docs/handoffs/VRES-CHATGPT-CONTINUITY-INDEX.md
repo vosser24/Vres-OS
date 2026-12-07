@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-07 — R40 original daily release/admission candidate prepared; integrated implementation next
+
+[Newest handoff: VRES-2026-12-07-R40-M5-DAILY-RELEASE-ADMISSION-CANDIDATE-PREPARED.md](VRES-2026-12-07-R40-M5-DAILY-RELEASE-ADMISSION-CANDIDATE-PREPARED.md)
+
+Exact uploaded prior interactive ZIP restored; CRC/9 listed hashes PASS. Original actual source reviewed; 42 tracked file pins and 25 Python AST checks PASS, all prior runtime tests retained NOT_RERUN. New PRIVATE planning-only HEAD 6af2217e9f4d18543d61f19e87ca250504fd46c6 tree 23a639fbc2cb496448fa6cdb191bd3b820e90cb0 parent 518b941225e6db871161a8377efe2f820561a421; exactly two documentation/inventory additions, no executable/SQL/wheel change. Full bundle restoration PASS. ZIP R40-M5-Daily-Release-Admission-PRIVATE-20261207.zip 3191433 bytes SHA256 5ed32d9c30ace24925ea4cee6abb35f32fc6cdefbfb158fe64e0b389b5d907de. Candidate maps original daily flow and identifies actual DB admission/041-vs-061 release cohort, protected native owner/session bridge and installer finalization/recovery providers still absent. Next one integrated original-source implementation and incident disposition/recovery evidence packet, not repeated synthetic proof; proposed owner preparation approval NOT_GRANTED yet. No runtime, DB, native, provider, install, activation, real profile, independent review or incident clearance. Both incidents OPEN; Fable NOT_GRANTED, main/P2/private source protected. Previous index exact suffix preserved.
+
+---
+
 # READ FIRST — 2026-12-07 — R40 integrated interactive task durable PASS; daily-operation admission next
 
 [Newest handoff: VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-DURABLE-PASS-DAILY-ADMISSION-NEXT.md](VRES-2026-12-07-R40-M5-INTERACTIVE-TASK-DURABLE-PASS-DAILY-ADMISSION-NEXT.md)
