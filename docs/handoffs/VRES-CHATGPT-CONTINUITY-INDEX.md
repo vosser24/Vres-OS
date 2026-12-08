@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original owner interaction PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-INTERACTION-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-INTERACTION-PARTIAL-HELD.md).
+Private local HEAD 3c4cc8031fdca403d2c26f94080e727b9a941c69 TREE 386ea801d636790989a08188b7964483e39bff22 parent 90ba57ab05da9c87aaff84e40e161c73888fd1eb. Actual ZIP R40-M5-Original-Owner-Interaction-PRIVATE-HELD-20261208.zip 3405901 bytes SHA256 2cf7452fc6e5bf36808996f9979574ec4dab70556e6b39c481c56cdfec7b944d. Exact full clone/diff/CRC/manifest PASS. 4 files +197/-84; 10 focused fixture tests PASS, AST/compile 3/3. E original coordinator owns actual broker console choice, single-use reply, native reobservation in writer transaction; existing writer/062/receipt unchanged. C native producer remains unresolved: documented stream-json print mode only; interactive telemetry not synchronous current-turn authority. Preferred smallest design choice dedicated isolated broker-only lifecycle event route without ordinary hooks; no native execution or silent design waiver. No extra generic hardening, no repeat approved source or private publication. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original interactive MCP ingress PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-MCP-INGRESS-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-MCP-INGRESS-PARTIAL-HELD.md).
