@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original owner receipt reconciliation PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-RECEIPT-RECONCILIATION-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-RECEIPT-RECONCILIATION-PARTIAL-HELD.md).
+Private local HEAD a219cde4f0fcbedb45c2d9e5046c198683e09bd3 TREE 04e8d667aca6693d8e0d51b03452df8e95ce84ef parent df148c4207e5d66ae2206cc9e2fd732a84fb4f48. Exact private ZIP R40-M5-Original-Owner-Receipt-Reconciliation-PRIVATE-HELD-20261208.zip, 3392754 bytes, SHA256 513dd775f937794dbebc662924e3c25cd0a0aef6fa3640e7517c767b5c43078b. Full clone/diff/CRC/manifest PASS. 9 files +563/-20, 13 focused tests PASS, AST/compile 7/7. Original owner pending locator and separate read-only historical receipt reconciliation, targeted held 062 catalog/ACL checks PARTIAL. No native authenticated producer or admitted MCP ingress; prioritize C/D/A/B, remaining E/F and G–I. No PostgreSQL/native/credential/installation/wheel or grant activation. Both incidents OPEN; F1/Fable NOT_GRANTED. #185 OPEN, 89 owner-only comments. Existing integrated source approval, no repeat operation or private publication. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original MCP/owner transaction PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-MCP-OWNER-TRANSACTION-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-MCP-OWNER-TRANSACTION-PARTIAL-HELD.md).
