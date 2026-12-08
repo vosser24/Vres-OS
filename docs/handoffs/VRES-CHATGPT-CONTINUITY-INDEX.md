@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original prepared evidence and finalization consumers PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-PREPARED-EVIDENCE-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-PREPARED-EVIDENCE-PARTIAL-HELD.md).
+Private local HEAD b8b75ed9dae2c9dc935a733ddccdb91b69caffd8 TREE f4d757a067deb5dd999af4a3a272c7b07259a178 parent c6aa1a1e61f82fff63fbb41046dcabc9609530a0. Exact ZIP R40-M5-Original-Prepared-Evidence-PRIVATE-HELD-20261208.zip 3484072 bytes SHA256 d63817538c819cf6e64b8da456d8b503d8864bcedd51f858acbedf4fe79b8cd2. Full history clone/diff/CRC/manifest PASS. 8 files +651/-43; 7 new focused fixtures and 5 changed-path regression tests PASS; AST/compile 7/7. Original retained pair/candidate/catalog/daily evidence consumers and distinct finalization dispatch integrated PARTIAL; actual original finalization, recovery/semantic evidence, bridge admission, host/DB exclusion, native behavior and candidate issuance/installer route remain held/incomplete. No redo, additional approval for authorized source, wheel or operational replay. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original forward readback and daily runtime cohort compatibility PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-FORWARD-READBACK-RUNTIME-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-FORWARD-READBACK-RUNTIME-PARTIAL-HELD.md).
