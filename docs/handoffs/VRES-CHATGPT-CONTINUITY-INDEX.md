@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original native release and bounded offline owner decision PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-RELEASE-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-RELEASE-PARTIAL-HELD.md).
+Private local HEAD f7678cb3902c2a18f89c5ee22be0b9e10642df29 TREE c01eb10b3ef0994e225dca4595faa724567a7113 parent 999494f8a444e098a4fa02b1c9eddcebcc10878a. Actual ZIP R40-M5-Original-Native-Release-PRIVATE-HELD-20261208.zip 3442167 bytes SHA256 5a377966c6ee683234c4ac1a0c83e56fcca5e57cc22c704d66521d17915eb9f8. Exact full clone/diff/CRC/manifest PASS. 11 files +437/-40; 14 focused fixture tests PASS, AST/compile 10/10. C local installed release/known-policy observation, offline owner profile, correct enrollment relay, bounded owner input implemented; normal preview unchanged; positive native admission still refuses. Actual effective policy/compatibility/exclusion NOT_ESTABLISHED. Continue concrete remaining C/A/B/E/F/G–I, no repeat completed implementation or generic hardening, no new approval for already approved source. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original dedicated native prompt PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-PROMPT-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-PROMPT-PARTIAL-HELD.md).
