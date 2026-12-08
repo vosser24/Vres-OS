@@ -1,3 +1,9 @@
+# READ FIRST — 2026-12-08 — R40 original full-scope gap analysis and local delivery priority
+
+Latest: [VRES-2026-12-08-R40-ORIGINAL-FULL-SCOPE-GAP-AND-LOCAL-DELIVERY.md](VRES-2026-12-08-R40-ORIGINAL-FULL-SCOPE-GAP-AND-LOCAL-DELIVERY.md). Owner directs proceed and compare complete original spec. All 42 requirements reconciled; 17 agent definitions, 12 routable roles, 15 seed descriptors across migrations 003/025; Chairman target Opus/medium not yet installed. Prior source unchanged b8b75ed9dae2c9dc935a733ddccdb91b69caffd8 TREE f4d757a067deb5dd999af4a3a272c7b07259a178. Same exact private ZIP R40-M5-Original-Prepared-Evidence-PRIVATE-HELD-20261208.zip 3484072 bytes SHA256 d63817538c819cf6e64b8da456d8b503d8864bcedd51f858acbedf4fe79b8cd2. No new code/test/host operation. Read preceding prepared-evidence source checkpoint in full. Three delivery milestones: integrated source closeout, one exact admitted release/rehearsal, separately approved local update/pilot; preserve full original acceptance and optional growth. Existing independent authority and both P0 holds intact. No repeated microtests or expansion. Previous entire index unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original prepared evidence and finalization consumers PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-PREPARED-EVIDENCE-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-PREPARED-EVIDENCE-PARTIAL-HELD.md).
