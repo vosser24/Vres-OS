@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original forward readback and daily runtime cohort compatibility PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-FORWARD-READBACK-RUNTIME-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-FORWARD-READBACK-RUNTIME-PARTIAL-HELD.md).
+Private local HEAD c6aa1a1e61f82fff63fbb41046dcabc9609530a0 TREE 0670b391452f71864803c7536ffd9e4a17d994a5 parent 2a1d4162864131f7be47b2846c735d3faf1a6d78. Actual ZIP R40-M5-Original-Forward-Readback-Runtime-PRIVATE-HELD-20261208.zip 3469258 bytes SHA256 338c5e7e9694242c5cee4bda8589173abd43fb89fc8eb39cf51b380c9f0a1ddf. Full exact bundle/clone/diff/CRC/manifest PASS. 11 files +561/-56; 9 distinct focused cases, 10 executed results PASS including corrected catalog isolation fixture; AST/compile 10/10. Separate reviewed serializable read-only forward recovery, original runtime/Chairman 061/062 compatibility and paired owner 062 preflight implemented, no new marker ACL or retry authority. Actual whole-operation host/DB exclusion and native behavior NOT_ESTABLISHED. Continue remaining A/B, C and G–I original finalization/daily enrollment/candidate and independent evidence consumers, no redo or new approval for authorized source. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original forward 062 transaction and owner commit custody PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-FORWARD-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-FORWARD-PARTIAL-HELD.md).
