@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original forward 062 transaction and owner commit custody PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-FORWARD-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-FORWARD-PARTIAL-HELD.md).
+Private local HEAD 2a1d4162864131f7be47b2846c735d3faf1a6d78 TREE 26e89d3b8c2c464c0191c0017c5e465b55448f82 parent f7678cb3902c2a18f89c5ee22be0b9e10642df29. Actual ZIP R40-M5-Original-Owner-Forward-PRIVATE-HELD-20261208.zip 3454586 bytes SHA256 3a23d7b4c2f63f77a2e2c6df8369093c50a56063a9c7e9d274e0fc56d666d4ec. Exact full clone/diff/CRC/manifest PASS. 8 files +620/-25; 8 focused + 2 narrow regression fixture tests PASS, AST/compile 7/7. Original reviewed forward 062 source dispatch, exact 061 marker/ledger, independent catalog and narrow grant, atomic 062 ledger transition and postcommit readback, owner commit custody implemented. No active 062. Actual whole-operation host/DB exclusion and native behavior NOT_ESTABLISHED. Continue concrete C/A/B and G–I, forward runtime/finalization/recovery compatibility, no repeat completed implementation or generic hardening, no new approval for approved source. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original native release and bounded offline owner decision PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-RELEASE-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-RELEASE-PARTIAL-HELD.md).
