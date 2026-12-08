@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original interactive MCP ingress PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-MCP-INGRESS-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-MCP-INGRESS-PARTIAL-HELD.md).
+Private local HEAD 90ba57ab05da9c87aaff84e40e161c73888fd1eb TREE ede041500f0c299afc71a64fb1229f460cea3ca4 parent a219cde4f0fcbedb45c2d9e5046c198683e09bd3. Actual ZIP R40-M5-Original-MCP-Ingress-PRIVATE-HELD-20261208.zip 3406393 bytes SHA256 8f010eafd28cead78dcf4cf3b9dd2ff6d7c0c4e0379cb25496a2aa8d68682738. Exact full clone/diff/CRC/manifest PASS. 13 files +503/-28, 16 distinct focused tests PASS after initial edit/fixture errors retained; AST/compile 11/11. D concrete original strict MCP launch, plugin stdio relay, full-trust LOCAL pipe and OS peer checks implemented source-only, actual cross-AppContainer/LPAC/native compatibility NOT_RUN. Original read-only preview separate from consequential C/E native event authority; no native producer yet. Original owner writer/receipt recovery unchanged. User directed stop overconservatism and PROCEED; prioritize working original personal application, no extra enterprise hardening. Continue C/E, required A/B/F and G–I, no replay, no private publication or new approval for already authorized source. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original owner receipt reconciliation PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-RECEIPT-RECONCILIATION-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-RECEIPT-RECONCILIATION-PARTIAL-HELD.md).
