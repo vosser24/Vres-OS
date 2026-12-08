@@ -1,3 +1,10 @@
+# READ FIRST — 2026-12-08 — R40 M5 original dedicated native prompt PARTIAL / HELD
+
+Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-PROMPT-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-NATIVE-PROMPT-PARTIAL-HELD.md).
+Private local HEAD 999494f8a444e098a4fa02b1c9eddcebcc10878a TREE e46ec83696d56495d5931f3f110cca93cba3480e parent 3c4cc8031fdca403d2c26f94080e727b9a941c69. Actual ZIP R40-M5-Original-Native-Prompt-PRIVATE-HELD-20261208.zip 3425374 bytes SHA256 62127649e30306d75b0f02bda7d5db5797512db75ca30289b20fa8177a509494. Exact full clone/diff/CRC/manifest PASS. 8 files +578/-17; 9 focused fixture tests PASS, AST/compile 6/6. C concrete dedicated owner-only blocking native prompt relay, immutable Chairman projection and original observation/transaction integration PARTIAL; normal preview unchanged; no operational positive native admission. Actual effective managed policy/installed release/exclusion and compatibility NOT_ESTABLISHED; continue C and remaining A/B/E/F/G–I, no repeat completed implementation or generic hardening, no new approval for already approved source. Both incidents OPEN; F1/Fable NOT_GRANTED; #185 89 owner-only comments. Prior entire index preserved unchanged below.
+
+---
+
 # READ FIRST — 2026-12-08 — R40 M5 original owner interaction PARTIAL / HELD
 
 Latest: [VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-INTERACTION-PARTIAL-HELD.md](VRES-2026-12-08-R40-M5-ORIGINAL-OWNER-INTERACTION-PARTIAL-HELD.md).
