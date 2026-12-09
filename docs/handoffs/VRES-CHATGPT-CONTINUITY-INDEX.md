@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-09 - R40 original data freshness PASS; service isolation route closed
+
+[Actual freshness evidence and recovery admission decision](VRES-2026-12-09-R40-FRESHNESS-PASS-SERVICE-ISOLATION-HELD.md).
+
+---
+
 # READ FIRST - 2026-12-09 - R40 Windows source sync PASS, AI-only review increment, A/B HELD
 
 [Windows synchronization, governance correction and exact operational blocker](VRES-2026-12-09-R40-WINDOWS-SYNC-GOVERNANCE-AB-HELD.md).
