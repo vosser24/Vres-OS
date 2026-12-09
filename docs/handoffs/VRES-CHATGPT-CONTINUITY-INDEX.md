@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-09 - R40 first real pricing project and private milestone backup PASS
+
+[Actual Windows project, 24 business tests, 13 durable records, verified private backup and next independent AI assessment](VRES-2026-12-09-R40-GREEK-PRICING-REAL-PROJECT-PRIVATE-BACKUP-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-09 - R40 file continuity and actual private GitHub pilot PASS
 
 [Windows source, private backup, exact restore, and useful file-only next milestone](VRES-2026-12-09-R40-FILE-CONTINUITY-PRIVATE-GITHUB-PILOT-PASS.md).
