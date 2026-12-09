@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-09 - R40 v0.3 independent synthetic acceptance and private backup PASS
+
+[43 durable records, exact Windows samples, independent acceptance, and next shared cross-domain knowledge integration](VRES-2026-12-09-R40-GREEK-PRICING-V03-INDEPENDENT-ACCEPTANCE-PRIVATE-BACKUP-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-09 - R40 first real pricing project and private milestone backup PASS
 
 [Actual Windows project, 24 business tests, 13 durable records, verified private backup and next independent AI assessment](VRES-2026-12-09-R40-GREEK-PRICING-REAL-PROJECT-PRIVATE-BACKUP-PASS.md).
