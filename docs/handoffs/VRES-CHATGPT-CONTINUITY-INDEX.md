@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-09 - R40 Windows source sync PASS, AI-only review increment, A/B HELD
+
+[Windows synchronization, governance correction and exact operational blocker](VRES-2026-12-09-R40-WINDOWS-SYNC-GOVERNANCE-AB-HELD.md).
+
+---
+
 # READ FIRST — 2026-12-08 — R40 final knowledge reliance — SOURCE HELD
 
 [Final knowledge reliance, review disposition, and Windows source-only next step](VRES-2026-12-08-R40-FINAL-KNOWLEDGE-RELIANCE-SOURCE-HELD.md).
