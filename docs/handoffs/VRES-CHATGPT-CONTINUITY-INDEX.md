@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-09 - R40 file continuity and actual private GitHub pilot PASS
+
+[Windows source, private backup, exact restore, and useful file-only next milestone](VRES-2026-12-09-R40-FILE-CONTINUITY-PRIVATE-GITHUB-PILOT-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-09 - R40 original data freshness PASS; service isolation route closed
 
 [Actual freshness evidence and recovery admission decision](VRES-2026-12-09-R40-FRESHNESS-PASS-SERVICE-ISOLATION-HELD.md).
