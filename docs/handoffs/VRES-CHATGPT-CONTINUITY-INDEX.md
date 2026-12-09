@@ -1,3 +1,9 @@
+# READ FIRST — 2026-12-08 — R40 final knowledge reliance — SOURCE HELD
+
+[Final knowledge reliance, review disposition, and Windows source-only next step](VRES-2026-12-08-R40-FINAL-KNOWLEDGE-RELIANCE-SOURCE-HELD.md).
+
+---
+
 # READ FIRST — 2026-12-08 — R40 governed learning, refresh and accounting — SOURCE HELD
 
 Latest handoff: [VRES-2026-12-08-R40-GOVERNED-LEARNING-ACCOUNTING-SOURCE-HELD.md](VRES-2026-12-08-R40-GOVERNED-LEARNING-ACCOUNTING-SOURCE-HELD.md). Read in full first, then preceding logical replan, Director repair, selection, reuse-first and original workflow/scope/release-critical handoffs. Docs prior HEAD 64acf3005a68b3282dbeb52e859b6a7f1b4187ce, tree e67ee27dc465bb477f639a46caaa431d3d205b9c. Source-only integrated increment 13 files +493/-23; 7 focused tests and 10 AST/compile PASS; three prior fixture-error runs retained; exact reconstruction and complete bundle strict fsck PASS. Private HEAD 129e4f26ef562544f9ae0fba5db4cc1674c73dbe tree 9db3b9b27c034d94b46621c8c95c48961bd91197 parent 5676465c15453a18acfc247934c2f2ce7f9b1333. Single ZIP R40-M5-Original-Governed-Learning-Accounting-PRIVATE-HELD-20261208.zip 3756373 bytes SHA256 f935d5c438c0dcba2c44940398bfe0b03112995e6a08f4936d46881afcd623f1. Seven Windows pending increments; actual Windows/installation not observed. Source promotion/refresh/observed accounting integrated; live reuse/total usage not established; Track A independent external evidence absent. FINISH remaining genuine source only; PACKAGE release, REHEARSE, UPDATE, GO LOCAL HELD/PENDING. All absolute holds unchanged; no PostgreSQL, native execution, private publication or release wheel. No replay. Preserve exact prior index below.
