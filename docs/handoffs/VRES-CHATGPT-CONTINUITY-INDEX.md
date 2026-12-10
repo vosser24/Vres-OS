@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 GO LOCAL owned native ingress partial source; launch/event integration pending
+
+[Exact 86-commit private source, focused 48/48 with inert dispatch stub, held live ingress and next integrated milestone](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-INGRESS-HELD-LAUNCH-EVENT-PENDING.md)
+
+---
+
 # READ FIRST - 2026-12-10 - R40 GO LOCAL owned native target/projection PASS; runtime ingress next
 
 [Exact 85-commit private source, target contract, original hook projection and pending runtime ingress](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-TARGET-PROJECTION-PASS-INGRESS-PENDING.md).
