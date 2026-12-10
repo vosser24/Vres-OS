@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 integrated source carrier Windows PASS
+
+[Actual integrated source transfers, original release-input review and private complete carrier; attach exact carrier for final FINISH reconciliation](VRES-2026-12-10-R40-INTEGRATED-SOURCE-CARRIER-WINDOWS-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 original governance sibling Windows merge PASS
 
 [Actual exact original governance merge, both histories preserved, new Windows baseline; remaining genuine FINISH source closeout](VRES-2026-12-10-R40-GOVERNANCE-SIBLING-WINDOWS-MERGE-PASS.md).
