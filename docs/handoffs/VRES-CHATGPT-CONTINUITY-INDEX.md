@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 GO LOCAL owned native lifecycle diagnostic source held; host/protected evidence pending
+
+[Exact 88-commit private source, focused 28/28, lifecycle and retrieval delivery receipts, remaining host and protected evidence](./VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-LIFECYCLE-DIAGNOSTIC-SOURCE-HELD-HOST-PENDING.md)
+
+---
+
 # READ FIRST - 2026-12-10 - R40 GO LOCAL owned native launch/event source held; original lifecycle pending
 
 [Exact 87-commit private source, focused 19/19, launcher and event contracts, remaining original lifecycle integration](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-LAUNCH-EVENT-SOURCE-HELD-LIFECYCLE-PENDING.md)
