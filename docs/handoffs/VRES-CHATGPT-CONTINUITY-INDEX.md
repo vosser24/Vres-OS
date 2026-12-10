@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 original governance sibling Windows merge PASS
+
+[Actual exact original governance merge, both histories preserved, new Windows baseline; remaining genuine FINISH source closeout](VRES-2026-12-10-R40-GOVERNANCE-SIBLING-WINDOWS-MERGE-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 original Greek Pricing Counter task COMPLETED
 
 [Actual original Day completion, verified history, 54-record private backup PASS, synthetic scope only; next remaining original R40 source closeout](VRES-2026-12-10-R40-GREEK-PRICING-ORIGINAL-TASK-COMPLETED-PRIVATE-BACKUP-PASS.md).
