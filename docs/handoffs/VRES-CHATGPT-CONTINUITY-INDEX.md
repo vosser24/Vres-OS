@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 permanent owned install PASS; GO LOCAL authorized
+
+[Actual Windows personal installation PASS, exact 83-commit private carrier and owner-authorized isolated native integration](VRES-2026-12-10-R40-PERSONAL-OWNED-INSTALL-PASS-GO-LOCAL-AUTHORIZED.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 dedicated PostgreSQL + vector integrated source
 
 [Owner-approved self-contained architecture, 73-commit carrier verified; next transactional clean schema and owned writer/migrator](VRES-2026-12-10-R40-OWNED-POSTGRES-VECTOR-INTEGRATED-SOURCE-HELD.md).
