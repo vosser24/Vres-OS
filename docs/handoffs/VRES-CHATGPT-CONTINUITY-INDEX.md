@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 dedicated PostgreSQL + vector integrated source
+
+[Owner-approved self-contained architecture, 73-commit carrier verified; next transactional clean schema and owned writer/migrator](VRES-2026-12-10-R40-OWNED-POSTGRES-VECTOR-INTEGRATED-SOURCE-HELD.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 integrated source carrier Windows PASS
 
 [Actual integrated source transfers, original release-input review and private complete carrier; attach exact carrier for final FINISH reconciliation](VRES-2026-12-10-R40-INTEGRATED-SOURCE-CARRIER-WINDOWS-PASS.md).
