@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 GO LOCAL owned native target/projection PASS; runtime ingress next
+
+[Exact 85-commit private source, target contract, original hook projection and pending runtime ingress](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-TARGET-PROJECTION-PASS-INGRESS-PENDING.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 GO LOCAL updater source complete; native integration next
 
 [Private updater source baseline, exact verification, pending isolated native contract and authorized next action](VRES-2026-12-10-R40-GO-LOCAL-OWNED-UPDATER-SOURCE-PASS-NATIVE-PENDING.md).
