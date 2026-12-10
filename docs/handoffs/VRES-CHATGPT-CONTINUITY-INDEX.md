@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 shared knowledge first actual admission and private backup PASS
+
+[Windows K1-K8, exact independent r2 PASS, owner approval, Commercial direct reuse and 50-record private backup; next original task acceptance/completion](VRES-2026-12-10-R40-SHARED-KNOWLEDGE-FIRST-ACTUAL-ADMISSION-PRIVATE-BACKUP-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-09 - R40 v0.3 independent synthetic acceptance and private backup PASS
 
 [43 durable records, exact Windows samples, independent acceptance, and next shared cross-domain knowledge integration](VRES-2026-12-09-R40-GREEK-PRICING-V03-INDEPENDENT-ACCEPTANCE-PRIVATE-BACKUP-PASS.md).
