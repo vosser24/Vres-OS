@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 GO LOCAL updater source complete; native integration next
+
+[Private updater source baseline, exact verification, pending isolated native contract and authorized next action](VRES-2026-12-10-R40-GO-LOCAL-OWNED-UPDATER-SOURCE-PASS-NATIVE-PENDING.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 permanent owned install PASS; GO LOCAL authorized
 
 [Actual Windows personal installation PASS, exact 83-commit private carrier and owner-authorized isolated native integration](VRES-2026-12-10-R40-PERSONAL-OWNED-INSTALL-PASS-GO-LOCAL-AUTHORIZED.md).
