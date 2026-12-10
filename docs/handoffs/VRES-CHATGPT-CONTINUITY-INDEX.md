@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 GO LOCAL owned native launch/event source held; original lifecycle pending
+
+[Exact 87-commit private source, focused 19/19, launcher and event contracts, remaining original lifecycle integration](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-LAUNCH-EVENT-SOURCE-HELD-LIFECYCLE-PENDING.md)
+
+---
+
 # READ FIRST - 2026-12-10 - R40 GO LOCAL owned native ingress partial source; launch/event integration pending
 
 [Exact 86-commit private source, focused 48/48 with inert dispatch stub, held live ingress and next integrated milestone](VRES-2026-12-10-R40-GO-LOCAL-OWNED-NATIVE-INGRESS-HELD-LAUNCH-EVENT-PENDING.md)
