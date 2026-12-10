@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-10 - R40 original Greek Pricing Counter task COMPLETED
+
+[Actual original Day completion, verified history, 54-record private backup PASS, synthetic scope only; next remaining original R40 source closeout](VRES-2026-12-10-R40-GREEK-PRICING-ORIGINAL-TASK-COMPLETED-PRIVATE-BACKUP-PASS.md).
+
+---
+
 # READ FIRST - 2026-12-10 - R40 shared knowledge first actual admission and private backup PASS
 
 [Windows K1-K8, exact independent r2 PASS, owner approval, Commercial direct reuse and 50-record private backup; next original task acceptance/completion](VRES-2026-12-10-R40-SHARED-KNOWLEDGE-FIRST-ACTUAL-ADMISSION-PRIVATE-BACKUP-PASS.md).
