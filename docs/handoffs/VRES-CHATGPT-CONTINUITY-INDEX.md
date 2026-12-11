@@ -1,3 +1,10 @@
+# READ FIRST - 2026-12-11 - R40 owner request transport SOURCE HELD
+
+- [VRES-2026-12-11-R40-OWNER-REQUEST-TRANSPORT-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNER-REQUEST-TRANSPORT-SOURCE-HELD.md)
+- Exact private 101 commits: a7dfe9046a3a5ef23b939e3dc77f662419dd7443. 215/215 affected PASS; permanent owner conversation relay and graceful host closure still pending. All holds preserved. Do not install or repeat completed source work.
+
+---
+
 # READ FIRST - 2026-12-11 - R40 Chairman owner scope and model decision source held
 
 [Exact 100-commit private carrier, 193 affected passes, owner clarification and model-change approval, persistent interaction transport still pending](./VRES-2026-12-11-R40-CHAIRMAN-OWNER-SCOPE-SOURCE-HELD.md)
