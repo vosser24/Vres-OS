@@ -1,3 +1,13 @@
+# READ FIRST — 2026-12-11 — R40 owned forward coordinator SOURCE HELD
+
+Latest checkpoint: [VRES-2026-12-11-R40-OWNED-FORWARD-COORDINATOR-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNED-FORWARD-COORDINATOR-SOURCE-HELD.md)
+
+Integrated held 63-to-66 coordinator source committed: atomic ledger/receipt transaction, stopped backup, exact readback, forward-aware activation/doctor and recoverable publication. 139 focused PASS; 558 affected PASS; 42 legacy preflight failures/26 errors exact parent reproduced. All 63 original bodies and held drafts unchanged. Executable and catalog pins empty; native admission still held. NOT INSTALLABLE. Next: executable SQL review and one separately authorized disposable owned-only qualification, then one controlled existing-install update; no more management components or legacy recovery.
+
+Private carrier R40-GO-LOCAL-Owned-Forward-Coordinator-PRIVATE-SOURCE.zip SHA256 24275087810b45eb5123bfe4740a0b572222e883ecdfcd70a49d32bf0603969b. HEAD 10d90780a401b6d7af61aee53cb6a190b34a1838 TREE 9593b3f30bee175145e0489529c03df83a7fa6c4; 108 commits.
+
+---
+
 # READ FIRST - 2026-12-11 - R40 owned-only operational scope correction SOURCE HELD
 
 Latest checkpoint: [VRES-2026-12-11-R40-OWNED-OPERATIONAL-SCOPE-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNED-OPERATIONAL-SCOPE-SOURCE-HELD.md)
