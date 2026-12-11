@@ -1,3 +1,13 @@
+# READ FIRST - 2026-12-11 - R40 owned-only operational scope correction SOURCE HELD
+
+Latest checkpoint: [VRES-2026-12-11-R40-OWNED-OPERATIONAL-SCOPE-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNED-OPERATIONAL-SCOPE-SOURCE-HELD.md)
+
+Owner retired old installation from operational development scope and approved conventional trusted-personal-owned admission direction. Private 107-commit source: owned native qualification separated from historical guard; 066 narrow Director proof ACL draft corrected, protected 064 writer closed. Focused 156 PASS; affected 480 PASS; original 63/63 hashes. Forward updater and native admission incomplete; package NOT INSTALLABLE. Next: complete integrated owned-only operational release admission, no further management components or legacy recovery. All holds unchanged.
+
+Private carrier R40-GO-LOCAL-Owned-Operational-Scope-PRIVATE-SOURCE.zip SHA256 0e291336e9929f3a42fea3566f0be26ced90744cadd55787d97b94fb2ae764fd. HEAD fe1812bed38da2d35ada7a87f4c4635189559305 TREE 3b3bed7d5d28bf7b700ca630b5e7898cafdb188b.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 consolidated management closeout (source held)
 
 Latest checkpoint: [VRES-2026-12-11-R40-MANAGEMENT-CLOSEOUT-SOURCE-HELD.md](./VRES-2026-12-11-R40-MANAGEMENT-CLOSEOUT-SOURCE-HELD.md)
