@@ -1,3 +1,11 @@
+## READ FIRST - 2026-12-11 - R40 Director continuation custody SOURCE HELD
+
+- [Detailed handoff](./VRES-2026-12-11-R40-DIRECTOR-CONTINUATION-CUSTODY-SOURCE-HELD.md)
+- Private r40-go-local 104 commits: 70ad3cdfe194306cf6006661ec9525cda9c2adcd TREE 69295efcf1fa50a0465f8caf4de1ad69f44b69b2; 23/23 focused, 386/386 affected offline PASS. Archive R40-GO-LOCAL-Director-Continuation-PRIVATE-SOURCE.zip SHA256 d43e17b3a005d3d9e025a4f418a25e317924158e917eb57525b68a5e1f0fa6ae.
+- Original Director held order/attempt/Stop custody and recovery briefing integrated. Actual Fable Director launch/report acceptance NOT_IMPLEMENTED. Next: smallest supported original management-only successor/acceptance path and forward-only admission correction, preserving specialist ceiling and both incidents. No repeat custody/relay/history, no third inference, no private source publication.
+
+---
+
 ## READ FIRST - 2026-12-11 - R40 permanent owner conversation and business workspace SOURCE HELD
 
 - [Newest detailed handoff](./VRES-2026-12-11-R40-PERMANENT-OWNER-CONVERSATION-SOURCE-HELD.md)
