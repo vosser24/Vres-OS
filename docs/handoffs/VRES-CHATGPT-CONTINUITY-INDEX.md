@@ -1,3 +1,10 @@
+# READ FIRST - 2026-12-11 - R40 owner relay host contract review HELD
+
+- [VRES-2026-12-11-R40-OWNER-RELAY-HOST-CONTRACT-REVIEW-HELD.md](./VRES-2026-12-11-R40-OWNER-RELAY-HOST-CONTRACT-REVIEW-HELD.md)
+- Exact private 101 commits unchanged: a7dfe9046a3a5ef23b939e3dc77f662419dd7443. New supported streaming/AskUserQuestion interface review; stock SDK force-close rejected. Next original retained-process stdio + owner GUI relay + natural EOF closure integration; actual qualification NOT_RUN. All holds retained. No new product implementation.
+
+---
+
 # READ FIRST - 2026-12-11 - R40 owner request transport SOURCE HELD
 
 - [VRES-2026-12-11-R40-OWNER-REQUEST-TRANSPORT-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNER-REQUEST-TRANSPORT-SOURCE-HELD.md)
