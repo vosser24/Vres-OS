@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 Fable subscription access PASS; isolation qualification HELD
+
+[Actual two authorized qualification outcomes, preserved refusals, exact evidence, and remaining independent reviewer prerequisite](./VRES-2026-12-11-R40-FABLE-SUBSCRIPTION-ACCESS-PASS-ISOLATION-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 Claude Code 2.1.345 owner evidence / exact source review held
 
 [Updated executable evidence, exact recovered 92-commit source review, no product change and later isolated subscription/reviewer qualification](./VRES-2026-12-11-R40-CLAUDE-21345-OWNER-EVIDENCE-SOURCE-REVIEW-HELD.md)
