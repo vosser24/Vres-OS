@@ -1,3 +1,13 @@
+# READ FIRST — 2026-12-11 — R40 consolidated management closeout (source held)
+
+Latest checkpoint: [VRES-2026-12-11-R40-MANAGEMENT-CLOSEOUT-SOURCE-HELD.md](./VRES-2026-12-11-R40-MANAGEMENT-CLOSEOUT-SOURCE-HELD.md)
+
+Both bounded source gaps addressed in one private 106-commit carrier. Direct initial Fable/medium Director; explicit same-task unclaimed failed-launch reconciliation. Focused 107 PASS; broader 426 PASS/2 parent-reproduced FAIL/7 subtests PASS. Not full-suite green. Actual operational admission unresolved; all holds unchanged. Next: consolidated operational recovery/admission decision, not more management features.
+
+Private carrier R40-GO-LOCAL-Management-Closeout-PRIVATE-SOURCE.zip SHA256 bcd0287a62116e17b3c30fb4c787f3b73cb4d19a9ac536513a862867d9fca3cd. HEAD 4c85f0b11587b94bcf02b7fc6e4c7d7f24200cd5 TREE 678af4a3841dfe4bc89267a451b3b40740d11d4d.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 integrated management Director successor source held
 
 - Latest detailed handoff: [VRES-2026-12-11-R40-MANAGEMENT-INTEGRATED-SOURCE-HELD.md](VRES-2026-12-11-R40-MANAGEMENT-INTEGRATED-SOURCE-HELD.md).
