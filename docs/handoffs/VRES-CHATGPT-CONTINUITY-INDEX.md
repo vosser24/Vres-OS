@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 Chairman owner scope and model decision source held
+
+[Exact 100-commit private carrier, 193 affected passes, owner clarification and model-change approval, persistent interaction transport still pending](./VRES-2026-12-11-R40-CHAIRMAN-OWNER-SCOPE-SOURCE-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 original Chairman managed switch source held
 
 [Exact 99-commit private carrier, 137 corrected affected and 27 new focused passes, original retained launcher-to-Secretary reservation wiring, actual switch held](./VRES-2026-12-11-R40-CHAIRMAN-MANAGED-SWITCH-SOURCE-HELD.md)
