@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 personal management policy / Director assignment and ordinary completion source held
+
+[Owner-approved subscription-only hierarchy, exact 94-commit private carrier, regression evidence and remaining native/forward admission](./VRES-2026-12-11-R40-PERSONAL-MANAGEMENT-ORDINARY-COMPLETION-SOURCE-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 Fable subscription access PASS; isolation qualification HELD
 
 [Actual two authorized qualification outcomes, preserved refusals, exact evidence, and remaining independent reviewer prerequisite](./VRES-2026-12-11-R40-FABLE-SUBSCRIPTION-ACCESS-PASS-ISOLATION-HELD.md)
