@@ -1,3 +1,13 @@
+## READ FIRST - 2026-12-11 - R40 owner relay SOURCE HELD
+
+- [Newest detailed handoff](./VRES-2026-12-11-R40-OWNER-RELAY-SOURCE-HELD.md)
+- Private r40-go-local 102 commits: 36a53ba2d558a6ee7a19af3f23d2ee3678f0401a; TREE affe5c23487439df3650aa4bb7e6cbe40a557f02. 284/284 affected offline PASS. Archive R40-GO-LOCAL-Owner-Relay-PRIVATE-SOURCE.zip; SHA256 244ba8171c15e53f114b49141dc0423e8a5b6239aab00c57579d249a00fbd230.
+- Original retained host owner relay and graceful handover source integrated. Actual Windows/native/SDK/DB/GUI qualification NOT_RUN; all holds retained. One request view only. Next source milestone: original workspace selection and durable permanent conversation across new requests; no repeat relay wrappers. Director continuation pending.
+
+---
+
+
+
 # READ FIRST - 2026-12-11 - R40 owner relay host contract review HELD
 
 - [VRES-2026-12-11-R40-OWNER-RELAY-HOST-CONTRACT-REVIEW-HELD.md](./VRES-2026-12-11-R40-OWNER-RELAY-HOST-CONTRACT-REVIEW-HELD.md)
