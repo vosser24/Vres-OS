@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 management native continuation source held
+
+[Exact 95-commit private carrier, 122 focused passes, held management native admission and next forward review](./VRES-2026-12-11-R40-MANAGEMENT-NATIVE-CONTINUATION-SOURCE-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 personal management policy / Director assignment and ordinary completion source held
 
 [Owner-approved subscription-only hierarchy, exact 94-commit private carrier, regression evidence and remaining native/forward admission](./VRES-2026-12-11-R40-PERSONAL-MANAGEMENT-ORDINARY-COMPLETION-SOURCE-HELD.md)
