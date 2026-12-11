@@ -1,3 +1,13 @@
+# READ FIRST — 2026-12-11 — R40 owned executable cohort SOURCE REVIEW HELD
+
+Latest checkpoint: [VRES-2026-12-11-R40-OWNED-EXECUTABLE-COHORT-REVIEW-HELD.md](./VRES-2026-12-11-R40-OWNED-EXECUTABLE-COHORT-REVIEW-HELD.md)
+
+Distinct exact unregistered 064/065/066 candidates prepared; 066 candidate rejects conversion of an existing worker row to a successor observation. Original 63 bodies and 3 held drafts unchanged; production coordinator and guards unchanged. 46 focused PASS (6 new), actual SQL parser/catalog/ACL/native/Windows NOT_RUN. NOT INSTALLABLE. Next: specifically authorized same-target disposable catalog characterization and integrated owned-only qualification, not more management components. Exact instance catalog pins still absent. All holds unchanged.
+
+Private carrier R40-GO-LOCAL-Owned-Executable-Cohort-PRIVATE-SOURCE.zip SHA256 99f5017a5f64cfeb0364967065e06e239332f306487772675292d7bbecf190d5. HEAD b82ac3797608828f3c4e1a77c603e3300ea7fa90 TREE 16877d8604d8b73d175b57c5fad30c65b823f0b1; 109 commits.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 owned forward coordinator SOURCE HELD
 
 Latest checkpoint: [VRES-2026-12-11-R40-OWNED-FORWARD-COORDINATOR-SOURCE-HELD.md](./VRES-2026-12-11-R40-OWNED-FORWARD-COORDINATOR-SOURCE-HELD.md)
