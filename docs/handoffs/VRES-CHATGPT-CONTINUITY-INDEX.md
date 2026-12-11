@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 Claude Code 2.1.345 owner evidence / exact source review held
+
+[Updated executable evidence, exact recovered 92-commit source review, no product change and later isolated subscription/reviewer qualification](./VRES-2026-12-11-R40-CLAUDE-21345-OWNER-EVIDENCE-SOURCE-REVIEW-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-10 - R40 GO LOCAL owned forward recovery review held; independent authority pending
 
 [Exact 92-commit private source, focused 49/49, Windows host evidence and remaining genuine protected prerequisites](./VRES-2026-12-10-R40-GO-LOCAL-OWNED-FORWARD-RECOVERY-REVIEW-HELD-INDEPENDENT-AUTHORITY-PENDING.md)
