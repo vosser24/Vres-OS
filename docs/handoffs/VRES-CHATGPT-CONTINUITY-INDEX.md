@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 Management Secretary internal continuation held
+
+[Exact 98-commit private carrier, 186 affected passes, deterministic Secretary first-turn custody and remaining operational switch admission](./VRES-2026-12-11-R40-MANAGEMENT-SECRETARY-INTERNAL-CONTINUATION-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 closed continuation and paired forward source review held
 
 [Exact 96-commit private carrier, 99 focused passes, terminal process journal, combined held 064/065 review and genuine remaining admission prerequisite](./VRES-2026-12-11-R40-CLOSED-CONTINUATION-PAIRED-FORWARD-SOURCE-HELD.md)
