@@ -1,3 +1,9 @@
+# READ FIRST - 2026-12-11 - R40 original Chairman managed switch source held
+
+[Exact 99-commit private carrier, 137 corrected affected and 27 new focused passes, original retained launcher-to-Secretary reservation wiring, actual switch held](./VRES-2026-12-11-R40-CHAIRMAN-MANAGED-SWITCH-SOURCE-HELD.md)
+
+---
+
 # READ FIRST - 2026-12-11 - R40 Management Secretary internal continuation held
 
 [Exact 98-commit private carrier, 186 affected passes, deterministic Secretary first-turn custody and remaining operational switch admission](./VRES-2026-12-11-R40-MANAGEMENT-SECRETARY-INTERNAL-CONTINUATION-HELD.md)
