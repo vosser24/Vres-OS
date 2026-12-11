@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-11 — R40 Director successor PARTIAL NOT_ADMITTED
+
+[Detailed continuity handoff](./VRES-2026-12-11-R40-DIRECTOR-SUCCESSOR-PARTIAL-HELD.md)
+
+Exact 104-commit source unchanged. New private partial carrier: R40-GO-LOCAL-Director-Successor-PARTIAL-PRIVATE-SOURCE.zip SHA256 4571bf461e97cb274f0f9198a1c7b11db84c7bb96434bc06c651a505e606436e. Contains original exact archive and uncommitted candidate patch. Candidate tree ecbb0eef57ab3ed589c68c04df4b09287e3b88ca; static verification PASS, candidate behavioral tests NOT_RUN. Next: finish original management-only successor final acceptance and separate held 066 review, test offline, no repeat completed custody. All holds unchanged, not installable.
+
+---
+
 ## READ FIRST - 2026-12-11 - R40 Director continuation custody SOURCE HELD
 
 - [Detailed handoff](./VRES-2026-12-11-R40-DIRECTOR-CONTINUATION-CUSTODY-SOURCE-HELD.md)
