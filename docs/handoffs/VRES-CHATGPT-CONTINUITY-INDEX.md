@@ -1,3 +1,11 @@
+# READ FIRST — 2026-12-11 — R40 integrated management Director successor source held
+
+- Latest detailed handoff: [VRES-2026-12-11-R40-MANAGEMENT-INTEGRATED-SOURCE-HELD.md](VRES-2026-12-11-R40-MANAGEMENT-INTEGRATED-SOURCE-HELD.md).
+- Private source carrier R40-GO-LOCAL-Management-Integrated-PRIVATE-SOURCE.zip, SHA256 843ffd9e1451219bfb99cb198a898f48ee7eb5110a40a396cb150bf463c475e5; 105 commits; HEAD c5bf47c30e032b15475323c258809eadd2d9230f; TREE 9d1adeb19465fe79ab336ae869785b304d2cecf6.
+- Integrated successor/final acceptance/held forward review; 500 affected offline PASS. Direct initial Fable assignment and explicit failed-launch reconciliation remain bounded gaps; production and both incidents remain held. NOT INSTALLABLE. Consolidate remaining source/release-readiness work; no repeated completed development.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 Director successor PARTIAL NOT_ADMITTED
 
 [Detailed continuity handoff](./VRES-2026-12-11-R40-DIRECTOR-SUCCESSOR-PARTIAL-HELD.md)
