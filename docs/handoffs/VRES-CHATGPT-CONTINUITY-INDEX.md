@@ -1,3 +1,12 @@
+## READ FIRST - 2026-12-11 - R40 permanent owner conversation and business workspace SOURCE HELD
+
+- [Newest detailed handoff](./VRES-2026-12-11-R40-PERMANENT-OWNER-CONVERSATION-SOURCE-HELD.md)
+- Private r40-go-local 103 commits: c66e01860be07e6b32d7ecb37392dbbbad18d215 TREE 910a0a26c94c5318f8e506c89767c251bb6d9c30; 337/337 affected offline PASS. Archive R40-GO-LOCAL-Permanent-Owner-Conversation-PRIVATE-SOURCE.zip SHA256 4dfde122521369e7d854259ce095e56950dc7ba1911d348ef1a8c30e18939039.
+- Original permanent owner timeline and named owned workspaces integrated at source; all holds retained, actual Windows/native/GUI/DB NOT_RUN. Next: original Director worker/order/report continuation. No repeat owner relay/history, no third inference, no private source publication.
+
+---
+
+
 ## READ FIRST - 2026-12-11 - R40 owner relay SOURCE HELD
 
 - [Newest detailed handoff](./VRES-2026-12-11-R40-OWNER-RELAY-SOURCE-HELD.md)
