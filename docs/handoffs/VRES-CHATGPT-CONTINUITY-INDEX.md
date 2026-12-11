@@ -1,3 +1,13 @@
+# READ FIRST — 2026-12-11 — R40 owned forward DISPOSABLE QUALIFICATION PASS
+
+Latest checkpoint: [VRES-2026-12-11-R40-OWNED-FORWARD-DISPOSABLE-QUALIFICATION-PASS.md](./VRES-2026-12-11-R40-OWNED-FORWARD-DISPOSABLE-QUALIFICATION-PASS.md)
+
+Actual V3 Windows forward transaction and both controlled interruption recovery paths PASS; 66 exact migrations, pointer published, installed doctor PASS; permanent metadata unchanged. Prior duplicate dependency, ambiguous SQL variable and generated TOAST identity defects resolved on same scratch instance. Final V3 evidence ZIP pending upload; do not rerun. Next: independently review final receipt/backup evidence and separately authorize/qualify permanent-target catalog and one existing-install update. Native remains held. No more management components or scratch rebuilds.
+
+Private carrier R40-GO-LOCAL-Owned-Forward-QUALIFIED-PRIVATE-SOURCE.zip SHA256 acbc0fe2e80bf2da673e7fce06a72861aa859d60339c2f4bfe8eeb590e59b142. V3 HEAD 56d322d8399854359bdf845f439008a4a7f8b3b6 TREE d2dd660e37d4dceee46aea4e68182408fdc0f57a; 113 commits, four refs preserved. Permanent update and native NOT_RUN; historical holds remain open.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 owned executable cohort SOURCE REVIEW HELD
 
 Latest checkpoint: [VRES-2026-12-11-R40-OWNED-EXECUTABLE-COHORT-REVIEW-HELD.md](./VRES-2026-12-11-R40-OWNED-EXECUTABLE-COHORT-REVIEW-HELD.md)
