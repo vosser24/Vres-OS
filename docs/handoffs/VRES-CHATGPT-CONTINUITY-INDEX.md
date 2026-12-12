@@ -1,3 +1,13 @@
+# READ FIRST — 2026-12-12 — R40 permanent VresOS-Owned forward update PASS
+
+Latest checkpoint: [VRES-2026-12-12-R40-PERMANENT-OWNED-FORWARD-UPDATE-PASS.md](./VRES-2026-12-12-R40-PERMANENT-OWNED-FORWARD-UPDATE-PASS.md)
+
+Actual existing permanent owned 63-to-66 update PASS, exact active release 20261212185308-7ae933c9, receipt 424d6c90f543575dc7e1dbe21318e1d2b83a2124a83545195ef867f76668e16d, installed doctor and three negative runtime proofs PASS; verified backup/inactive candidate, protected metadata unchanged, final server stop PASS, no pending journal. Final evidence accepted. Do not rerun updater/characterization/disposable qualification. Native held and positive lifecycle NOT_RUN; next one consolidated review and narrow authorized isolated ordinary Chairman Opus/high qualification, not more management components. All historical holds retained.
+
+Private carrier R40-GO-LOCAL-Owned-Permanent-UPDATED-PRIVATE-SOURCE.zip SHA256 c6754a5d948c069a2012551d09cc23a46282694e4770e34a08ab98037c84479d. Installed source HEAD 2b14dbbf1f9e8636eaa32d8bdafb3b7277636c29 TREE eb0b41746657ceea7fee5bfcb425e4f01dc18c24; 114 commits, five refs preserved; no private source publication.
+
+---
+
 # READ FIRST — 2026-12-11 — R40 owned forward DISPOSABLE QUALIFICATION PASS
 
 Latest checkpoint: [VRES-2026-12-11-R40-OWNED-FORWARD-DISPOSABLE-QUALIFICATION-PASS.md](./VRES-2026-12-11-R40-OWNED-FORWARD-DISPOSABLE-QUALIFICATION-PASS.md)
